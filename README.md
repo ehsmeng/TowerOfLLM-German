@@ -64,7 +64,8 @@ corrections are welcome as issues on the
 ## Licence and credits
 
 - **Course content** (the PDF, audio and JSON in this repo) is licensed under
-  [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+  [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/);
+  full text in [LICENSE](LICENSE).
   You may share and adapt it, also commercially, as long as you give credit,
   e.g. "TowerOfLLM German course, https://github.com/ehsmeng/TowerOfLLM-German,
   CC BY 4.0".
