@@ -61,6 +61,12 @@ re-recorded until it matched the text. Mistakes can still slip through:
 corrections are welcome as issues on the
 [hub repo](https://github.com/ehsmeng/TowerOfLLM/issues).
 
+## Suggest a sentence
+
+Have a good example sentence for a word? See [CONTRIBUTING.md](CONTRIBUTING.md)
+for how to send it. Readers who sent sentences are listed in
+[THANKS.md](THANKS.md).
+
 ## Licence and credits
 
 - **Course content** (the PDF, audio and JSON in this repo) is licensed under
