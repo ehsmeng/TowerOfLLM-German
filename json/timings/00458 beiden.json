@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 458,
+ "audio": "00458 beiden.mp3",
+ "audio_sha256": "09d14f321c369f884d5cc268c985352b730a7a096686a33c90914bb632a18d0c",
+ "duration": 49.26,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.424},
+  {"kind": "target", "sentence": 0, "start": 2.027, "end": 3.483},
+  {"kind": "en", "sentence": 0, "start": 4.068, "end": 5.141},
+  {"kind": "target", "sentence": 1, "start": 6.123, "end": 7.226},
+  {"kind": "en", "sentence": 1, "start": 7.745, "end": 8.616},
+  {"kind": "target", "sentence": 2, "start": 9.688, "end": 10.925},
+  {"kind": "en", "sentence": 2, "start": 11.517, "end": 12.268},
+  {"kind": "target", "sentence": 3, "start": 13.298, "end": 15.409},
+  {"kind": "en", "sentence": 3, "start": 15.97, "end": 17.228},
+  {"kind": "target", "sentence": 4, "start": 18.179, "end": 20.157},
+  {"kind": "en", "sentence": 4, "start": 20.707, "end": 22.059},
+  {"kind": "target", "sentence": 5, "start": 23.196, "end": 25.616},
+  {"kind": "en", "sentence": 5, "start": 26.235, "end": 27.722},
+  {"kind": "target", "sentence": 6, "start": 28.767, "end": 30.956},
+  {"kind": "en", "sentence": 6, "start": 31.817, "end": 33.097},
+  {"kind": "target", "sentence": 7, "start": 34.018, "end": 36.324},
+  {"kind": "en", "sentence": 7, "start": 36.919, "end": 38.138},
+  {"kind": "target", "sentence": 8, "start": 39.1, "end": 41.204},
+  {"kind": "en", "sentence": 8, "start": 41.888, "end": 42.848},
+  {"kind": "target", "sentence": 9, "start": 43.87, "end": 46.045},
+  {"kind": "en", "sentence": 9, "start": 46.814, "end": 48.28}
+ ]
+}

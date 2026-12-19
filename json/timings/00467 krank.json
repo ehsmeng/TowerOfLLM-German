@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 467,
+ "audio": "00467 krank.mp3",
+ "audio_sha256": "e00124d139041bce7706d38ac3c1047e19d7de41d5183d82a8d6ed1de10a29cc",
+ "duration": 45.5,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.385},
+  {"kind": "target", "sentence": 0, "start": 2.056, "end": 2.883},
+  {"kind": "en", "sentence": 0, "start": 3.57, "end": 4.136},
+  {"kind": "target", "sentence": 1, "start": 5.13, "end": 6.971},
+  {"kind": "en", "sentence": 1, "start": 7.669, "end": 8.65},
+  {"kind": "target", "sentence": 2, "start": 9.728, "end": 10.623},
+  {"kind": "en", "sentence": 2, "start": 11.319, "end": 11.988},
+  {"kind": "target", "sentence": 3, "start": 13.011, "end": 14.932},
+  {"kind": "en", "sentence": 3, "start": 15.694, "end": 17.453},
+  {"kind": "target", "sentence": 4, "start": 18.432, "end": 19.713},
+  {"kind": "en", "sentence": 4, "start": 20.428, "end": 21.213},
+  {"kind": "target", "sentence": 5, "start": 22.26, "end": 23.807},
+  {"kind": "en", "sentence": 5, "start": 24.527, "end": 25.466},
+  {"kind": "target", "sentence": 6, "start": 26.511, "end": 28.217},
+  {"kind": "en", "sentence": 6, "start": 28.831, "end": 29.721},
+  {"kind": "target", "sentence": 7, "start": 30.773, "end": 34.047},
+  {"kind": "en", "sentence": 7, "start": 34.635, "end": 36.24},
+  {"kind": "target", "sentence": 8, "start": 37.247, "end": 38.822},
+  {"kind": "en", "sentence": 8, "start": 39.565, "end": 40.591},
+  {"kind": "target", "sentence": 9, "start": 41.66, "end": 42.846},
+  {"kind": "en", "sentence": 9, "start": 43.6, "end": 44.493}
+ ]
+}

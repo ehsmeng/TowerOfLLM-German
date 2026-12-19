@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 454,
+ "audio": "00454 lebt.mp3",
+ "audio_sha256": "a8b6d90d01c47a0ea8936ace98a7bd99ffb77e53db813807722f4ae987d31e7a",
+ "duration": 45.1,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.48},
+  {"kind": "target", "sentence": 0, "start": 2.14, "end": 3.384},
+  {"kind": "en", "sentence": 0, "start": 3.928, "end": 4.734},
+  {"kind": "target", "sentence": 1, "start": 5.659, "end": 8.2},
+  {"kind": "en", "sentence": 1, "start": 8.925, "end": 10.094},
+  {"kind": "target", "sentence": 2, "start": 11.025, "end": 12.087},
+  {"kind": "en", "sentence": 2, "start": 12.62, "end": 13.393},
+  {"kind": "target", "sentence": 3, "start": 14.386, "end": 15.48},
+  {"kind": "en", "sentence": 3, "start": 16.18, "end": 17.214},
+  {"kind": "target", "sentence": 4, "start": 18.219, "end": 20.521},
+  {"kind": "en", "sentence": 4, "start": 21.247, "end": 22.949},
+  {"kind": "target", "sentence": 5, "start": 23.901, "end": 25.763},
+  {"kind": "en", "sentence": 5, "start": 26.508, "end": 27.86},
+  {"kind": "target", "sentence": 6, "start": 28.801, "end": 30.182},
+  {"kind": "en", "sentence": 6, "start": 30.862, "end": 32.053},
+  {"kind": "target", "sentence": 7, "start": 33.019, "end": 34.289},
+  {"kind": "en", "sentence": 7, "start": 35.037, "end": 36.131},
+  {"kind": "target", "sentence": 8, "start": 37.099, "end": 38.526},
+  {"kind": "en", "sentence": 8, "start": 39.055, "end": 40.038},
+  {"kind": "target", "sentence": 9, "start": 40.964, "end": 42.369},
+  {"kind": "en", "sentence": 9, "start": 42.898, "end": 44.163}
+ ]
+}

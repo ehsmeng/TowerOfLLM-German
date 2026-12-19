@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 499,
+ "audio": "00499 Garten.mp3",
+ "audio_sha256": "27ba743e596f9f6dcb2c49c0269c07db8141df01bbcdf89fb2fac8275451d9d2",
+ "duration": 52.6,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.496},
+  {"kind": "target", "sentence": 0, "start": 2.133, "end": 3.987},
+  {"kind": "en", "sentence": 0, "start": 4.668, "end": 5.946},
+  {"kind": "target", "sentence": 1, "start": 6.957, "end": 9.006},
+  {"kind": "en", "sentence": 1, "start": 9.649, "end": 10.544},
+  {"kind": "target", "sentence": 2, "start": 11.571, "end": 13.062},
+  {"kind": "en", "sentence": 2, "start": 13.752, "end": 15.078},
+  {"kind": "target", "sentence": 3, "start": 16.129, "end": 18.735},
+  {"kind": "en", "sentence": 3, "start": 19.452, "end": 21.019},
+  {"kind": "target", "sentence": 4, "start": 22.031, "end": 23.855},
+  {"kind": "en", "sentence": 4, "start": 24.517, "end": 25.817},
+  {"kind": "target", "sentence": 5, "start": 26.794, "end": 28.445},
+  {"kind": "en", "sentence": 5, "start": 29.047, "end": 29.965},
+  {"kind": "target", "sentence": 6, "start": 30.978, "end": 33.094},
+  {"kind": "en", "sentence": 6, "start": 33.815, "end": 34.935},
+  {"kind": "target", "sentence": 7, "start": 35.991, "end": 38.941},
+  {"kind": "en", "sentence": 7, "start": 39.592, "end": 41.511},
+  {"kind": "target", "sentence": 8, "start": 42.512, "end": 44.987},
+  {"kind": "en", "sentence": 8, "start": 45.741, "end": 47.487},
+  {"kind": "target", "sentence": 9, "start": 48.461, "end": 49.841},
+  {"kind": "en", "sentence": 9, "start": 50.618, "end": 51.637}
+ ]
+}

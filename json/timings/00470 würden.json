@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 470,
+ "audio": "00470 würden.mp3",
+ "audio_sha256": "215c514fd0f22da6ece549b1e46fdfc2bd2caa3342e50b3fbc6414b98ed6a1d4",
+ "duration": 49.98,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.553},
+  {"kind": "target", "sentence": 0, "start": 2.132, "end": 3.386},
+  {"kind": "en", "sentence": 0, "start": 3.973, "end": 4.533},
+  {"kind": "target", "sentence": 1, "start": 5.651, "end": 7.019},
+  {"kind": "en", "sentence": 1, "start": 7.608, "end": 8.407},
+  {"kind": "target", "sentence": 2, "start": 9.391, "end": 12.258},
+  {"kind": "en", "sentence": 2, "start": 12.94, "end": 14.356},
+  {"kind": "target", "sentence": 3, "start": 15.466, "end": 16.843},
+  {"kind": "en", "sentence": 3, "start": 17.425, "end": 18.518},
+  {"kind": "target", "sentence": 4, "start": 19.572, "end": 21.053},
+  {"kind": "en", "sentence": 4, "start": 21.683, "end": 22.481},
+  {"kind": "target", "sentence": 5, "start": 23.621, "end": 24.804},
+  {"kind": "en", "sentence": 5, "start": 25.479, "end": 26.147},
+  {"kind": "target", "sentence": 6, "start": 27.162, "end": 30.134},
+  {"kind": "en", "sentence": 6, "start": 30.717, "end": 32.39},
+  {"kind": "target", "sentence": 7, "start": 33.365, "end": 35.98},
+  {"kind": "en", "sentence": 7, "start": 36.697, "end": 38.359},
+  {"kind": "target", "sentence": 8, "start": 39.364, "end": 41.472},
+  {"kind": "en", "sentence": 8, "start": 42.12, "end": 43.075},
+  {"kind": "target", "sentence": 9, "start": 44.162, "end": 46.66},
+  {"kind": "en", "sentence": 9, "start": 47.343, "end": 48.928}
+ ]
+}

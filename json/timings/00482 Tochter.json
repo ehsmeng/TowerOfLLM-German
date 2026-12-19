@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 482,
+ "audio": "00482 Tochter.mp3",
+ "audio_sha256": "84041ab3e868f30bc78a651cb68ed65323083f73a331ef49b58258e847687387",
+ "duration": 50.24,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.523},
+  {"kind": "target", "sentence": 0, "start": 2.169, "end": 3.583},
+  {"kind": "en", "sentence": 0, "start": 4.267, "end": 5.122},
+  {"kind": "target", "sentence": 1, "start": 6.069, "end": 8.328},
+  {"kind": "en", "sentence": 1, "start": 9.027, "end": 10.385},
+  {"kind": "target", "sentence": 2, "start": 11.444, "end": 12.781},
+  {"kind": "en", "sentence": 2, "start": 13.457, "end": 14.188},
+  {"kind": "target", "sentence": 3, "start": 15.21, "end": 17.83},
+  {"kind": "en", "sentence": 3, "start": 18.56, "end": 20.221},
+  {"kind": "target", "sentence": 4, "start": 21.26, "end": 22.805},
+  {"kind": "en", "sentence": 4, "start": 23.478, "end": 24.486},
+  {"kind": "target", "sentence": 5, "start": 25.523, "end": 27.948},
+  {"kind": "en", "sentence": 5, "start": 28.62, "end": 30.121},
+  {"kind": "target", "sentence": 6, "start": 31.17, "end": 33.147},
+  {"kind": "en", "sentence": 6, "start": 33.682, "end": 34.887},
+  {"kind": "target", "sentence": 7, "start": 35.821, "end": 37.838},
+  {"kind": "en", "sentence": 7, "start": 38.526, "end": 39.668},
+  {"kind": "target", "sentence": 8, "start": 40.667, "end": 43.406},
+  {"kind": "en", "sentence": 8, "start": 44.035, "end": 45.428},
+  {"kind": "target", "sentence": 9, "start": 46.422, "end": 47.711},
+  {"kind": "en", "sentence": 9, "start": 48.45, "end": 49.309}
+ ]
+}
