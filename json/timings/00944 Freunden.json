@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 944,
+ "audio": "00944 Freunden.mp3",
+ "audio_sha256": "22ed497435d7335b76820214187d0eb13aa41840d9223b45a1f8618a4d02efe3",
+ "duration": 49.35,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.582},
+  {"kind": "target", "sentence": 0, "start": 2.212, "end": 4.942},
+  {"kind": "en", "sentence": 0, "start": 5.562, "end": 6.979},
+  {"kind": "target", "sentence": 1, "start": 8.05, "end": 9.727},
+  {"kind": "en", "sentence": 1, "start": 10.387, "end": 11.362},
+  {"kind": "target", "sentence": 2, "start": 12.389, "end": 13.856},
+  {"kind": "en", "sentence": 2, "start": 14.475, "end": 15.626},
+  {"kind": "target", "sentence": 3, "start": 16.552, "end": 19.452},
+  {"kind": "en", "sentence": 3, "start": 20.138, "end": 21.723},
+  {"kind": "target", "sentence": 4, "start": 22.822, "end": 25.187},
+  {"kind": "en", "sentence": 4, "start": 25.769, "end": 26.999},
+  {"kind": "target", "sentence": 5, "start": 27.93, "end": 29.991},
+  {"kind": "en", "sentence": 5, "start": 30.531, "end": 31.776},
+  {"kind": "target", "sentence": 6, "start": 32.714, "end": 35.053},
+  {"kind": "en", "sentence": 6, "start": 35.596, "end": 36.895},
+  {"kind": "target", "sentence": 7, "start": 37.872, "end": 40.124},
+  {"kind": "en", "sentence": 7, "start": 40.769, "end": 42.39},
+  {"kind": "target", "sentence": 8, "start": 43.375, "end": 46.312},
+  {"kind": "en", "sentence": 8, "start": 46.862, "end": 48.388}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 954,
+ "audio": "00954 Klasse.mp3",
+ "audio_sha256": "341976be8c027ffa62e03da665409b649f22e39c25c8acd5d8cb9846eca98d04",
+ "duration": 54.85,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.482},
+  {"kind": "target", "sentence": 0, "start": 2.125, "end": 3.59},
+  {"kind": "en", "sentence": 0, "start": 4.328, "end": 5.259},
+  {"kind": "target", "sentence": 1, "start": 6.308, "end": 8.462},
+  {"kind": "en", "sentence": 1, "start": 9.152, "end": 10.441},
+  {"kind": "target", "sentence": 2, "start": 11.428, "end": 13.433},
+  {"kind": "en", "sentence": 2, "start": 14.181, "end": 15.569},
+  {"kind": "target", "sentence": 3, "start": 16.57, "end": 19.042},
+  {"kind": "en", "sentence": 3, "start": 19.773, "end": 21.161},
+  {"kind": "target", "sentence": 4, "start": 22.215, "end": 25.591},
+  {"kind": "en", "sentence": 4, "start": 26.262, "end": 27.62},
+  {"kind": "target", "sentence": 5, "start": 28.599, "end": 30.837},
+  {"kind": "en", "sentence": 5, "start": 31.561, "end": 33.111},
+  {"kind": "target", "sentence": 6, "start": 34.092, "end": 36.127},
+  {"kind": "en", "sentence": 6, "start": 36.81, "end": 38.058},
+  {"kind": "target", "sentence": 7, "start": 39.089, "end": 42.28},
+  {"kind": "en", "sentence": 7, "start": 42.978, "end": 45.019},
+  {"kind": "target", "sentence": 8, "start": 45.957, "end": 47.908},
+  {"kind": "en", "sentence": 8, "start": 48.54, "end": 49.936},
+  {"kind": "target", "sentence": 9, "start": 50.877, "end": 52.282},
+  {"kind": "en", "sentence": 9, "start": 52.911, "end": 53.77}
+ ]
+}

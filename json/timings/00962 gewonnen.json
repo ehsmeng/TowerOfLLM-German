@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 962,
+ "audio": "00962 gewonnen.mp3",
+ "audio_sha256": "f0e58ce0b3ed75744e0e1fec341535eb262aec90011bd98718603f92e6ed0052",
+ "duration": 44.58,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.5},
+  {"kind": "target", "sentence": 0, "start": 2.16, "end": 3.207},
+  {"kind": "en", "sentence": 0, "start": 3.856, "end": 4.536},
+  {"kind": "target", "sentence": 1, "start": 5.463, "end": 6.595},
+  {"kind": "en", "sentence": 1, "start": 7.287, "end": 7.795},
+  {"kind": "target", "sentence": 2, "start": 8.819, "end": 10.289},
+  {"kind": "en", "sentence": 2, "start": 10.962, "end": 11.623},
+  {"kind": "target", "sentence": 3, "start": 12.701, "end": 14.659},
+  {"kind": "en", "sentence": 3, "start": 15.33, "end": 16.515},
+  {"kind": "target", "sentence": 4, "start": 17.51, "end": 19.635},
+  {"kind": "en", "sentence": 4, "start": 20.319, "end": 21.556},
+  {"kind": "target", "sentence": 5, "start": 22.498, "end": 24.088},
+  {"kind": "en", "sentence": 5, "start": 24.86, "end": 25.848},
+  {"kind": "target", "sentence": 6, "start": 26.844, "end": 28.375},
+  {"kind": "en", "sentence": 6, "start": 29.038, "end": 29.838},
+  {"kind": "target", "sentence": 7, "start": 30.868, "end": 32.447},
+  {"kind": "en", "sentence": 7, "start": 33.126, "end": 33.909},
+  {"kind": "target", "sentence": 8, "start": 34.962, "end": 37.135},
+  {"kind": "en", "sentence": 8, "start": 37.823, "end": 38.829},
+  {"kind": "target", "sentence": 9, "start": 39.788, "end": 41.677},
+  {"kind": "en", "sentence": 9, "start": 42.344, "end": 43.483}
+ ]
+}

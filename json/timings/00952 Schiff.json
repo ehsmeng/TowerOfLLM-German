@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 952,
+ "audio": "00952 Schiff.mp3",
+ "audio_sha256": "0b7ec56d93ed84a4a0ec7613f4a9045745f77341f407f082f2a3409f777829e2",
+ "duration": 52.22,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.468},
+  {"kind": "target", "sentence": 0, "start": 2.139, "end": 3.958},
+  {"kind": "en", "sentence": 0, "start": 4.497, "end": 5.592},
+  {"kind": "target", "sentence": 1, "start": 6.603, "end": 8.978},
+  {"kind": "en", "sentence": 1, "start": 9.582, "end": 10.659},
+  {"kind": "target", "sentence": 2, "start": 11.701, "end": 13.454},
+  {"kind": "en", "sentence": 2, "start": 14.141, "end": 15.296},
+  {"kind": "target", "sentence": 3, "start": 16.232, "end": 17.881},
+  {"kind": "en", "sentence": 3, "start": 18.504, "end": 19.523},
+  {"kind": "target", "sentence": 4, "start": 20.558, "end": 22.945},
+  {"kind": "en", "sentence": 4, "start": 23.524, "end": 24.669},
+  {"kind": "target", "sentence": 5, "start": 25.725, "end": 28.228},
+  {"kind": "en", "sentence": 5, "start": 29.011, "end": 30.087},
+  {"kind": "target", "sentence": 6, "start": 31.102, "end": 33.53},
+  {"kind": "en", "sentence": 6, "start": 34.185, "end": 36.41},
+  {"kind": "target", "sentence": 7, "start": 37.478, "end": 41.951},
+  {"kind": "en", "sentence": 7, "start": 42.516, "end": 44.47},
+  {"kind": "target", "sentence": 8, "start": 45.561, "end": 48.837},
+  {"kind": "en", "sentence": 8, "start": 49.479, "end": 51.219}
+ ]
+}

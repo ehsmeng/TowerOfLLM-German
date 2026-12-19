@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 928,
+ "audio": "00928 Firma.mp3",
+ "audio_sha256": "436265b1f4754c2f46d3adb3f8ad20e65bd4f12b790ee562dfd71e65dc0307bb",
+ "duration": 49.49,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.456},
+  {"kind": "target", "sentence": 0, "start": 2.07, "end": 4.465},
+  {"kind": "en", "sentence": 0, "start": 5.098, "end": 6.235},
+  {"kind": "target", "sentence": 1, "start": 7.213, "end": 9.022},
+  {"kind": "en", "sentence": 1, "start": 9.64, "end": 11.004},
+  {"kind": "target", "sentence": 2, "start": 11.97, "end": 13.206},
+  {"kind": "en", "sentence": 2, "start": 13.806, "end": 14.803},
+  {"kind": "target", "sentence": 3, "start": 15.831, "end": 18.723},
+  {"kind": "en", "sentence": 3, "start": 19.411, "end": 21.449},
+  {"kind": "target", "sentence": 4, "start": 22.461, "end": 24.312},
+  {"kind": "en", "sentence": 4, "start": 24.953, "end": 26.473},
+  {"kind": "target", "sentence": 5, "start": 27.412, "end": 29.447},
+  {"kind": "en", "sentence": 5, "start": 29.98, "end": 31.2},
+  {"kind": "target", "sentence": 6, "start": 32.142, "end": 34.563},
+  {"kind": "en", "sentence": 6, "start": 35.2, "end": 36.586},
+  {"kind": "target", "sentence": 7, "start": 37.652, "end": 40.248},
+  {"kind": "en", "sentence": 7, "start": 40.88, "end": 42.49},
+  {"kind": "target", "sentence": 8, "start": 43.492, "end": 46.283},
+  {"kind": "en", "sentence": 8, "start": 46.949, "end": 48.474}
+ ]
+}

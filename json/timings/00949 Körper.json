@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 949,
+ "audio": "00949 Körper.mp3",
+ "audio_sha256": "4fa51db14337a02aa80fc6d7655e3fa6bcef05ae3ac1908d2ff99fe17b927952",
+ "duration": 37.84,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.473},
+  {"kind": "target", "sentence": 0, "start": 2.0, "end": 3.42},
+  {"kind": "en", "sentence": 0, "start": 4.093, "end": 5.101},
+  {"kind": "target", "sentence": 1, "start": 6.127, "end": 8.13},
+  {"kind": "en", "sentence": 1, "start": 8.761, "end": 10.215},
+  {"kind": "target", "sentence": 2, "start": 11.199, "end": 13.571},
+  {"kind": "en", "sentence": 2, "start": 14.322, "end": 15.845},
+  {"kind": "target", "sentence": 3, "start": 16.88, "end": 18.495},
+  {"kind": "en", "sentence": 3, "start": 19.24, "end": 20.194},
+  {"kind": "target", "sentence": 4, "start": 21.266, "end": 22.843},
+  {"kind": "en", "sentence": 4, "start": 23.468, "end": 24.573},
+  {"kind": "target", "sentence": 5, "start": 25.542, "end": 29.273},
+  {"kind": "en", "sentence": 5, "start": 29.958, "end": 31.916},
+  {"kind": "target", "sentence": 6, "start": 32.941, "end": 35.194},
+  {"kind": "en", "sentence": 6, "start": 35.752, "end": 36.787}
+ ]
+}

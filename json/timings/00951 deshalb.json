@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 951,
+ "audio": "00951 deshalb.mp3",
+ "audio_sha256": "a1c3282dec2667ce314a8709b255f02df5f44d6d9c992bfd50dcd53afc8f6b27",
+ "duration": 60.94,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.545},
+  {"kind": "target", "sentence": 0, "start": 2.081, "end": 4.831},
+  {"kind": "en", "sentence": 0, "start": 5.51, "end": 6.759},
+  {"kind": "target", "sentence": 1, "start": 7.782, "end": 10.729},
+  {"kind": "en", "sentence": 1, "start": 11.374, "end": 12.747},
+  {"kind": "target", "sentence": 2, "start": 13.863, "end": 16.754},
+  {"kind": "en", "sentence": 2, "start": 17.327, "end": 18.921},
+  {"kind": "target", "sentence": 3, "start": 19.94, "end": 23.914},
+  {"kind": "en", "sentence": 3, "start": 24.45, "end": 26.163},
+  {"kind": "target", "sentence": 4, "start": 27.245, "end": 28.531},
+  {"kind": "en", "sentence": 4, "start": 29.218, "end": 29.994},
+  {"kind": "target", "sentence": 5, "start": 31.082, "end": 33.303},
+  {"kind": "en", "sentence": 5, "start": 33.949, "end": 35.675},
+  {"kind": "target", "sentence": 6, "start": 36.618, "end": 40.077},
+  {"kind": "en", "sentence": 6, "start": 40.649, "end": 42.75},
+  {"kind": "target", "sentence": 7, "start": 43.766, "end": 48.065},
+  {"kind": "en", "sentence": 7, "start": 48.619, "end": 51.065},
+  {"kind": "target", "sentence": 8, "start": 51.999, "end": 53.72},
+  {"kind": "en", "sentence": 8, "start": 54.263, "end": 55.451},
+  {"kind": "target", "sentence": 9, "start": 56.405, "end": 57.998},
+  {"kind": "en", "sentence": 9, "start": 58.746, "end": 59.921}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 932,
+ "audio": "00932 Zeitung.mp3",
+ "audio_sha256": "05f81e954b48c65b7fa9a8fe860276a0cfd13ec03a166d16df9779092b76d3a6",
+ "duration": 44.58,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.554},
+  {"kind": "target", "sentence": 0, "start": 2.258, "end": 3.688},
+  {"kind": "en", "sentence": 0, "start": 4.389, "end": 5.332},
+  {"kind": "target", "sentence": 1, "start": 6.272, "end": 7.918},
+  {"kind": "en", "sentence": 1, "start": 8.644, "end": 9.716},
+  {"kind": "target", "sentence": 2, "start": 10.636, "end": 12.065},
+  {"kind": "en", "sentence": 2, "start": 12.872, "end": 13.839},
+  {"kind": "target", "sentence": 3, "start": 14.837, "end": 17.954},
+  {"kind": "en", "sentence": 3, "start": 18.686, "end": 20.45},
+  {"kind": "target", "sentence": 4, "start": 21.481, "end": 23.176},
+  {"kind": "en", "sentence": 4, "start": 23.931, "end": 24.966},
+  {"kind": "target", "sentence": 5, "start": 25.963, "end": 27.3},
+  {"kind": "en", "sentence": 5, "start": 28.001, "end": 28.969},
+  {"kind": "target", "sentence": 6, "start": 29.939, "end": 31.972},
+  {"kind": "en", "sentence": 6, "start": 32.65, "end": 33.79},
+  {"kind": "target", "sentence": 7, "start": 34.726, "end": 36.828},
+  {"kind": "en", "sentence": 7, "start": 37.539, "end": 38.677},
+  {"kind": "target", "sentence": 8, "start": 39.597, "end": 41.557},
+  {"kind": "en", "sentence": 8, "start": 42.177, "end": 43.547}
+ ]
+}

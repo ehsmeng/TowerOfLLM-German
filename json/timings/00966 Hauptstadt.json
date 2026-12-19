@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 966,
+ "audio": "00966 Hauptstadt.mp3",
+ "audio_sha256": "16c6422ebb226ac60aae27196be4415d5b2b6eb4c6318749cd33970fe222049b",
+ "duration": 40.96,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.59},
+  {"kind": "target", "sentence": 0, "start": 2.241, "end": 4.696},
+  {"kind": "en", "sentence": 0, "start": 5.239, "end": 6.676},
+  {"kind": "target", "sentence": 1, "start": 7.644, "end": 9.568},
+  {"kind": "en", "sentence": 1, "start": 10.101, "end": 11.627},
+  {"kind": "target", "sentence": 2, "start": 12.558, "end": 13.982},
+  {"kind": "en", "sentence": 2, "start": 14.664, "end": 15.914},
+  {"kind": "target", "sentence": 3, "start": 16.905, "end": 19.178},
+  {"kind": "en", "sentence": 3, "start": 19.904, "end": 21.303},
+  {"kind": "target", "sentence": 4, "start": 22.338, "end": 25.127},
+  {"kind": "en", "sentence": 4, "start": 25.831, "end": 27.614},
+  {"kind": "target", "sentence": 5, "start": 28.541, "end": 31.05},
+  {"kind": "en", "sentence": 5, "start": 31.719, "end": 32.927},
+  {"kind": "target", "sentence": 6, "start": 33.918, "end": 37.11},
+  {"kind": "en", "sentence": 6, "start": 37.757, "end": 39.921}
+ ]
+}

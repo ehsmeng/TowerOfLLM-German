@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 960,
+ "audio": "00960 Frühstück.mp3",
+ "audio_sha256": "f6a8aaa496b92966178d63fb1e1ab0ebfbaef17602c38c3f85706bbf7612a47a",
+ "duration": 57.84,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.527},
+  {"kind": "target", "sentence": 0, "start": 2.228, "end": 3.89},
+  {"kind": "en", "sentence": 0, "start": 4.623, "end": 5.552},
+  {"kind": "target", "sentence": 1, "start": 6.477, "end": 8.068},
+  {"kind": "en", "sentence": 1, "start": 8.611, "end": 9.397},
+  {"kind": "target", "sentence": 2, "start": 10.429, "end": 12.285},
+  {"kind": "en", "sentence": 2, "start": 12.963, "end": 14.147},
+  {"kind": "target", "sentence": 3, "start": 15.069, "end": 17.538},
+  {"kind": "en", "sentence": 3, "start": 18.169, "end": 19.513},
+  {"kind": "target", "sentence": 4, "start": 20.491, "end": 22.575},
+  {"kind": "en", "sentence": 4, "start": 23.131, "end": 25.074},
+  {"kind": "target", "sentence": 5, "start": 26.008, "end": 28.445},
+  {"kind": "en", "sentence": 5, "start": 29.157, "end": 30.729},
+  {"kind": "target", "sentence": 6, "start": 31.791, "end": 35.214},
+  {"kind": "en", "sentence": 6, "start": 35.851, "end": 38.203},
+  {"kind": "target", "sentence": 7, "start": 39.25, "end": 41.765},
+  {"kind": "en", "sentence": 7, "start": 42.412, "end": 43.765},
+  {"kind": "target", "sentence": 8, "start": 44.706, "end": 47.357},
+  {"kind": "en", "sentence": 8, "start": 48.119, "end": 49.615},
+  {"kind": "target", "sentence": 9, "start": 50.563, "end": 54.17},
+  {"kind": "en", "sentence": 9, "start": 54.82, "end": 56.91}
+ ]
+}

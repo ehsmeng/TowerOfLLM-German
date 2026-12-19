@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 946,
+ "audio": "00946 Seele.mp3",
+ "audio_sha256": "3e258096b63cb35cdd5657a949ef9141cd294d052cb9f10f8d3b83fd2d054d87",
+ "duration": 30.02,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.712},
+  {"kind": "target", "sentence": 0, "start": 2.281, "end": 4.008},
+  {"kind": "en", "sentence": 0, "start": 4.795, "end": 6.104},
+  {"kind": "target", "sentence": 1, "start": 7.159, "end": 9.05},
+  {"kind": "en", "sentence": 1, "start": 9.785, "end": 10.789},
+  {"kind": "target", "sentence": 2, "start": 11.786, "end": 13.258},
+  {"kind": "en", "sentence": 2, "start": 13.961, "end": 15.086},
+  {"kind": "target", "sentence": 3, "start": 16.11, "end": 18.066},
+  {"kind": "en", "sentence": 3, "start": 18.776, "end": 20.113},
+  {"kind": "target", "sentence": 4, "start": 21.16, "end": 22.704},
+  {"kind": "en", "sentence": 4, "start": 23.444, "end": 24.186},
+  {"kind": "target", "sentence": 5, "start": 25.233, "end": 27.157},
+  {"kind": "en", "sentence": 5, "start": 27.742, "end": 29.022}
+ ]
+}

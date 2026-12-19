@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 930,
+ "audio": "00930 Party.mp3",
+ "audio_sha256": "4afde679c6c49c333ac0ac775f9f3580f635b65bac31f6638d7dc66a478f96a3",
+ "duration": 52.23,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.503},
+  {"kind": "target", "sentence": 0, "start": 2.16, "end": 3.421},
+  {"kind": "en", "sentence": 0, "start": 4.062, "end": 5.071},
+  {"kind": "target", "sentence": 1, "start": 6.074, "end": 8.333},
+  {"kind": "en", "sentence": 1, "start": 8.979, "end": 10.115},
+  {"kind": "target", "sentence": 2, "start": 11.159, "end": 12.89},
+  {"kind": "en", "sentence": 2, "start": 13.691, "end": 14.894},
+  {"kind": "target", "sentence": 3, "start": 15.858, "end": 18.074},
+  {"kind": "en", "sentence": 3, "start": 18.69, "end": 19.848},
+  {"kind": "target", "sentence": 4, "start": 20.811, "end": 23.298},
+  {"kind": "en", "sentence": 4, "start": 23.921, "end": 24.93},
+  {"kind": "target", "sentence": 5, "start": 25.928, "end": 28.347},
+  {"kind": "en", "sentence": 5, "start": 28.953, "end": 30.303},
+  {"kind": "target", "sentence": 6, "start": 31.317, "end": 32.972},
+  {"kind": "en", "sentence": 6, "start": 33.627, "end": 34.847},
+  {"kind": "target", "sentence": 7, "start": 35.97, "end": 37.999},
+  {"kind": "en", "sentence": 7, "start": 38.651, "end": 40.266},
+  {"kind": "target", "sentence": 8, "start": 41.274, "end": 43.774},
+  {"kind": "en", "sentence": 8, "start": 44.365, "end": 45.419},
+  {"kind": "target", "sentence": 9, "start": 46.501, "end": 49.225},
+  {"kind": "en", "sentence": 9, "start": 49.855, "end": 51.244}
+ ]
+}
