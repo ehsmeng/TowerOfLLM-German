@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 772,
+ "audio": "00772 Abendessen.mp3",
+ "audio_sha256": "dd0f93e54dd4b184509a5ed3eeb51cbd702be25cc1e4ca55cb8b45907ba53f44",
+ "duration": 51.15,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.758},
+  {"kind": "target", "sentence": 0, "start": 2.355, "end": 4.211},
+  {"kind": "en", "sentence": 0, "start": 4.788, "end": 5.493},
+  {"kind": "target", "sentence": 1, "start": 6.514, "end": 8.335},
+  {"kind": "en", "sentence": 1, "start": 9.008, "end": 9.63},
+  {"kind": "target", "sentence": 2, "start": 10.621, "end": 12.233},
+  {"kind": "en", "sentence": 2, "start": 12.819, "end": 13.76},
+  {"kind": "target", "sentence": 3, "start": 14.792, "end": 17.684},
+  {"kind": "en", "sentence": 3, "start": 18.303, "end": 19.882},
+  {"kind": "target", "sentence": 4, "start": 20.931, "end": 22.78},
+  {"kind": "en", "sentence": 4, "start": 23.478, "end": 24.18},
+  {"kind": "target", "sentence": 5, "start": 25.23, "end": 27.554},
+  {"kind": "en", "sentence": 5, "start": 28.27, "end": 29.53},
+  {"kind": "target", "sentence": 6, "start": 30.651, "end": 32.799},
+  {"kind": "en", "sentence": 6, "start": 33.368, "end": 34.462},
+  {"kind": "target", "sentence": 7, "start": 35.479, "end": 38.069},
+  {"kind": "en", "sentence": 7, "start": 38.74, "end": 39.967},
+  {"kind": "target", "sentence": 8, "start": 40.994, "end": 42.38},
+  {"kind": "en", "sentence": 8, "start": 43.074, "end": 43.835},
+  {"kind": "target", "sentence": 9, "start": 44.811, "end": 47.963},
+  {"kind": "en", "sentence": 9, "start": 48.648, "end": 50.17}
+ ]
+}

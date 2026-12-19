@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 799,
+ "audio": "00799 König.mp3",
+ "audio_sha256": "ac472fd805533e87a1cc975d5d37839a49870336d95d6e1c32e09bd5ac9c9492",
+ "duration": 49.5,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.453},
+  {"kind": "target", "sentence": 0, "start": 2.211, "end": 4.038},
+  {"kind": "en", "sentence": 0, "start": 4.833, "end": 6.409},
+  {"kind": "target", "sentence": 1, "start": 7.43, "end": 8.97},
+  {"kind": "en", "sentence": 1, "start": 9.587, "end": 10.256},
+  {"kind": "target", "sentence": 2, "start": 11.328, "end": 13.164},
+  {"kind": "en", "sentence": 2, "start": 13.71, "end": 14.763},
+  {"kind": "target", "sentence": 3, "start": 15.751, "end": 17.438},
+  {"kind": "en", "sentence": 3, "start": 18.188, "end": 19.319},
+  {"kind": "target", "sentence": 4, "start": 20.348, "end": 22.275},
+  {"kind": "en", "sentence": 4, "start": 22.897, "end": 24.075},
+  {"kind": "target", "sentence": 5, "start": 25.078, "end": 27.691},
+  {"kind": "en", "sentence": 5, "start": 28.279, "end": 29.52},
+  {"kind": "target", "sentence": 6, "start": 30.469, "end": 32.489},
+  {"kind": "en", "sentence": 6, "start": 33.097, "end": 34.107},
+  {"kind": "target", "sentence": 7, "start": 35.182, "end": 36.837},
+  {"kind": "en", "sentence": 7, "start": 37.547, "end": 38.636},
+  {"kind": "target", "sentence": 8, "start": 39.619, "end": 41.557},
+  {"kind": "en", "sentence": 8, "start": 42.182, "end": 43.334},
+  {"kind": "target", "sentence": 9, "start": 44.362, "end": 46.517},
+  {"kind": "en", "sentence": 9, "start": 47.26, "end": 48.421}
+ ]
+}

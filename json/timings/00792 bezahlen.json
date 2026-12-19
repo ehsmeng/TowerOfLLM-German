@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 792,
+ "audio": "00792 bezahlen.mp3",
+ "audio_sha256": "1f742695f91bbe21f01f1580f3800ecfb3ba3eeecde416612649286d3483c582",
+ "duration": 46.93,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.749},
+  {"kind": "target", "sentence": 0, "start": 2.35, "end": 4.0},
+  {"kind": "en", "sentence": 0, "start": 4.596, "end": 5.445},
+  {"kind": "target", "sentence": 1, "start": 6.496, "end": 7.918},
+  {"kind": "en", "sentence": 1, "start": 8.555, "end": 9.52},
+  {"kind": "target", "sentence": 2, "start": 10.657, "end": 12.348},
+  {"kind": "en", "sentence": 2, "start": 12.989, "end": 14.168},
+  {"kind": "target", "sentence": 3, "start": 15.094, "end": 16.627},
+  {"kind": "en", "sentence": 3, "start": 17.271, "end": 18.319},
+  {"kind": "target", "sentence": 4, "start": 19.351, "end": 21.638},
+  {"kind": "en", "sentence": 4, "start": 22.281, "end": 23.423},
+  {"kind": "target", "sentence": 5, "start": 24.419, "end": 26.578},
+  {"kind": "en", "sentence": 5, "start": 27.229, "end": 28.686},
+  {"kind": "target", "sentence": 6, "start": 29.617, "end": 31.389},
+  {"kind": "en", "sentence": 6, "start": 32.016, "end": 33.016},
+  {"kind": "target", "sentence": 7, "start": 34.072, "end": 35.207},
+  {"kind": "en", "sentence": 7, "start": 35.868, "end": 36.395},
+  {"kind": "target", "sentence": 8, "start": 37.496, "end": 38.816},
+  {"kind": "en", "sentence": 8, "start": 39.395, "end": 40.031},
+  {"kind": "target", "sentence": 9, "start": 41.027, "end": 43.887},
+  {"kind": "en", "sentence": 9, "start": 44.538, "end": 45.967}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 810,
+ "audio": "00810 stolz.mp3",
+ "audio_sha256": "fa400056711b09576060bc85c8fd3b630cc31ec683a6160288ce02f8ee9f0fdf",
+ "duration": 53.02,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.548},
+  {"kind": "target", "sentence": 0, "start": 2.3, "end": 3.882},
+  {"kind": "en", "sentence": 0, "start": 4.602, "end": 5.414},
+  {"kind": "target", "sentence": 1, "start": 6.48, "end": 8.779},
+  {"kind": "en", "sentence": 1, "start": 9.469, "end": 10.779},
+  {"kind": "target", "sentence": 2, "start": 11.752, "end": 14.045},
+  {"kind": "en", "sentence": 2, "start": 14.695, "end": 15.895},
+  {"kind": "target", "sentence": 3, "start": 17.004, "end": 18.825},
+  {"kind": "en", "sentence": 3, "start": 19.581, "end": 20.462},
+  {"kind": "target", "sentence": 4, "start": 21.573, "end": 23.539},
+  {"kind": "en", "sentence": 4, "start": 24.229, "end": 25.269},
+  {"kind": "target", "sentence": 5, "start": 26.26, "end": 28.064},
+  {"kind": "en", "sentence": 5, "start": 28.709, "end": 29.822},
+  {"kind": "target", "sentence": 6, "start": 30.849, "end": 33.55},
+  {"kind": "en", "sentence": 6, "start": 34.298, "end": 35.596},
+  {"kind": "target", "sentence": 7, "start": 36.68, "end": 38.691},
+  {"kind": "en", "sentence": 7, "start": 39.363, "end": 40.543},
+  {"kind": "target", "sentence": 8, "start": 41.638, "end": 44.239},
+  {"kind": "en", "sentence": 8, "start": 44.928, "end": 46.138},
+  {"kind": "target", "sentence": 9, "start": 47.167, "end": 49.86},
+  {"kind": "en", "sentence": 9, "start": 50.479, "end": 52.007}
+ ]
+}

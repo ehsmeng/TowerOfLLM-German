@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 785,
+ "audio": "00785 Wald.mp3",
+ "audio_sha256": "6b82ac16da74319887c0b4e5187f7f16d64d1711d3f73bbafb801c60d794f55e",
+ "duration": 52.85,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.429},
+  {"kind": "target", "sentence": 0, "start": 2.134, "end": 3.55},
+  {"kind": "en", "sentence": 0, "start": 4.246, "end": 5.264},
+  {"kind": "target", "sentence": 1, "start": 6.192, "end": 7.768},
+  {"kind": "en", "sentence": 1, "start": 8.535, "end": 9.709},
+  {"kind": "target", "sentence": 2, "start": 10.654, "end": 12.994},
+  {"kind": "en", "sentence": 2, "start": 13.654, "end": 14.718},
+  {"kind": "target", "sentence": 3, "start": 15.871, "end": 17.66},
+  {"kind": "en", "sentence": 3, "start": 18.272, "end": 19.717},
+  {"kind": "target", "sentence": 4, "start": 20.7, "end": 22.551},
+  {"kind": "en", "sentence": 4, "start": 23.234, "end": 24.827},
+  {"kind": "target", "sentence": 5, "start": 25.75, "end": 27.34},
+  {"kind": "en", "sentence": 5, "start": 28.065, "end": 29.219},
+  {"kind": "target", "sentence": 6, "start": 30.279, "end": 32.17},
+  {"kind": "en", "sentence": 6, "start": 32.839, "end": 34.459},
+  {"kind": "target", "sentence": 7, "start": 35.429, "end": 37.585},
+  {"kind": "en", "sentence": 7, "start": 38.253, "end": 39.666},
+  {"kind": "target", "sentence": 8, "start": 40.61, "end": 42.587},
+  {"kind": "en", "sentence": 8, "start": 43.222, "end": 44.674},
+  {"kind": "target", "sentence": 9, "start": 45.691, "end": 49.089},
+  {"kind": "en", "sentence": 9, "start": 49.778, "end": 51.872}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 783,
+ "audio": "00783 weder.mp3",
+ "audio_sha256": "b6bdf8355c90f4cc70c9408c5fcb140b32843076182e4cc15f44612b6aca0991",
+ "duration": 45.9,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.471},
+  {"kind": "target", "sentence": 0, "start": 2.069, "end": 3.89},
+  {"kind": "en", "sentence": 0, "start": 4.519, "end": 6.055},
+  {"kind": "target", "sentence": 1, "start": 7.127, "end": 9.47},
+  {"kind": "en", "sentence": 1, "start": 10.282, "end": 11.988},
+  {"kind": "target", "sentence": 2, "start": 12.955, "end": 14.656},
+  {"kind": "en", "sentence": 2, "start": 15.211, "end": 16.736},
+  {"kind": "target", "sentence": 3, "start": 17.773, "end": 20.15},
+  {"kind": "en", "sentence": 3, "start": 20.779, "end": 22.442},
+  {"kind": "target", "sentence": 4, "start": 23.475, "end": 26.017},
+  {"kind": "en", "sentence": 4, "start": 26.671, "end": 28.282},
+  {"kind": "target", "sentence": 5, "start": 29.312, "end": 31.62},
+  {"kind": "en", "sentence": 5, "start": 32.233, "end": 34.156},
+  {"kind": "target", "sentence": 6, "start": 35.21, "end": 37.263},
+  {"kind": "en", "sentence": 6, "start": 37.839, "end": 39.444},
+  {"kind": "target", "sentence": 7, "start": 40.428, "end": 42.595},
+  {"kind": "en", "sentence": 7, "start": 43.249, "end": 44.854}
+ ]
+}

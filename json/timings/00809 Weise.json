@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 809,
+ "audio": "00809 Weise.mp3",
+ "audio_sha256": "fc4b3804417ae02a27c9846faf8b494ed5591bef4f2e4ef207d8aab1de3f4a42",
+ "duration": 48.27,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.581},
+  {"kind": "target", "sentence": 0, "start": 2.293, "end": 3.979},
+  {"kind": "en", "sentence": 0, "start": 4.73, "end": 5.577},
+  {"kind": "target", "sentence": 1, "start": 6.63, "end": 8.956},
+  {"kind": "en", "sentence": 1, "start": 9.551, "end": 10.841},
+  {"kind": "target", "sentence": 2, "start": 11.91, "end": 13.707},
+  {"kind": "en", "sentence": 2, "start": 14.4, "end": 15.157},
+  {"kind": "target", "sentence": 3, "start": 16.273, "end": 18.141},
+  {"kind": "en", "sentence": 3, "start": 18.776, "end": 20.44},
+  {"kind": "target", "sentence": 4, "start": 21.512, "end": 23.684},
+  {"kind": "en", "sentence": 4, "start": 24.312, "end": 25.353},
+  {"kind": "target", "sentence": 5, "start": 26.378, "end": 29.631},
+  {"kind": "en", "sentence": 5, "start": 30.262, "end": 31.441},
+  {"kind": "target", "sentence": 6, "start": 32.378, "end": 34.496},
+  {"kind": "en", "sentence": 6, "start": 35.186, "end": 36.56},
+  {"kind": "target", "sentence": 7, "start": 37.653, "end": 40.249},
+  {"kind": "en", "sentence": 7, "start": 40.884, "end": 42.397},
+  {"kind": "target", "sentence": 8, "start": 43.449, "end": 45.113},
+  {"kind": "en", "sentence": 8, "start": 45.759, "end": 47.236}
+ ]
+}

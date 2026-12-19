@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 786,
+ "audio": "00786 singen.mp3",
+ "audio_sha256": "0a0af60a80189cea6ad921cb367f5b36ac954f939a69e392208339cb063be68d",
+ "duration": 41.66,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.484},
+  {"kind": "target", "sentence": 0, "start": 2.171, "end": 3.432},
+  {"kind": "en", "sentence": 0, "start": 4.082, "end": 4.915},
+  {"kind": "target", "sentence": 1, "start": 5.857, "end": 6.823},
+  {"kind": "en", "sentence": 1, "start": 7.509, "end": 8.07},
+  {"kind": "target", "sentence": 2, "start": 9.091, "end": 10.605},
+  {"kind": "en", "sentence": 2, "start": 11.355, "end": 12.21},
+  {"kind": "target", "sentence": 3, "start": 13.239, "end": 14.959},
+  {"kind": "en", "sentence": 3, "start": 15.607, "end": 16.716},
+  {"kind": "target", "sentence": 4, "start": 17.69, "end": 19.159},
+  {"kind": "en", "sentence": 4, "start": 19.89, "end": 20.916},
+  {"kind": "target", "sentence": 5, "start": 21.939, "end": 23.482},
+  {"kind": "en", "sentence": 5, "start": 24.286, "end": 25.289},
+  {"kind": "target", "sentence": 6, "start": 26.212, "end": 27.775},
+  {"kind": "en", "sentence": 6, "start": 28.47, "end": 29.396},
+  {"kind": "target", "sentence": 7, "start": 30.432, "end": 33.256},
+  {"kind": "en", "sentence": 7, "start": 33.94, "end": 35.254},
+  {"kind": "target", "sentence": 8, "start": 36.239, "end": 38.397},
+  {"kind": "en", "sentence": 8, "start": 39.082, "end": 40.687}
+ ]
+}

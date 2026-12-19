@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 777,
+ "audio": "00777 genommen.mp3",
+ "audio_sha256": "ad817196c657a9708d6ed77c3674a1b68841fc32b193df1a2ec05b66eb715d41",
+ "duration": 44.79,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.507},
+  {"kind": "target", "sentence": 0, "start": 2.034, "end": 3.666},
+  {"kind": "en", "sentence": 0, "start": 4.208, "end": 4.991},
+  {"kind": "target", "sentence": 1, "start": 6.051, "end": 7.551},
+  {"kind": "en", "sentence": 1, "start": 8.119, "end": 8.977},
+  {"kind": "target", "sentence": 2, "start": 9.921, "end": 11.563},
+  {"kind": "en", "sentence": 2, "start": 12.109, "end": 13.202},
+  {"kind": "target", "sentence": 3, "start": 14.132, "end": 15.993},
+  {"kind": "en", "sentence": 3, "start": 16.622, "end": 17.703},
+  {"kind": "target", "sentence": 4, "start": 18.72, "end": 21.234},
+  {"kind": "en", "sentence": 4, "start": 21.813, "end": 23.005},
+  {"kind": "target", "sentence": 5, "start": 23.992, "end": 26.457},
+  {"kind": "en", "sentence": 5, "start": 27.113, "end": 28.567},
+  {"kind": "target", "sentence": 6, "start": 29.551, "end": 31.628},
+  {"kind": "en", "sentence": 6, "start": 32.285, "end": 33.787},
+  {"kind": "target", "sentence": 7, "start": 34.917, "end": 37.609},
+  {"kind": "en", "sentence": 7, "start": 38.213, "end": 39.33},
+  {"kind": "target", "sentence": 8, "start": 40.329, "end": 41.855},
+  {"kind": "en", "sentence": 8, "start": 42.493, "end": 43.707}
+ ]
+}

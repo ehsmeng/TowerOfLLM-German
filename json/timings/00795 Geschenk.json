@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 795,
+ "audio": "00795 Geschenk.mp3",
+ "audio_sha256": "a0186c107f9ea5961d8f87e1c22937fb721159715772646b063b7a0477318615",
+ "duration": 52.7,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.451},
+  {"kind": "target", "sentence": 0, "start": 2.135, "end": 3.754},
+  {"kind": "en", "sentence": 0, "start": 4.389, "end": 5.51},
+  {"kind": "target", "sentence": 1, "start": 6.575, "end": 7.71},
+  {"kind": "en", "sentence": 1, "start": 8.511, "end": 9.317},
+  {"kind": "target", "sentence": 2, "start": 10.332, "end": 12.931},
+  {"kind": "en", "sentence": 2, "start": 13.62, "end": 14.893},
+  {"kind": "target", "sentence": 3, "start": 15.929, "end": 18.402},
+  {"kind": "en", "sentence": 3, "start": 18.989, "end": 20.294},
+  {"kind": "target", "sentence": 4, "start": 21.279, "end": 22.986},
+  {"kind": "en", "sentence": 4, "start": 23.621, "end": 24.643},
+  {"kind": "target", "sentence": 5, "start": 25.729, "end": 27.436},
+  {"kind": "en", "sentence": 5, "start": 28.073, "end": 29.569},
+  {"kind": "target", "sentence": 6, "start": 30.502, "end": 32.552},
+  {"kind": "en", "sentence": 6, "start": 33.287, "end": 35.057},
+  {"kind": "target", "sentence": 7, "start": 35.991, "end": 38.531},
+  {"kind": "en", "sentence": 7, "start": 39.313, "end": 40.719},
+  {"kind": "target", "sentence": 8, "start": 41.728, "end": 43.51},
+  {"kind": "en", "sentence": 8, "start": 44.28, "end": 45.154},
+  {"kind": "target", "sentence": 9, "start": 46.161, "end": 49.502},
+  {"kind": "en", "sentence": 9, "start": 50.151, "end": 51.79}
+ ]
+}

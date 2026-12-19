@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 770,
+ "audio": "00770 verlieren.mp3",
+ "audio_sha256": "948fd8ad2006d241cc58fe41a12bae0f9de8c36e4dd29240186f72630162ffa5",
+ "duration": 50.72,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.719},
+  {"kind": "target", "sentence": 0, "start": 2.414, "end": 4.557},
+  {"kind": "en", "sentence": 0, "start": 5.28, "end": 6.501},
+  {"kind": "target", "sentence": 1, "start": 7.52, "end": 8.957},
+  {"kind": "en", "sentence": 1, "start": 9.703, "end": 10.66},
+  {"kind": "target", "sentence": 2, "start": 11.72, "end": 13.775},
+  {"kind": "en", "sentence": 2, "start": 14.532, "end": 15.536},
+  {"kind": "target", "sentence": 3, "start": 16.641, "end": 18.445},
+  {"kind": "en", "sentence": 3, "start": 19.223, "end": 20.397},
+  {"kind": "target", "sentence": 4, "start": 21.366, "end": 23.047},
+  {"kind": "en", "sentence": 4, "start": 23.841, "end": 24.99},
+  {"kind": "target", "sentence": 5, "start": 25.96, "end": 27.54},
+  {"kind": "en", "sentence": 5, "start": 28.308, "end": 29.083},
+  {"kind": "target", "sentence": 6, "start": 30.086, "end": 31.972},
+  {"kind": "en", "sentence": 6, "start": 32.761, "end": 33.775},
+  {"kind": "target", "sentence": 7, "start": 34.7, "end": 37.621},
+  {"kind": "en", "sentence": 7, "start": 38.19, "end": 39.493},
+  {"kind": "target", "sentence": 8, "start": 40.51, "end": 42.174},
+  {"kind": "en", "sentence": 8, "start": 42.782, "end": 43.824},
+  {"kind": "target", "sentence": 9, "start": 44.862, "end": 47.316},
+  {"kind": "en", "sentence": 9, "start": 47.906, "end": 49.755}
+ ]
+}

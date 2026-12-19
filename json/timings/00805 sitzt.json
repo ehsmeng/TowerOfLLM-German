@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 805,
+ "audio": "00805 sitzt.mp3",
+ "audio_sha256": "17aeba282d54d14fd958a2d9c7c997cadfc802fdf4cc4b9ca0fd009b878f0d3a",
+ "duration": 47.71,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.439},
+  {"kind": "target", "sentence": 0, "start": 1.976, "end": 2.944},
+  {"kind": "en", "sentence": 0, "start": 3.673, "end": 4.298},
+  {"kind": "target", "sentence": 1, "start": 5.288, "end": 6.513},
+  {"kind": "en", "sentence": 1, "start": 7.214, "end": 8.124},
+  {"kind": "target", "sentence": 2, "start": 9.155, "end": 11.133},
+  {"kind": "en", "sentence": 2, "start": 11.939, "end": 13.137},
+  {"kind": "target", "sentence": 3, "start": 14.215, "end": 15.261},
+  {"kind": "en", "sentence": 3, "start": 16.02, "end": 16.671},
+  {"kind": "target", "sentence": 4, "start": 17.736, "end": 19.611},
+  {"kind": "en", "sentence": 4, "start": 20.249, "end": 21.442},
+  {"kind": "target", "sentence": 5, "start": 22.452, "end": 23.916},
+  {"kind": "en", "sentence": 5, "start": 24.551, "end": 25.549},
+  {"kind": "target", "sentence": 6, "start": 26.692, "end": 28.852},
+  {"kind": "en", "sentence": 6, "start": 29.388, "end": 30.964},
+  {"kind": "target", "sentence": 7, "start": 31.89, "end": 33.644},
+  {"kind": "en", "sentence": 7, "start": 34.285, "end": 35.81},
+  {"kind": "target", "sentence": 8, "start": 36.899, "end": 38.41},
+  {"kind": "en", "sentence": 8, "start": 39.113, "end": 40.334},
+  {"kind": "target", "sentence": 9, "start": 41.471, "end": 44.299},
+  {"kind": "en", "sentence": 9, "start": 44.997, "end": 46.667}
+ ]
+}

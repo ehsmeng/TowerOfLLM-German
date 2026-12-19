@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 797,
+ "audio": "00797 Pferd.mp3",
+ "audio_sha256": "c0cd0525408974a7dc553b0929700876b1885b3f6e77d652d35bc994dd20ec10",
+ "duration": 48.56,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.364},
+  {"kind": "target", "sentence": 0, "start": 2.051, "end": 3.784},
+  {"kind": "en", "sentence": 0, "start": 4.449, "end": 5.653},
+  {"kind": "target", "sentence": 1, "start": 6.63, "end": 7.73},
+  {"kind": "en", "sentence": 1, "start": 8.537, "end": 9.34},
+  {"kind": "target", "sentence": 2, "start": 10.289, "end": 12.393},
+  {"kind": "en", "sentence": 2, "start": 12.932, "end": 14.566},
+  {"kind": "target", "sentence": 3, "start": 15.59, "end": 17.371},
+  {"kind": "en", "sentence": 3, "start": 18.139, "end": 19.435},
+  {"kind": "target", "sentence": 4, "start": 20.359, "end": 22.179},
+  {"kind": "en", "sentence": 4, "start": 22.866, "end": 23.836},
+  {"kind": "target", "sentence": 5, "start": 24.768, "end": 26.519},
+  {"kind": "en", "sentence": 5, "start": 27.178, "end": 28.377},
+  {"kind": "target", "sentence": 6, "start": 29.298, "end": 31.36},
+  {"kind": "en", "sentence": 6, "start": 32.092, "end": 33.505},
+  {"kind": "target", "sentence": 7, "start": 34.511, "end": 37.141},
+  {"kind": "en", "sentence": 7, "start": 37.751, "end": 39.277},
+  {"kind": "target", "sentence": 8, "start": 40.286, "end": 41.674},
+  {"kind": "en", "sentence": 8, "start": 42.235, "end": 43.12},
+  {"kind": "target", "sentence": 9, "start": 44.149, "end": 45.971},
+  {"kind": "en", "sentence": 9, "start": 46.658, "end": 47.646}
+ ]
+}

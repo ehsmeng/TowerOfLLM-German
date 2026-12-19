@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 806,
+ "audio": "00806 froh.mp3",
+ "audio_sha256": "1be131ab1edbe9b54bbc978476ebacfd6d60f1d74f9c6d9ef8019160a747cc5e",
+ "duration": 49.85,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.366},
+  {"kind": "target", "sentence": 0, "start": 2.101, "end": 4.203},
+  {"kind": "en", "sentence": 0, "start": 4.849, "end": 5.699},
+  {"kind": "target", "sentence": 1, "start": 6.721, "end": 7.799},
+  {"kind": "en", "sentence": 1, "start": 8.614, "end": 9.493},
+  {"kind": "target", "sentence": 2, "start": 10.479, "end": 12.817},
+  {"kind": "en", "sentence": 2, "start": 13.524, "end": 15.126},
+  {"kind": "target", "sentence": 3, "start": 16.211, "end": 18.272},
+  {"kind": "en", "sentence": 3, "start": 18.943, "end": 20.005},
+  {"kind": "target", "sentence": 4, "start": 20.996, "end": 22.114},
+  {"kind": "en", "sentence": 4, "start": 22.89, "end": 23.413},
+  {"kind": "target", "sentence": 5, "start": 24.432, "end": 26.96},
+  {"kind": "en", "sentence": 5, "start": 27.577, "end": 28.684},
+  {"kind": "target", "sentence": 6, "start": 29.719, "end": 31.422},
+  {"kind": "en", "sentence": 6, "start": 32.244, "end": 33.483},
+  {"kind": "target", "sentence": 7, "start": 34.416, "end": 36.639},
+  {"kind": "en", "sentence": 7, "start": 37.371, "end": 38.209},
+  {"kind": "target", "sentence": 8, "start": 39.22, "end": 41.476},
+  {"kind": "en", "sentence": 8, "start": 42.152, "end": 43.362},
+  {"kind": "target", "sentence": 9, "start": 44.501, "end": 47.099},
+  {"kind": "en", "sentence": 9, "start": 47.763, "end": 48.842}
+ ]
+}
