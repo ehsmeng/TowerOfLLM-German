@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 577,
+ "audio": "00577 Wetter.mp3",
+ "audio_sha256": "0aedb0d0a967d483a14d050c89df0752ee08dbce5f3235932a4b08401e5c274a",
+ "duration": 44.1,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.507},
+  {"kind": "target", "sentence": 0, "start": 2.139, "end": 3.537},
+  {"kind": "en", "sentence": 0, "start": 4.147, "end": 5.052},
+  {"kind": "target", "sentence": 1, "start": 5.987, "end": 7.764},
+  {"kind": "en", "sentence": 1, "start": 8.304, "end": 9.715},
+  {"kind": "target", "sentence": 2, "start": 10.64, "end": 12.606},
+  {"kind": "en", "sentence": 2, "start": 13.28, "end": 14.492},
+  {"kind": "target", "sentence": 3, "start": 15.525, "end": 17.814},
+  {"kind": "en", "sentence": 3, "start": 18.416, "end": 19.678},
+  {"kind": "target", "sentence": 4, "start": 20.78, "end": 21.913},
+  {"kind": "en", "sentence": 4, "start": 22.6, "end": 23.282},
+  {"kind": "target", "sentence": 5, "start": 24.223, "end": 25.988},
+  {"kind": "en", "sentence": 5, "start": 26.686, "end": 27.874},
+  {"kind": "target", "sentence": 6, "start": 28.841, "end": 31.213},
+  {"kind": "en", "sentence": 6, "start": 31.761, "end": 32.89},
+  {"kind": "target", "sentence": 7, "start": 33.926, "end": 35.774},
+  {"kind": "en", "sentence": 7, "start": 36.38, "end": 37.756},
+  {"kind": "target", "sentence": 8, "start": 38.762, "end": 41.174},
+  {"kind": "en", "sentence": 8, "start": 41.789, "end": 43.189}
+ ]
+}

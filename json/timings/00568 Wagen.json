@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 568,
+ "audio": "00568 Wagen.mp3",
+ "audio_sha256": "a2802ca0a5cd6bfbab86d455c07e74e3c4703b2109525aafa55f48f02cdd24b6",
+ "duration": 49.14,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.592},
+  {"kind": "target", "sentence": 0, "start": 2.196, "end": 3.709},
+  {"kind": "en", "sentence": 0, "start": 4.351, "end": 5.059},
+  {"kind": "target", "sentence": 1, "start": 6.055, "end": 8.043},
+  {"kind": "en", "sentence": 1, "start": 8.713, "end": 10.111},
+  {"kind": "target", "sentence": 2, "start": 11.09, "end": 13.166},
+  {"kind": "en", "sentence": 2, "start": 13.91, "end": 14.851},
+  {"kind": "target", "sentence": 3, "start": 15.85, "end": 17.82},
+  {"kind": "en", "sentence": 3, "start": 18.412, "end": 20.057},
+  {"kind": "target", "sentence": 4, "start": 21.032, "end": 22.472},
+  {"kind": "en", "sentence": 4, "start": 23.113, "end": 24.037},
+  {"kind": "target", "sentence": 5, "start": 25.007, "end": 27.508},
+  {"kind": "en", "sentence": 5, "start": 28.087, "end": 29.345},
+  {"kind": "target", "sentence": 6, "start": 30.371, "end": 32.343},
+  {"kind": "en", "sentence": 6, "start": 32.97, "end": 33.859},
+  {"kind": "target", "sentence": 7, "start": 34.97, "end": 37.175},
+  {"kind": "en", "sentence": 7, "start": 37.79, "end": 38.773},
+  {"kind": "target", "sentence": 8, "start": 39.762, "end": 41.574},
+  {"kind": "en", "sentence": 8, "start": 42.31, "end": 43.849},
+  {"kind": "target", "sentence": 9, "start": 44.84, "end": 46.491},
+  {"kind": "en", "sentence": 9, "start": 47.181, "end": 48.224}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 603,
+ "audio": "00603 Zukunft.mp3",
+ "audio_sha256": "06f6e03d0c7a1a0df7fb6da39081b75c94906044004afc9caffcfc4fde80573d",
+ "duration": 51.33,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.497},
+  {"kind": "target", "sentence": 0, "start": 2.022, "end": 3.622},
+  {"kind": "en", "sentence": 0, "start": 4.167, "end": 5.303},
+  {"kind": "target", "sentence": 1, "start": 6.325, "end": 8.441},
+  {"kind": "en", "sentence": 1, "start": 9.006, "end": 10.307},
+  {"kind": "target", "sentence": 2, "start": 11.271, "end": 12.89},
+  {"kind": "en", "sentence": 2, "start": 13.577, "end": 14.865},
+  {"kind": "target", "sentence": 3, "start": 15.788, "end": 17.766},
+  {"kind": "en", "sentence": 3, "start": 18.329, "end": 19.719},
+  {"kind": "target", "sentence": 4, "start": 20.77, "end": 22.708},
+  {"kind": "en", "sentence": 4, "start": 23.241, "end": 24.335},
+  {"kind": "target", "sentence": 5, "start": 25.314, "end": 26.947},
+  {"kind": "en", "sentence": 5, "start": 27.49, "end": 28.725},
+  {"kind": "target", "sentence": 6, "start": 29.686, "end": 31.649},
+  {"kind": "en", "sentence": 6, "start": 32.244, "end": 33.317},
+  {"kind": "target", "sentence": 7, "start": 34.371, "end": 36.546},
+  {"kind": "en", "sentence": 7, "start": 37.093, "end": 38.261},
+  {"kind": "target", "sentence": 8, "start": 39.249, "end": 41.518},
+  {"kind": "en", "sentence": 8, "start": 42.109, "end": 43.879},
+  {"kind": "target", "sentence": 9, "start": 44.809, "end": 47.703},
+  {"kind": "en", "sentence": 9, "start": 48.239, "end": 50.344}
+ ]
+}

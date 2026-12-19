@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 556,
+ "audio": "00556 ließ.mp3",
+ "audio_sha256": "af86350a355739a8779598040e9be8ec76c67d07eae7f72c2f3e8809c762106f",
+ "duration": 44.56,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.458},
+  {"kind": "target", "sentence": 0, "start": 2.182, "end": 3.759},
+  {"kind": "en", "sentence": 0, "start": 4.344, "end": 5.206},
+  {"kind": "target", "sentence": 1, "start": 6.309, "end": 7.675},
+  {"kind": "en", "sentence": 1, "start": 8.362, "end": 9.316},
+  {"kind": "target", "sentence": 2, "start": 10.34, "end": 12.065},
+  {"kind": "en", "sentence": 2, "start": 12.606, "end": 13.877},
+  {"kind": "target", "sentence": 3, "start": 14.823, "end": 17.486},
+  {"kind": "en", "sentence": 3, "start": 18.199, "end": 19.806},
+  {"kind": "target", "sentence": 4, "start": 20.87, "end": 22.182},
+  {"kind": "en", "sentence": 4, "start": 22.719, "end": 23.558},
+  {"kind": "target", "sentence": 5, "start": 24.52, "end": 26.059},
+  {"kind": "en", "sentence": 5, "start": 26.665, "end": 28.019},
+  {"kind": "target", "sentence": 6, "start": 29.149, "end": 31.237},
+  {"kind": "en", "sentence": 6, "start": 31.936, "end": 33.527},
+  {"kind": "target", "sentence": 7, "start": 34.521, "end": 36.827},
+  {"kind": "en", "sentence": 7, "start": 37.418, "end": 38.686},
+  {"kind": "target", "sentence": 8, "start": 39.7, "end": 41.85},
+  {"kind": "en", "sentence": 8, "start": 42.464, "end": 43.656}
+ ]
+}

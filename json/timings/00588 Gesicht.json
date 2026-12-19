@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 588,
+ "audio": "00588 Gesicht.mp3",
+ "audio_sha256": "130db09503225e9b9f479c332421a44410c94c7ff3374edf896fb508c7cf4caf",
+ "duration": 45.69,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.559},
+  {"kind": "target", "sentence": 0, "start": 2.107, "end": 3.496},
+  {"kind": "en", "sentence": 0, "start": 4.137, "end": 5.15},
+  {"kind": "target", "sentence": 1, "start": 6.111, "end": 7.54},
+  {"kind": "en", "sentence": 1, "start": 8.143, "end": 8.898},
+  {"kind": "target", "sentence": 2, "start": 9.882, "end": 11.781},
+  {"kind": "en", "sentence": 2, "start": 12.379, "end": 13.674},
+  {"kind": "target", "sentence": 3, "start": 14.773, "end": 16.926},
+  {"kind": "en", "sentence": 3, "start": 17.537, "end": 18.512},
+  {"kind": "target", "sentence": 4, "start": 19.451, "end": 21.585},
+  {"kind": "en", "sentence": 4, "start": 22.272, "end": 23.37},
+  {"kind": "target", "sentence": 5, "start": 24.291, "end": 25.793},
+  {"kind": "en", "sentence": 5, "start": 26.351, "end": 27.344},
+  {"kind": "target", "sentence": 6, "start": 28.29, "end": 29.947},
+  {"kind": "en", "sentence": 6, "start": 30.54, "end": 31.487},
+  {"kind": "target", "sentence": 7, "start": 32.409, "end": 33.987},
+  {"kind": "en", "sentence": 7, "start": 34.659, "end": 35.474},
+  {"kind": "target", "sentence": 8, "start": 36.436, "end": 38.234},
+  {"kind": "en", "sentence": 8, "start": 38.772, "end": 39.978},
+  {"kind": "target", "sentence": 9, "start": 40.908, "end": 42.771},
+  {"kind": "en", "sentence": 9, "start": 43.383, "end": 44.749}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 560,
+ "audio": "00560 Japan.mp3",
+ "audio_sha256": "d3cd34edfbfd7574274b23e911df0635d12b95c210a5dc01c6ee43d93afd80bd",
+ "duration": 51.23,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.549},
+  {"kind": "target", "sentence": 0, "start": 2.07, "end": 3.757},
+  {"kind": "en", "sentence": 0, "start": 4.279, "end": 5.327},
+  {"kind": "target", "sentence": 1, "start": 6.37, "end": 8.473},
+  {"kind": "en", "sentence": 1, "start": 9.023, "end": 10.847},
+  {"kind": "target", "sentence": 2, "start": 11.832, "end": 13.298},
+  {"kind": "en", "sentence": 2, "start": 13.835, "end": 14.782},
+  {"kind": "target", "sentence": 3, "start": 15.713, "end": 17.407},
+  {"kind": "en", "sentence": 3, "start": 18.174, "end": 19.504},
+  {"kind": "target", "sentence": 4, "start": 20.51, "end": 22.807},
+  {"kind": "en", "sentence": 4, "start": 23.437, "end": 25.174},
+  {"kind": "target", "sentence": 5, "start": 26.217, "end": 27.993},
+  {"kind": "en", "sentence": 5, "start": 28.529, "end": 29.986},
+  {"kind": "target", "sentence": 6, "start": 30.991, "end": 33.05},
+  {"kind": "en", "sentence": 6, "start": 33.72, "end": 34.692},
+  {"kind": "target", "sentence": 7, "start": 35.651, "end": 37.778},
+  {"kind": "en", "sentence": 7, "start": 38.309, "end": 39.793},
+  {"kind": "target", "sentence": 8, "start": 40.851, "end": 42.907},
+  {"kind": "en", "sentence": 8, "start": 43.448, "end": 44.658},
+  {"kind": "target", "sentence": 9, "start": 45.597, "end": 47.977},
+  {"kind": "en", "sentence": 9, "start": 48.512, "end": 50.222}
+ ]
+}

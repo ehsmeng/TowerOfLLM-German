@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 605,
+ "audio": "00605 Sommer.mp3",
+ "audio_sha256": "366f52bf9f2fe00d5b61686fb76ce75e0f394fcf4adee6beb0c4ca09010aed06",
+ "duration": 51.54,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.454},
+  {"kind": "target", "sentence": 0, "start": 2.089, "end": 3.865},
+  {"kind": "en", "sentence": 0, "start": 4.482, "end": 5.826},
+  {"kind": "target", "sentence": 1, "start": 6.952, "end": 8.688},
+  {"kind": "en", "sentence": 1, "start": 9.354, "end": 10.635},
+  {"kind": "target", "sentence": 2, "start": 11.571, "end": 12.765},
+  {"kind": "en", "sentence": 2, "start": 13.358, "end": 14.002},
+  {"kind": "target", "sentence": 3, "start": 15.009, "end": 16.71},
+  {"kind": "en", "sentence": 3, "start": 17.414, "end": 18.908},
+  {"kind": "target", "sentence": 4, "start": 19.932, "end": 22.406},
+  {"kind": "en", "sentence": 4, "start": 23.173, "end": 24.659},
+  {"kind": "target", "sentence": 5, "start": 25.581, "end": 28.676},
+  {"kind": "en", "sentence": 5, "start": 29.277, "end": 30.753},
+  {"kind": "target", "sentence": 6, "start": 31.765, "end": 33.751},
+  {"kind": "en", "sentence": 6, "start": 34.382, "end": 35.498},
+  {"kind": "target", "sentence": 7, "start": 36.482, "end": 37.859},
+  {"kind": "en", "sentence": 7, "start": 38.498, "end": 39.485},
+  {"kind": "target", "sentence": 8, "start": 40.488, "end": 42.769},
+  {"kind": "en", "sentence": 8, "start": 43.339, "end": 44.71},
+  {"kind": "target", "sentence": 9, "start": 45.81, "end": 48.251},
+  {"kind": "en", "sentence": 9, "start": 48.961, "end": 50.465}
+ ]
+}

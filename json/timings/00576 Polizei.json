@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 576,
+ "audio": "00576 Polizei.mp3",
+ "audio_sha256": "8179786be4dad5d7b08e7808ca95781b0f6a6e12ea6be3be0b89dd62226980f8",
+ "duration": 48.83,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.606},
+  {"kind": "target", "sentence": 0, "start": 2.138, "end": 3.504},
+  {"kind": "en", "sentence": 0, "start": 4.247, "end": 5.188},
+  {"kind": "target", "sentence": 1, "start": 6.168, "end": 7.822},
+  {"kind": "en", "sentence": 1, "start": 8.387, "end": 9.749},
+  {"kind": "target", "sentence": 2, "start": 10.89, "end": 12.29},
+  {"kind": "en", "sentence": 2, "start": 12.838, "end": 13.907},
+  {"kind": "target", "sentence": 3, "start": 14.829, "end": 17.09},
+  {"kind": "en", "sentence": 3, "start": 17.688, "end": 19.161},
+  {"kind": "target", "sentence": 4, "start": 20.352, "end": 22.321},
+  {"kind": "en", "sentence": 4, "start": 22.871, "end": 23.963},
+  {"kind": "target", "sentence": 5, "start": 24.912, "end": 26.873},
+  {"kind": "en", "sentence": 5, "start": 27.494, "end": 28.509},
+  {"kind": "target", "sentence": 6, "start": 29.429, "end": 31.438},
+  {"kind": "en", "sentence": 6, "start": 31.975, "end": 32.923},
+  {"kind": "target", "sentence": 7, "start": 34.028, "end": 36.288},
+  {"kind": "en", "sentence": 7, "start": 36.871, "end": 38.144},
+  {"kind": "target", "sentence": 8, "start": 39.079, "end": 40.858},
+  {"kind": "en", "sentence": 8, "start": 41.414, "end": 42.456},
+  {"kind": "target", "sentence": 9, "start": 43.597, "end": 45.975},
+  {"kind": "en", "sentence": 9, "start": 46.511, "end": 47.913}
+ ]
+}
