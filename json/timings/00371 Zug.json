@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 371,
+ "audio": "00371 Zug.mp3",
+ "audio_sha256": "cf9b5fbac8c3a12884e9eb87d3cb4727f940f216f48ed264a053ec2dd8b158d3",
+ "duration": 49.73,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.409},
+  {"kind": "target", "sentence": 0, "start": 2.005, "end": 3.079},
+  {"kind": "en", "sentence": 0, "start": 3.813, "end": 4.555},
+  {"kind": "target", "sentence": 1, "start": 5.582, "end": 6.771},
+  {"kind": "en", "sentence": 1, "start": 7.379, "end": 8.4},
+  {"kind": "target", "sentence": 2, "start": 9.487, "end": 11.843},
+  {"kind": "en", "sentence": 2, "start": 12.385, "end": 13.674},
+  {"kind": "target", "sentence": 3, "start": 14.661, "end": 16.505},
+  {"kind": "en", "sentence": 3, "start": 17.157, "end": 18.363},
+  {"kind": "target", "sentence": 4, "start": 19.399, "end": 22.457},
+  {"kind": "en", "sentence": 4, "start": 23.196, "end": 25.15},
+  {"kind": "target", "sentence": 5, "start": 26.223, "end": 27.741},
+  {"kind": "en", "sentence": 5, "start": 28.343, "end": 29.436},
+  {"kind": "target", "sentence": 6, "start": 30.363, "end": 31.912},
+  {"kind": "en", "sentence": 6, "start": 32.516, "end": 33.593},
+  {"kind": "target", "sentence": 7, "start": 34.642, "end": 36.196},
+  {"kind": "en", "sentence": 7, "start": 36.838, "end": 37.964},
+  {"kind": "target", "sentence": 8, "start": 38.999, "end": 40.901},
+  {"kind": "en", "sentence": 8, "start": 41.64, "end": 42.786},
+  {"kind": "target", "sentence": 9, "start": 43.811, "end": 46.542},
+  {"kind": "en", "sentence": 9, "start": 47.089, "end": 48.808}
+ ]
+}

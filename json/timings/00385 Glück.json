@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 385,
+ "audio": "00385 Glück.mp3",
+ "audio_sha256": "adead80aca4b5e865713113bca0d7cfa5ede5bcaa1782a985e9f1c0901aec58f",
+ "duration": 41.36,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.302},
+  {"kind": "target", "sentence": 0, "start": 1.949, "end": 2.632},
+  {"kind": "en", "sentence": 0, "start": 3.319, "end": 3.834},
+  {"kind": "target", "sentence": 1, "start": 4.789, "end": 5.596},
+  {"kind": "en", "sentence": 1, "start": 6.264, "end": 6.967},
+  {"kind": "target", "sentence": 2, "start": 7.923, "end": 9.224},
+  {"kind": "en", "sentence": 2, "start": 9.887, "end": 10.966},
+  {"kind": "target", "sentence": 3, "start": 11.982, "end": 13.201},
+  {"kind": "en", "sentence": 3, "start": 13.91, "end": 14.769},
+  {"kind": "target", "sentence": 4, "start": 15.831, "end": 17.734},
+  {"kind": "en", "sentence": 4, "start": 18.347, "end": 19.579},
+  {"kind": "target", "sentence": 5, "start": 20.567, "end": 22.257},
+  {"kind": "en", "sentence": 5, "start": 22.821, "end": 24.213},
+  {"kind": "target", "sentence": 6, "start": 25.149, "end": 26.154},
+  {"kind": "en", "sentence": 6, "start": 26.801, "end": 27.726},
+  {"kind": "target", "sentence": 7, "start": 28.682, "end": 29.634},
+  {"kind": "en", "sentence": 7, "start": 30.242, "end": 31.154},
+  {"kind": "target", "sentence": 8, "start": 32.083, "end": 33.692},
+  {"kind": "en", "sentence": 8, "start": 34.26, "end": 35.37},
+  {"kind": "target", "sentence": 9, "start": 36.324, "end": 38.302},
+  {"kind": "en", "sentence": 9, "start": 38.962, "end": 40.451}
+ ]
+}

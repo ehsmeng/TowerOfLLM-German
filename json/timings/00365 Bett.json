@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 365,
+ "audio": "00365 Bett.mp3",
+ "audio_sha256": "fec5cfc425552cb9e676a1578bccd21b404e7e38b4230b4fc30788a7073e9e1f",
+ "duration": 47.13,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.275},
+  {"kind": "target", "sentence": 0, "start": 1.951, "end": 3.009},
+  {"kind": "en", "sentence": 0, "start": 3.682, "end": 4.33},
+  {"kind": "target", "sentence": 1, "start": 5.41, "end": 7.946},
+  {"kind": "en", "sentence": 1, "start": 8.623, "end": 10.023},
+  {"kind": "target", "sentence": 2, "start": 11.1, "end": 12.629},
+  {"kind": "en", "sentence": 2, "start": 13.308, "end": 14.873},
+  {"kind": "target", "sentence": 3, "start": 15.907, "end": 17.73},
+  {"kind": "en", "sentence": 3, "start": 18.477, "end": 19.599},
+  {"kind": "target", "sentence": 4, "start": 20.669, "end": 21.976},
+  {"kind": "en", "sentence": 4, "start": 22.657, "end": 23.549},
+  {"kind": "target", "sentence": 5, "start": 24.571, "end": 26.355},
+  {"kind": "en", "sentence": 5, "start": 27.041, "end": 28.056},
+  {"kind": "target", "sentence": 6, "start": 29.094, "end": 30.95},
+  {"kind": "en", "sentence": 6, "start": 31.766, "end": 32.687},
+  {"kind": "target", "sentence": 7, "start": 33.795, "end": 35.46},
+  {"kind": "en", "sentence": 7, "start": 36.268, "end": 37.434},
+  {"kind": "target", "sentence": 8, "start": 38.469, "end": 40.009},
+  {"kind": "en", "sentence": 8, "start": 40.611, "end": 41.467},
+  {"kind": "target", "sentence": 9, "start": 42.52, "end": 44.261},
+  {"kind": "en", "sentence": 9, "start": 45.033, "end": 46.111}
+ ]
+}

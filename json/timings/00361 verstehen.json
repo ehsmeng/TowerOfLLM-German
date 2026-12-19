@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 361,
+ "audio": "00361 verstehen.mp3",
+ "audio_sha256": "bb7bb81bb6f25c6effd1e39e000236df3528e8757fe9e3e8dcf9e753d14bf9cf",
+ "duration": 48.63,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.718},
+  {"kind": "target", "sentence": 0, "start": 2.351, "end": 3.969},
+  {"kind": "en", "sentence": 0, "start": 4.524, "end": 5.493},
+  {"kind": "target", "sentence": 1, "start": 6.61, "end": 8.084},
+  {"kind": "en", "sentence": 1, "start": 8.81, "end": 9.678},
+  {"kind": "target", "sentence": 2, "start": 10.841, "end": 12.057},
+  {"kind": "en", "sentence": 2, "start": 12.851, "end": 13.98},
+  {"kind": "target", "sentence": 3, "start": 14.909, "end": 17.139},
+  {"kind": "en", "sentence": 3, "start": 17.988, "end": 19.862},
+  {"kind": "target", "sentence": 4, "start": 20.796, "end": 22.316},
+  {"kind": "en", "sentence": 4, "start": 22.848, "end": 23.844},
+  {"kind": "target", "sentence": 5, "start": 25.0, "end": 26.416},
+  {"kind": "en", "sentence": 5, "start": 27.157, "end": 28.01},
+  {"kind": "target", "sentence": 6, "start": 29.116, "end": 30.493},
+  {"kind": "en", "sentence": 6, "start": 31.038, "end": 32.065},
+  {"kind": "target", "sentence": 7, "start": 33.163, "end": 35.129},
+  {"kind": "en", "sentence": 7, "start": 35.777, "end": 36.757},
+  {"kind": "target", "sentence": 8, "start": 37.794, "end": 40.531},
+  {"kind": "en", "sentence": 8, "start": 41.197, "end": 42.938},
+  {"kind": "target", "sentence": 9, "start": 44.012, "end": 45.72},
+  {"kind": "en", "sentence": 9, "start": 46.336, "end": 47.666}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 368,
+ "audio": "00368 worden.mp3",
+ "audio_sha256": "41f0f91529c6ea6dd49f340682a622bb103cf7b9448039897a2e8dc712366a95",
+ "duration": 41.59,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.513},
+  {"kind": "target", "sentence": 0, "start": 2.21, "end": 4.011},
+  {"kind": "en", "sentence": 0, "start": 4.649, "end": 5.66},
+  {"kind": "target", "sentence": 1, "start": 6.748, "end": 8.639},
+  {"kind": "en", "sentence": 1, "start": 9.289, "end": 10.259},
+  {"kind": "target", "sentence": 2, "start": 11.251, "end": 13.059},
+  {"kind": "en", "sentence": 2, "start": 13.669, "end": 14.747},
+  {"kind": "target", "sentence": 3, "start": 15.756, "end": 17.895},
+  {"kind": "en", "sentence": 3, "start": 18.55, "end": 19.679},
+  {"kind": "target", "sentence": 4, "start": 20.69, "end": 23.455},
+  {"kind": "en", "sentence": 4, "start": 24.139, "end": 25.571},
+  {"kind": "target", "sentence": 5, "start": 26.509, "end": 29.17},
+  {"kind": "en", "sentence": 5, "start": 29.801, "end": 30.781},
+  {"kind": "target", "sentence": 6, "start": 31.83, "end": 34.026},
+  {"kind": "en", "sentence": 6, "start": 34.731, "end": 35.708},
+  {"kind": "target", "sentence": 7, "start": 36.841, "end": 38.657},
+  {"kind": "en", "sentence": 7, "start": 39.332, "end": 40.517}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 363,
+ "audio": "00363 Morgen.mp3",
+ "audio_sha256": "d2753052a983cb603536fa3d35b08cba17de32dd80955f4692a9031bc86a5072",
+ "duration": 40.17,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.528},
+  {"kind": "target", "sentence": 0, "start": 2.067, "end": 4.066},
+  {"kind": "en", "sentence": 0, "start": 4.708, "end": 5.867},
+  {"kind": "target", "sentence": 1, "start": 6.892, "end": 8.901},
+  {"kind": "en", "sentence": 1, "start": 9.54, "end": 10.587},
+  {"kind": "target", "sentence": 2, "start": 11.592, "end": 13.694},
+  {"kind": "en", "sentence": 2, "start": 14.303, "end": 15.276},
+  {"kind": "target", "sentence": 3, "start": 16.482, "end": 18.052},
+  {"kind": "en", "sentence": 3, "start": 18.857, "end": 19.844},
+  {"kind": "target", "sentence": 4, "start": 20.79, "end": 22.944},
+  {"kind": "en", "sentence": 4, "start": 23.6, "end": 24.879},
+  {"kind": "target", "sentence": 5, "start": 25.906, "end": 27.941},
+  {"kind": "en", "sentence": 5, "start": 28.675, "end": 29.865},
+  {"kind": "target", "sentence": 6, "start": 30.89, "end": 32.751},
+  {"kind": "en", "sentence": 6, "start": 33.548, "end": 34.722},
+  {"kind": "target", "sentence": 7, "start": 35.691, "end": 37.802},
+  {"kind": "en", "sentence": 7, "start": 38.342, "end": 39.171}
+ ]
+}

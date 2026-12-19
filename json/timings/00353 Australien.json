@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 353,
+ "audio": "00353 Australien.mp3",
+ "audio_sha256": "f8e486ff47c3e9f2b5cf06f4f77125a63c442336c7e6fe0c20dcf130be7d1e6c",
+ "duration": 48.14,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.966},
+  {"kind": "target", "sentence": 0, "start": 2.522, "end": 4.535},
+  {"kind": "en", "sentence": 0, "start": 5.24, "end": 6.478},
+  {"kind": "target", "sentence": 1, "start": 7.399, "end": 11.01},
+  {"kind": "en", "sentence": 1, "start": 11.723, "end": 13.978},
+  {"kind": "target", "sentence": 2, "start": 14.962, "end": 17.475},
+  {"kind": "en", "sentence": 2, "start": 18.09, "end": 19.558},
+  {"kind": "target", "sentence": 3, "start": 20.482, "end": 22.966},
+  {"kind": "en", "sentence": 3, "start": 23.657, "end": 25.26},
+  {"kind": "target", "sentence": 4, "start": 26.36, "end": 28.54},
+  {"kind": "en", "sentence": 4, "start": 29.239, "end": 30.544},
+  {"kind": "target", "sentence": 5, "start": 31.607, "end": 34.434},
+  {"kind": "en", "sentence": 5, "start": 34.979, "end": 36.785},
+  {"kind": "target", "sentence": 6, "start": 37.781, "end": 39.939},
+  {"kind": "en", "sentence": 6, "start": 40.642, "end": 42.019},
+  {"kind": "target", "sentence": 7, "start": 42.947, "end": 45.044},
+  {"kind": "en", "sentence": 7, "start": 45.779, "end": 47.239}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 380,
+ "audio": "00380 Hand.mp3",
+ "audio_sha256": "47df2b0c83008e575831f5fe7d7c837be30313ec15d5acfd5fc4873a9b36d8bc",
+ "duration": 29.27,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.343},
+  {"kind": "target", "sentence": 0, "start": 1.965, "end": 3.547},
+  {"kind": "en", "sentence": 0, "start": 4.223, "end": 5.29},
+  {"kind": "target", "sentence": 1, "start": 6.362, "end": 7.662},
+  {"kind": "en", "sentence": 1, "start": 8.35, "end": 9.3},
+  {"kind": "target", "sentence": 2, "start": 10.322, "end": 12.54},
+  {"kind": "en", "sentence": 2, "start": 13.282, "end": 14.585},
+  {"kind": "target", "sentence": 3, "start": 15.62, "end": 17.19},
+  {"kind": "en", "sentence": 3, "start": 17.8, "end": 18.721},
+  {"kind": "target", "sentence": 4, "start": 19.746, "end": 21.579},
+  {"kind": "en", "sentence": 4, "start": 22.31, "end": 23.738},
+  {"kind": "target", "sentence": 5, "start": 24.775, "end": 26.589},
+  {"kind": "en", "sentence": 5, "start": 27.22, "end": 28.313}
+ ]
+}

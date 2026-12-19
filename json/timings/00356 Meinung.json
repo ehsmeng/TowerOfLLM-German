@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 356,
+ "audio": "00356 Meinung.mp3",
+ "audio_sha256": "04388d0100d7b975cb02fb7314f35ec15f9d37264ff3f39a5e3749448058fc83",
+ "duration": 48.23,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.525},
+  {"kind": "target", "sentence": 0, "start": 2.211, "end": 3.481},
+  {"kind": "en", "sentence": 0, "start": 4.113, "end": 5.005},
+  {"kind": "target", "sentence": 1, "start": 6.015, "end": 7.45},
+  {"kind": "en", "sentence": 1, "start": 8.038, "end": 9.011},
+  {"kind": "target", "sentence": 2, "start": 9.971, "end": 12.518},
+  {"kind": "en", "sentence": 2, "start": 13.088, "end": 14.738},
+  {"kind": "target", "sentence": 3, "start": 15.67, "end": 17.171},
+  {"kind": "en", "sentence": 3, "start": 17.78, "end": 18.611},
+  {"kind": "target", "sentence": 4, "start": 19.571, "end": 21.353},
+  {"kind": "en", "sentence": 4, "start": 21.901, "end": 23.193},
+  {"kind": "target", "sentence": 5, "start": 24.13, "end": 26.174},
+  {"kind": "en", "sentence": 5, "start": 26.84, "end": 28.759},
+  {"kind": "target", "sentence": 6, "start": 29.775, "end": 31.531},
+  {"kind": "en", "sentence": 6, "start": 32.17, "end": 33.167},
+  {"kind": "target", "sentence": 7, "start": 34.331, "end": 36.085},
+  {"kind": "en", "sentence": 7, "start": 36.71, "end": 37.876},
+  {"kind": "target", "sentence": 8, "start": 38.893, "end": 40.442},
+  {"kind": "en", "sentence": 8, "start": 41.105, "end": 42.047},
+  {"kind": "target", "sentence": 9, "start": 43.074, "end": 45.288},
+  {"kind": "en", "sentence": 9, "start": 45.948, "end": 47.183}
+ ]
+}
