@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 668,
+ "audio": "00668 Bahnhof.mp3",
+ "audio_sha256": "fbeacb0247b6e53c5ad2a9017d1e51ec5cadae9dd03e95acb5794208b2f9d3d2",
+ "duration": 50.58,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.58},
+  {"kind": "target", "sentence": 0, "start": 2.256, "end": 3.585},
+  {"kind": "en", "sentence": 0, "start": 4.202, "end": 5.096},
+  {"kind": "target", "sentence": 1, "start": 6.045, "end": 7.975},
+  {"kind": "en", "sentence": 1, "start": 8.66, "end": 9.881},
+  {"kind": "target", "sentence": 2, "start": 10.893, "end": 12.71},
+  {"kind": "en", "sentence": 2, "start": 13.36, "end": 14.708},
+  {"kind": "target", "sentence": 3, "start": 15.701, "end": 17.36},
+  {"kind": "en", "sentence": 3, "start": 18.004, "end": 19.155},
+  {"kind": "target", "sentence": 4, "start": 20.137, "end": 22.155},
+  {"kind": "en", "sentence": 4, "start": 22.88, "end": 24.145},
+  {"kind": "target", "sentence": 5, "start": 25.088, "end": 26.885},
+  {"kind": "en", "sentence": 5, "start": 27.611, "end": 28.677},
+  {"kind": "target", "sentence": 6, "start": 29.61, "end": 31.543},
+  {"kind": "en", "sentence": 6, "start": 32.208, "end": 33.428},
+  {"kind": "target", "sentence": 7, "start": 34.531, "end": 36.338},
+  {"kind": "en", "sentence": 7, "start": 36.961, "end": 38.205},
+  {"kind": "target", "sentence": 8, "start": 39.21, "end": 40.869},
+  {"kind": "en", "sentence": 8, "start": 41.539, "end": 42.655},
+  {"kind": "target", "sentence": 9, "start": 43.748, "end": 46.994},
+  {"kind": "en", "sentence": 9, "start": 47.538, "end": 49.66}
+ ]
+}

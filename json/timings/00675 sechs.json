@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 675,
+ "audio": "00675 sechs.mp3",
+ "audio_sha256": "406f004f846009b64a66f7fdcfd6ae7498a7647bc502725825899b622e66a87f",
+ "duration": 44.07,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.431},
+  {"kind": "target", "sentence": 0, "start": 2.01, "end": 3.257},
+  {"kind": "en", "sentence": 0, "start": 3.914, "end": 4.836},
+  {"kind": "target", "sentence": 1, "start": 5.948, "end": 7.455},
+  {"kind": "en", "sentence": 1, "start": 8.139, "end": 8.969},
+  {"kind": "target", "sentence": 2, "start": 10.051, "end": 11.642},
+  {"kind": "en", "sentence": 2, "start": 12.249, "end": 13.112},
+  {"kind": "target", "sentence": 3, "start": 14.051, "end": 15.472},
+  {"kind": "en", "sentence": 3, "start": 16.073, "end": 17.204},
+  {"kind": "target", "sentence": 4, "start": 18.223, "end": 20.589},
+  {"kind": "en", "sentence": 4, "start": 21.147, "end": 22.998},
+  {"kind": "target", "sentence": 5, "start": 23.973, "end": 25.737},
+  {"kind": "en", "sentence": 5, "start": 26.327, "end": 27.565},
+  {"kind": "target", "sentence": 6, "start": 28.534, "end": 30.319},
+  {"kind": "en", "sentence": 6, "start": 30.931, "end": 32.145},
+  {"kind": "target", "sentence": 7, "start": 33.069, "end": 35.251},
+  {"kind": "en", "sentence": 7, "start": 35.856, "end": 37.123},
+  {"kind": "target", "sentence": 8, "start": 38.089, "end": 40.707},
+  {"kind": "en", "sentence": 8, "start": 41.375, "end": 43.047}
+ ]
+}

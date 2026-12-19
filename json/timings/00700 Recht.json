@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 700,
+ "audio": "00700 Recht.mp3",
+ "audio_sha256": "2eb2c84b61c050e877cd6f336b86f575f7f98c53ad6f3c98108fc82f23980578",
+ "duration": 40.02,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.408},
+  {"kind": "target", "sentence": 0, "start": 1.961, "end": 4.176},
+  {"kind": "en", "sentence": 0, "start": 4.794, "end": 5.922},
+  {"kind": "target", "sentence": 1, "start": 6.942, "end": 9.401},
+  {"kind": "en", "sentence": 1, "start": 9.983, "end": 11.469},
+  {"kind": "target", "sentence": 2, "start": 12.421, "end": 14.082},
+  {"kind": "en", "sentence": 2, "start": 14.632, "end": 15.438},
+  {"kind": "target", "sentence": 3, "start": 16.67, "end": 19.2},
+  {"kind": "en", "sentence": 3, "start": 19.839, "end": 21.02},
+  {"kind": "target", "sentence": 4, "start": 22.04, "end": 23.303},
+  {"kind": "en", "sentence": 4, "start": 23.893, "end": 24.383},
+  {"kind": "target", "sentence": 5, "start": 25.567, "end": 27.899},
+  {"kind": "en", "sentence": 5, "start": 28.517, "end": 29.842},
+  {"kind": "target", "sentence": 6, "start": 30.847, "end": 33.117},
+  {"kind": "en", "sentence": 6, "start": 33.794, "end": 35.027},
+  {"kind": "target", "sentence": 7, "start": 36.05, "end": 37.444},
+  {"kind": "en", "sentence": 7, "start": 38.08, "end": 39.051}
+ ]
+}

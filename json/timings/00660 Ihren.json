@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 660,
+ "audio": "00660 Ihren.mp3",
+ "audio_sha256": "03db04d1ccadd86e4d0cde95b31f89c810993b3dce196351211a1ab5153a2de4",
+ "duration": 46.9,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.517},
+  {"kind": "target", "sentence": 0, "start": 2.181, "end": 4.026},
+  {"kind": "en", "sentence": 0, "start": 4.619, "end": 5.585},
+  {"kind": "target", "sentence": 1, "start": 6.612, "end": 8.04},
+  {"kind": "en", "sentence": 1, "start": 8.699, "end": 9.724},
+  {"kind": "target", "sentence": 2, "start": 10.739, "end": 12.626},
+  {"kind": "en", "sentence": 2, "start": 13.242, "end": 14.255},
+  {"kind": "target", "sentence": 3, "start": 15.28, "end": 16.449},
+  {"kind": "en", "sentence": 3, "start": 17.064, "end": 17.871},
+  {"kind": "target", "sentence": 4, "start": 18.889, "end": 20.408},
+  {"kind": "en", "sentence": 4, "start": 20.945, "end": 21.859},
+  {"kind": "target", "sentence": 5, "start": 22.792, "end": 24.706},
+  {"kind": "en", "sentence": 5, "start": 25.325, "end": 26.128},
+  {"kind": "target", "sentence": 6, "start": 27.138, "end": 29.695},
+  {"kind": "en", "sentence": 6, "start": 30.328, "end": 31.955},
+  {"kind": "target", "sentence": 7, "start": 33.031, "end": 35.429},
+  {"kind": "en", "sentence": 7, "start": 35.959, "end": 37.078},
+  {"kind": "target", "sentence": 8, "start": 38.181, "end": 40.122},
+  {"kind": "en", "sentence": 8, "start": 40.763, "end": 42.068},
+  {"kind": "target", "sentence": 9, "start": 43.041, "end": 44.615},
+  {"kind": "en", "sentence": 9, "start": 45.171, "end": 45.86}
+ ]
+}

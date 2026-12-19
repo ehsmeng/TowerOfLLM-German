@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 674,
+ "audio": "00674 Hände.mp3",
+ "audio_sha256": "4012b1ac225177240bf8d1dc87d214339e37daeaa5d4c0a9a5201dab0985f921",
+ "duration": 33.82,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.427},
+  {"kind": "target", "sentence": 0, "start": 2.106, "end": 3.782},
+  {"kind": "en", "sentence": 0, "start": 4.539, "end": 5.419},
+  {"kind": "target", "sentence": 1, "start": 6.418, "end": 7.756},
+  {"kind": "en", "sentence": 1, "start": 8.47, "end": 9.383},
+  {"kind": "target", "sentence": 2, "start": 10.32, "end": 11.423},
+  {"kind": "en", "sentence": 2, "start": 12.166, "end": 12.888},
+  {"kind": "target", "sentence": 3, "start": 13.893, "end": 15.165},
+  {"kind": "en", "sentence": 3, "start": 15.859, "end": 16.781},
+  {"kind": "target", "sentence": 4, "start": 17.785, "end": 19.179},
+  {"kind": "en", "sentence": 4, "start": 19.864, "end": 20.714},
+  {"kind": "target", "sentence": 5, "start": 21.73, "end": 23.025},
+  {"kind": "en", "sentence": 5, "start": 23.685, "end": 24.634},
+  {"kind": "target", "sentence": 6, "start": 25.67, "end": 26.891},
+  {"kind": "en", "sentence": 6, "start": 27.597, "end": 28.861},
+  {"kind": "target", "sentence": 7, "start": 29.821, "end": 31.232},
+  {"kind": "en", "sentence": 7, "start": 31.912, "end": 32.892}
+ ]
+}

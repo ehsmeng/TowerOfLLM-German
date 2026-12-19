@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 667,
+ "audio": "00667 darum.mp3",
+ "audio_sha256": "fbb292833fccd8b1339347558a046ed536a076526be82be589b51fb44ac0fcad",
+ "duration": 45.33,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.518},
+  {"kind": "target", "sentence": 0, "start": 2.186, "end": 4.846},
+  {"kind": "en", "sentence": 0, "start": 5.459, "end": 7.089},
+  {"kind": "target", "sentence": 1, "start": 8.174, "end": 9.459},
+  {"kind": "en", "sentence": 1, "start": 10.148, "end": 10.926},
+  {"kind": "target", "sentence": 2, "start": 12.008, "end": 14.543},
+  {"kind": "en", "sentence": 2, "start": 15.257, "end": 17.4},
+  {"kind": "target", "sentence": 3, "start": 18.422, "end": 21.272},
+  {"kind": "en", "sentence": 3, "start": 22.027, "end": 23.598},
+  {"kind": "target", "sentence": 4, "start": 24.674, "end": 25.887},
+  {"kind": "en", "sentence": 4, "start": 26.55, "end": 27.564},
+  {"kind": "target", "sentence": 5, "start": 28.489, "end": 29.733},
+  {"kind": "en", "sentence": 5, "start": 30.388, "end": 31.136},
+  {"kind": "target", "sentence": 6, "start": 32.219, "end": 33.638},
+  {"kind": "en", "sentence": 6, "start": 34.328, "end": 35.271},
+  {"kind": "target", "sentence": 7, "start": 36.39, "end": 38.689},
+  {"kind": "en", "sentence": 7, "start": 39.371, "end": 40.737},
+  {"kind": "target", "sentence": 8, "start": 41.68, "end": 42.98},
+  {"kind": "en", "sentence": 8, "start": 43.57, "end": 44.303}
+ ]
+}

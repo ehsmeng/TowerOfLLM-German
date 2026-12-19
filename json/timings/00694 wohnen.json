@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 694,
+ "audio": "00694 wohnen.mp3",
+ "audio_sha256": "c9f171aeb6925b8fff39ca6673740f0868daee26c0ddfb1328c9adf977c23948",
+ "duration": 46.19,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.724},
+  {"kind": "target", "sentence": 0, "start": 2.259, "end": 3.308},
+  {"kind": "en", "sentence": 0, "start": 3.95, "end": 4.756},
+  {"kind": "target", "sentence": 1, "start": 5.73, "end": 6.995},
+  {"kind": "en", "sentence": 1, "start": 7.572, "end": 8.336},
+  {"kind": "target", "sentence": 2, "start": 9.269, "end": 11.353},
+  {"kind": "en", "sentence": 2, "start": 12.029, "end": 13.577},
+  {"kind": "target", "sentence": 3, "start": 14.551, "end": 16.094},
+  {"kind": "en", "sentence": 3, "start": 16.864, "end": 17.956},
+  {"kind": "target", "sentence": 4, "start": 19.022, "end": 21.158},
+  {"kind": "en", "sentence": 4, "start": 21.849, "end": 23.287},
+  {"kind": "target", "sentence": 5, "start": 24.237, "end": 26.086},
+  {"kind": "en", "sentence": 5, "start": 26.757, "end": 27.963},
+  {"kind": "target", "sentence": 6, "start": 28.971, "end": 31.026},
+  {"kind": "en", "sentence": 6, "start": 31.752, "end": 33.264},
+  {"kind": "target", "sentence": 7, "start": 34.25, "end": 35.79},
+  {"kind": "en", "sentence": 7, "start": 36.371, "end": 37.525},
+  {"kind": "target", "sentence": 8, "start": 38.602, "end": 39.734},
+  {"kind": "en", "sentence": 8, "start": 40.302, "end": 41.011},
+  {"kind": "target", "sentence": 9, "start": 42.036, "end": 43.525},
+  {"kind": "en", "sentence": 9, "start": 44.091, "end": 45.196}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 681,
+ "audio": "00681 Büro.mp3",
+ "audio_sha256": "b3fa77709f236a5a7749e229534d83c45158171be0834b5cdd4e63a19f672137",
+ "duration": 48.32,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.446},
+  {"kind": "target", "sentence": 0, "start": 2.121, "end": 3.261},
+  {"kind": "en", "sentence": 0, "start": 3.869, "end": 4.624},
+  {"kind": "target", "sentence": 1, "start": 5.559, "end": 7.381},
+  {"kind": "en", "sentence": 1, "start": 8.056, "end": 9.21},
+  {"kind": "target", "sentence": 2, "start": 10.241, "end": 11.604},
+  {"kind": "en", "sentence": 2, "start": 12.281, "end": 13.458},
+  {"kind": "target", "sentence": 3, "start": 14.379, "end": 16.231},
+  {"kind": "en", "sentence": 3, "start": 16.964, "end": 18.223},
+  {"kind": "target", "sentence": 4, "start": 19.23, "end": 21.202},
+  {"kind": "en", "sentence": 4, "start": 21.917, "end": 22.976},
+  {"kind": "target", "sentence": 5, "start": 23.9, "end": 25.961},
+  {"kind": "en", "sentence": 5, "start": 26.605, "end": 28.074},
+  {"kind": "target", "sentence": 6, "start": 29.117, "end": 30.929},
+  {"kind": "en", "sentence": 6, "start": 31.685, "end": 33.032},
+  {"kind": "target", "sentence": 7, "start": 34.087, "end": 35.183},
+  {"kind": "en", "sentence": 7, "start": 35.841, "end": 36.814},
+  {"kind": "target", "sentence": 8, "start": 37.739, "end": 39.993},
+  {"kind": "en", "sentence": 8, "start": 40.661, "end": 42.17},
+  {"kind": "target", "sentence": 9, "start": 43.184, "end": 45.657},
+  {"kind": "en", "sentence": 9, "start": 46.21, "end": 47.379}
+ ]
+}

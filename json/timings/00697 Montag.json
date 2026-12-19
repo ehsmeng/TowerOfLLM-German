@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 697,
+ "audio": "00697 Montag.mp3",
+ "audio_sha256": "c5ae1416b61a3fb007e5b29a9d572ad7da1d23a380ea0826a050f3d04775572e",
+ "duration": 42.66,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.613},
+  {"kind": "target", "sentence": 0, "start": 2.303, "end": 4.399},
+  {"kind": "en", "sentence": 0, "start": 5.011, "end": 6.143},
+  {"kind": "target", "sentence": 1, "start": 7.218, "end": 8.6},
+  {"kind": "en", "sentence": 1, "start": 9.361, "end": 10.218},
+  {"kind": "target", "sentence": 2, "start": 11.208, "end": 12.759},
+  {"kind": "en", "sentence": 2, "start": 13.463, "end": 14.726},
+  {"kind": "target", "sentence": 3, "start": 15.72, "end": 17.464},
+  {"kind": "en", "sentence": 3, "start": 18.181, "end": 18.938},
+  {"kind": "target", "sentence": 4, "start": 19.898, "end": 20.722},
+  {"kind": "en", "sentence": 4, "start": 21.463, "end": 22.039},
+  {"kind": "target", "sentence": 5, "start": 23.02, "end": 25.111},
+  {"kind": "en", "sentence": 5, "start": 25.747, "end": 27.018},
+  {"kind": "target", "sentence": 6, "start": 27.985, "end": 30.232},
+  {"kind": "en", "sentence": 6, "start": 30.889, "end": 31.939},
+  {"kind": "target", "sentence": 7, "start": 33.019, "end": 34.821},
+  {"kind": "en", "sentence": 7, "start": 35.424, "end": 36.463},
+  {"kind": "target", "sentence": 8, "start": 37.56, "end": 39.777},
+  {"kind": "en", "sentence": 8, "start": 40.409, "end": 41.625}
+ ]
+}
