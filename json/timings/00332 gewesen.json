@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 332,
+ "audio": "00332 gewesen.mp3",
+ "audio_sha256": "9c900591d273946d3fad4beb87b075962332d4f2e50f64373769bff67a61429c",
+ "duration": 47.43,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.528},
+  {"kind": "target", "sentence": 0, "start": 2.057, "end": 3.381},
+  {"kind": "en", "sentence": 0, "start": 3.951, "end": 4.738},
+  {"kind": "target", "sentence": 1, "start": 5.771, "end": 7.721},
+  {"kind": "en", "sentence": 1, "start": 8.341, "end": 9.312},
+  {"kind": "target", "sentence": 2, "start": 10.312, "end": 11.97},
+  {"kind": "en", "sentence": 2, "start": 12.539, "end": 13.404},
+  {"kind": "target", "sentence": 3, "start": 14.35, "end": 16.058},
+  {"kind": "en", "sentence": 3, "start": 16.621, "end": 17.602},
+  {"kind": "target", "sentence": 4, "start": 18.612, "end": 20.673},
+  {"kind": "en", "sentence": 4, "start": 21.392, "end": 22.483},
+  {"kind": "target", "sentence": 5, "start": 23.417, "end": 25.689},
+  {"kind": "en", "sentence": 5, "start": 26.233, "end": 27.37},
+  {"kind": "target", "sentence": 6, "start": 28.373, "end": 29.976},
+  {"kind": "en", "sentence": 6, "start": 30.534, "end": 31.491},
+  {"kind": "target", "sentence": 7, "start": 32.45, "end": 34.341},
+  {"kind": "en", "sentence": 7, "start": 34.957, "end": 35.845},
+  {"kind": "target", "sentence": 8, "start": 36.855, "end": 38.235},
+  {"kind": "en", "sentence": 8, "start": 38.787, "end": 39.266},
+  {"kind": "target", "sentence": 9, "start": 40.37, "end": 44.029},
+  {"kind": "en", "sentence": 9, "start": 44.593, "end": 46.513}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 348,
+ "audio": "00348 hoffe.mp3",
+ "audio_sha256": "412b59d3de944ae772fff78adb2928110e81864a5cd9f9f193527afbe5694e72",
+ "duration": 45.41,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.427},
+  {"kind": "target", "sentence": 0, "start": 2.238, "end": 3.071},
+  {"kind": "en", "sentence": 0, "start": 3.722, "end": 4.348},
+  {"kind": "target", "sentence": 1, "start": 5.36, "end": 6.224},
+  {"kind": "en", "sentence": 1, "start": 6.861, "end": 7.591},
+  {"kind": "target", "sentence": 2, "start": 8.577, "end": 10.624},
+  {"kind": "en", "sentence": 2, "start": 11.305, "end": 12.283},
+  {"kind": "target", "sentence": 3, "start": 13.28, "end": 14.902},
+  {"kind": "en", "sentence": 3, "start": 15.51, "end": 16.622},
+  {"kind": "target", "sentence": 4, "start": 17.64, "end": 19.776},
+  {"kind": "en", "sentence": 4, "start": 20.453, "end": 21.596},
+  {"kind": "target", "sentence": 5, "start": 22.658, "end": 24.645},
+  {"kind": "en", "sentence": 5, "start": 25.25, "end": 26.341},
+  {"kind": "target", "sentence": 6, "start": 27.338, "end": 29.0},
+  {"kind": "en", "sentence": 6, "start": 29.687, "end": 30.403},
+  {"kind": "target", "sentence": 7, "start": 31.53, "end": 34.229},
+  {"kind": "en", "sentence": 7, "start": 34.916, "end": 36.191},
+  {"kind": "target", "sentence": 8, "start": 37.193, "end": 38.712},
+  {"kind": "en", "sentence": 8, "start": 39.326, "end": 40.123},
+  {"kind": "target", "sentence": 9, "start": 41.273, "end": 42.971},
+  {"kind": "en", "sentence": 9, "start": 43.599, "end": 44.412}
+ ]
+}

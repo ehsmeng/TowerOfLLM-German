@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 344,
+ "audio": "00344 Kaffee.mp3",
+ "audio_sha256": "dab19b339b62831ca2ccebcf046380d108909876558b43196e0398e40e977c8a",
+ "duration": 44.84,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.429},
+  {"kind": "target", "sentence": 0, "start": 2.182, "end": 3.99},
+  {"kind": "en", "sentence": 0, "start": 4.527, "end": 5.632},
+  {"kind": "target", "sentence": 1, "start": 6.556, "end": 8.073},
+  {"kind": "en", "sentence": 1, "start": 8.74, "end": 9.83},
+  {"kind": "target", "sentence": 2, "start": 10.831, "end": 12.109},
+  {"kind": "en", "sentence": 2, "start": 12.68, "end": 13.446},
+  {"kind": "target", "sentence": 3, "start": 14.461, "end": 16.162},
+  {"kind": "en", "sentence": 3, "start": 16.869, "end": 17.704},
+  {"kind": "target", "sentence": 4, "start": 18.642, "end": 20.57},
+  {"kind": "en", "sentence": 4, "start": 21.139, "end": 22.511},
+  {"kind": "target", "sentence": 5, "start": 23.569, "end": 24.705},
+  {"kind": "en", "sentence": 5, "start": 25.359, "end": 26.207},
+  {"kind": "target", "sentence": 6, "start": 27.218, "end": 28.648},
+  {"kind": "en", "sentence": 6, "start": 29.377, "end": 30.333},
+  {"kind": "target", "sentence": 7, "start": 31.28, "end": 32.718},
+  {"kind": "en", "sentence": 7, "start": 33.428, "end": 34.362},
+  {"kind": "target", "sentence": 8, "start": 35.343, "end": 36.88},
+  {"kind": "en", "sentence": 8, "start": 37.533, "end": 38.523},
+  {"kind": "target", "sentence": 9, "start": 39.61, "end": 42.044},
+  {"kind": "en", "sentence": 9, "start": 42.58, "end": 43.793}
+ ]
+}

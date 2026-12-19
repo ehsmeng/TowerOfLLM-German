@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 309,
+ "audio": "00309 dies.mp3",
+ "audio_sha256": "fae2b20562781d8de110d37aa8bf4d8e97cb8d694bd4540f7f3450df47d12659",
+ "duration": 36.52,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.37},
+  {"kind": "target", "sentence": 0, "start": 1.951, "end": 3.752},
+  {"kind": "en", "sentence": 0, "start": 4.457, "end": 5.473},
+  {"kind": "target", "sentence": 1, "start": 6.495, "end": 9.518},
+  {"kind": "en", "sentence": 1, "start": 10.222, "end": 11.474},
+  {"kind": "target", "sentence": 2, "start": 12.459, "end": 15.733},
+  {"kind": "en", "sentence": 2, "start": 16.343, "end": 18.325},
+  {"kind": "target", "sentence": 3, "start": 19.367, "end": 20.582},
+  {"kind": "en", "sentence": 3, "start": 21.29, "end": 22.035},
+  {"kind": "target", "sentence": 4, "start": 22.997, "end": 24.292},
+  {"kind": "en", "sentence": 4, "start": 24.939, "end": 25.711},
+  {"kind": "target", "sentence": 5, "start": 26.741, "end": 28.73},
+  {"kind": "en", "sentence": 5, "start": 29.381, "end": 30.85},
+  {"kind": "target", "sentence": 6, "start": 31.999, "end": 33.913},
+  {"kind": "en", "sentence": 6, "start": 34.601, "end": 35.594}
+ ]
+}
