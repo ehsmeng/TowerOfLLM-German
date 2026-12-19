@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 143,
+ "audio": "00143 drei.mp3",
+ "audio_sha256": "619e2d344eacdd5cb4c8c65dece18f59a23614ef3cfdc1c5a65339791e92231b",
+ "duration": 30.57,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.029, "end": 0.479},
+  {"kind": "target", "sentence": 0, "start": 2.159, "end": 3.435},
+  {"kind": "en", "sentence": 0, "start": 4.049, "end": 4.831},
+  {"kind": "target", "sentence": 1, "start": 5.811, "end": 6.797},
+  {"kind": "en", "sentence": 1, "start": 7.513, "end": 8.297},
+  {"kind": "target", "sentence": 2, "start": 9.262, "end": 10.61},
+  {"kind": "en", "sentence": 2, "start": 11.279, "end": 12.283},
+  {"kind": "target", "sentence": 3, "start": 13.362, "end": 15.353},
+  {"kind": "en", "sentence": 3, "start": 16.071, "end": 17.443},
+  {"kind": "target", "sentence": 4, "start": 18.562, "end": 19.896},
+  {"kind": "en", "sentence": 4, "start": 20.573, "end": 21.367},
+  {"kind": "target", "sentence": 5, "start": 22.44, "end": 23.997},
+  {"kind": "en", "sentence": 5, "start": 24.708, "end": 25.756},
+  {"kind": "target", "sentence": 6, "start": 26.731, "end": 27.91},
+  {"kind": "en", "sentence": 6, "start": 28.514, "end": 29.602}
+ ]
+}

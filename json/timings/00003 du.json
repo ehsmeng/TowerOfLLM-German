@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 3,
+ "audio": "00003 du.mp3",
+ "audio_sha256": "6493ffa77157dea6e73e63c48d6c3227058899af6353ee3e8e0040931911dfdb",
+ "duration": 8.44,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.022, "end": 0.294},
+  {"kind": "target", "sentence": 0, "start": 1.916, "end": 3.519},
+  {"kind": "en", "sentence": 0, "start": 4.107, "end": 5.102},
+  {"kind": "target", "sentence": 1, "start": 6.131, "end": 6.383},
+  {"kind": "en", "sentence": 1, "start": 7.053, "end": 7.538}
+ ]
+}
