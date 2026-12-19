@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 902,
+ "audio": "00902 Raum.mp3",
+ "audio_sha256": "05db5ac40521d96a3bde19af2329f293ef280efc914914fa73e64bebb5fade61",
+ "duration": 45.73,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.553},
+  {"kind": "target", "sentence": 0, "start": 2.172, "end": 3.991},
+  {"kind": "en", "sentence": 0, "start": 4.547, "end": 5.732},
+  {"kind": "target", "sentence": 1, "start": 6.672, "end": 8.474},
+  {"kind": "en", "sentence": 1, "start": 9.049, "end": 10.204},
+  {"kind": "target", "sentence": 2, "start": 11.213, "end": 13.087},
+  {"kind": "en", "sentence": 2, "start": 13.772, "end": 15.264},
+  {"kind": "target", "sentence": 3, "start": 16.332, "end": 18.192},
+  {"kind": "en", "sentence": 3, "start": 18.903, "end": 19.916},
+  {"kind": "target", "sentence": 4, "start": 20.89, "end": 23.081},
+  {"kind": "en", "sentence": 4, "start": 23.832, "end": 25.025},
+  {"kind": "target", "sentence": 5, "start": 26.132, "end": 28.113},
+  {"kind": "en", "sentence": 5, "start": 28.735, "end": 30.188},
+  {"kind": "target", "sentence": 6, "start": 31.261, "end": 33.221},
+  {"kind": "en", "sentence": 6, "start": 33.847, "end": 35.143},
+  {"kind": "target", "sentence": 7, "start": 36.249, "end": 38.35},
+  {"kind": "en", "sentence": 7, "start": 38.998, "end": 40.244},
+  {"kind": "target", "sentence": 8, "start": 41.213, "end": 43.03},
+  {"kind": "en", "sentence": 8, "start": 43.699, "end": 44.706}
+ ]
+}

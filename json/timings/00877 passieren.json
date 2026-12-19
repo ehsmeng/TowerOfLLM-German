@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 877,
+ "audio": "00877 passieren.mp3",
+ "audio_sha256": "70fda9275f89a27ec1e4518454331fe10e81cb373d0dbada811910afd8f56e8a",
+ "duration": 47.23,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.586},
+  {"kind": "target", "sentence": 0, "start": 2.113, "end": 3.577},
+  {"kind": "en", "sentence": 0, "start": 4.154, "end": 5.258},
+  {"kind": "target", "sentence": 1, "start": 6.295, "end": 7.774},
+  {"kind": "en", "sentence": 1, "start": 8.33, "end": 9.737},
+  {"kind": "target", "sentence": 2, "start": 10.733, "end": 12.923},
+  {"kind": "en", "sentence": 2, "start": 13.572, "end": 15.075},
+  {"kind": "target", "sentence": 3, "start": 16.113, "end": 17.78},
+  {"kind": "en", "sentence": 3, "start": 18.323, "end": 19.34},
+  {"kind": "target", "sentence": 4, "start": 20.35, "end": 21.816},
+  {"kind": "en", "sentence": 4, "start": 22.349, "end": 23.199},
+  {"kind": "target", "sentence": 5, "start": 24.271, "end": 25.958},
+  {"kind": "en", "sentence": 5, "start": 26.529, "end": 27.791},
+  {"kind": "target", "sentence": 6, "start": 28.911, "end": 31.746},
+  {"kind": "en", "sentence": 6, "start": 32.381, "end": 33.845},
+  {"kind": "target", "sentence": 7, "start": 34.892, "end": 36.272},
+  {"kind": "en", "sentence": 7, "start": 36.872, "end": 37.818},
+  {"kind": "target", "sentence": 8, "start": 38.792, "end": 40.355},
+  {"kind": "en", "sentence": 8, "start": 40.963, "end": 42.078},
+  {"kind": "target", "sentence": 9, "start": 43.113, "end": 44.604},
+  {"kind": "en", "sentence": 9, "start": 45.171, "end": 46.176}
+ ]
+}

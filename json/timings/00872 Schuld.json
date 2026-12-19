@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 872,
+ "audio": "00872 Schuld.mp3",
+ "audio_sha256": "695f6a08aa2b7183a5b1a38e9f96bb262f302c3f3e00105b93c40d3a4cfddbba",
+ "duration": 43.7,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.443},
+  {"kind": "target", "sentence": 0, "start": 2.019, "end": 3.257},
+  {"kind": "en", "sentence": 0, "start": 3.865, "end": 4.727},
+  {"kind": "target", "sentence": 1, "start": 5.701, "end": 7.316},
+  {"kind": "en", "sentence": 1, "start": 7.911, "end": 8.837},
+  {"kind": "target", "sentence": 2, "start": 9.843, "end": 11.27},
+  {"kind": "en", "sentence": 2, "start": 11.898, "end": 12.84},
+  {"kind": "target", "sentence": 3, "start": 13.823, "end": 15.162},
+  {"kind": "en", "sentence": 3, "start": 15.717, "end": 16.462},
+  {"kind": "target", "sentence": 4, "start": 17.668, "end": 18.994},
+  {"kind": "en", "sentence": 4, "start": 19.591, "end": 20.519},
+  {"kind": "target", "sentence": 5, "start": 21.518, "end": 23.087},
+  {"kind": "en", "sentence": 5, "start": 23.749, "end": 25.052},
+  {"kind": "target", "sentence": 6, "start": 26.042, "end": 28.132},
+  {"kind": "en", "sentence": 6, "start": 28.746, "end": 30.035},
+  {"kind": "target", "sentence": 7, "start": 30.959, "end": 32.287},
+  {"kind": "en", "sentence": 7, "start": 32.879, "end": 33.619},
+  {"kind": "target", "sentence": 8, "start": 34.671, "end": 36.302},
+  {"kind": "en", "sentence": 8, "start": 37.0, "end": 37.769},
+  {"kind": "target", "sentence": 9, "start": 38.851, "end": 41.059},
+  {"kind": "en", "sentence": 9, "start": 41.623, "end": 42.778}
+ ]
+}

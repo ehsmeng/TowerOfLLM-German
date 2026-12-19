@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 886,
+ "audio": "00886 acht.mp3",
+ "audio_sha256": "829e14d4b651994b4a19a1ac62e77cc83d7b7cefc35b3f32a0fadd99eff40a90",
+ "duration": 45.92,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.409},
+  {"kind": "target", "sentence": 0, "start": 2.08, "end": 3.292},
+  {"kind": "en", "sentence": 0, "start": 3.911, "end": 4.8},
+  {"kind": "target", "sentence": 1, "start": 5.822, "end": 7.5},
+  {"kind": "en", "sentence": 1, "start": 8.141, "end": 9.783},
+  {"kind": "target", "sentence": 2, "start": 10.777, "end": 13.121},
+  {"kind": "en", "sentence": 2, "start": 13.818, "end": 15.182},
+  {"kind": "target", "sentence": 3, "start": 16.26, "end": 18.342},
+  {"kind": "en", "sentence": 3, "start": 19.056, "end": 20.231},
+  {"kind": "target", "sentence": 4, "start": 21.301, "end": 22.86},
+  {"kind": "en", "sentence": 4, "start": 23.488, "end": 24.498},
+  {"kind": "target", "sentence": 5, "start": 25.42, "end": 27.719},
+  {"kind": "en", "sentence": 5, "start": 28.437, "end": 29.784},
+  {"kind": "target", "sentence": 6, "start": 30.782, "end": 32.522},
+  {"kind": "en", "sentence": 6, "start": 33.182, "end": 34.154},
+  {"kind": "target", "sentence": 7, "start": 35.319, "end": 37.594},
+  {"kind": "en", "sentence": 7, "start": 38.213, "end": 39.513},
+  {"kind": "target", "sentence": 8, "start": 40.541, "end": 42.631},
+  {"kind": "en", "sentence": 8, "start": 43.291, "end": 44.914}
+ ]
+}

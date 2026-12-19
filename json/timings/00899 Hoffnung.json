@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 899,
+ "audio": "00899 Hoffnung.mp3",
+ "audio_sha256": "023fe41df76be36d30a4524628f3497c4882e8f190550b0fc1725237551c0ee9",
+ "duration": 39.86,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.53},
+  {"kind": "target", "sentence": 0, "start": 2.18, "end": 3.503},
+  {"kind": "en", "sentence": 0, "start": 4.207, "end": 5.056},
+  {"kind": "target", "sentence": 1, "start": 6.041, "end": 7.703},
+  {"kind": "en", "sentence": 1, "start": 8.369, "end": 9.577},
+  {"kind": "target", "sentence": 2, "start": 10.607, "end": 12.322},
+  {"kind": "en", "sentence": 2, "start": 12.989, "end": 13.636},
+  {"kind": "target", "sentence": 3, "start": 14.77, "end": 16.82},
+  {"kind": "en", "sentence": 3, "start": 17.518, "end": 18.369},
+  {"kind": "target", "sentence": 4, "start": 19.508, "end": 21.333},
+  {"kind": "en", "sentence": 4, "start": 22.058, "end": 23.019},
+  {"kind": "target", "sentence": 5, "start": 24.063, "end": 26.358},
+  {"kind": "en", "sentence": 5, "start": 26.942, "end": 27.906},
+  {"kind": "target", "sentence": 6, "start": 28.961, "end": 31.578},
+  {"kind": "en", "sentence": 6, "start": 32.186, "end": 33.581},
+  {"kind": "target", "sentence": 7, "start": 34.619, "end": 36.922},
+  {"kind": "en", "sentence": 7, "start": 37.539, "end": 38.844}
+ ]
+}

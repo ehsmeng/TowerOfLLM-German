@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 890,
+ "audio": "00890 Hotel.mp3",
+ "audio_sha256": "48c891add01a04cea25f0f00298ae65bfd9809f5ac5bf5ffd5432c17d6ec31b2",
+ "duration": 49.27,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.505},
+  {"kind": "target", "sentence": 0, "start": 2.072, "end": 3.878},
+  {"kind": "en", "sentence": 0, "start": 4.556, "end": 5.886},
+  {"kind": "target", "sentence": 1, "start": 6.819, "end": 8.502},
+  {"kind": "en", "sentence": 1, "start": 9.11, "end": 10.107},
+  {"kind": "target", "sentence": 2, "start": 11.035, "end": 12.239},
+  {"kind": "en", "sentence": 2, "start": 12.771, "end": 13.649},
+  {"kind": "target", "sentence": 3, "start": 14.611, "end": 17.23},
+  {"kind": "en", "sentence": 3, "start": 17.975, "end": 19.247},
+  {"kind": "target", "sentence": 4, "start": 20.233, "end": 22.351},
+  {"kind": "en", "sentence": 4, "start": 22.891, "end": 24.376},
+  {"kind": "target", "sentence": 5, "start": 25.411, "end": 27.186},
+  {"kind": "en", "sentence": 5, "start": 27.849, "end": 29.064},
+  {"kind": "target", "sentence": 6, "start": 30.116, "end": 31.539},
+  {"kind": "en", "sentence": 6, "start": 32.109, "end": 32.999},
+  {"kind": "target", "sentence": 7, "start": 33.989, "end": 36.324},
+  {"kind": "en", "sentence": 7, "start": 36.894, "end": 38.084},
+  {"kind": "target", "sentence": 8, "start": 39.129, "end": 40.94},
+  {"kind": "en", "sentence": 8, "start": 41.528, "end": 42.797},
+  {"kind": "target", "sentence": 9, "start": 43.908, "end": 46.278},
+  {"kind": "en", "sentence": 9, "start": 46.959, "end": 48.309}
+ ]
+}

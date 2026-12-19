@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 912,
+ "audio": "00912 Restaurant.mp3",
+ "audio_sha256": "2dd6d88d98fbf4b8ac304967bd90fd2fee2a014a9ef957e79ba4a6e83883984b",
+ "duration": 55.36,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.517},
+  {"kind": "target", "sentence": 0, "start": 2.039, "end": 3.932},
+  {"kind": "en", "sentence": 0, "start": 4.578, "end": 5.89},
+  {"kind": "target", "sentence": 1, "start": 6.921, "end": 9.229},
+  {"kind": "en", "sentence": 1, "start": 9.779, "end": 11.162},
+  {"kind": "target", "sentence": 2, "start": 12.267, "end": 14.248},
+  {"kind": "en", "sentence": 2, "start": 14.821, "end": 16.3},
+  {"kind": "target", "sentence": 3, "start": 17.321, "end": 19.299},
+  {"kind": "en", "sentence": 3, "start": 19.957, "end": 21.211},
+  {"kind": "target", "sentence": 4, "start": 22.204, "end": 25.301},
+  {"kind": "en", "sentence": 4, "start": 26.017, "end": 27.756},
+  {"kind": "target", "sentence": 5, "start": 28.703, "end": 31.459},
+  {"kind": "en", "sentence": 5, "start": 31.999, "end": 33.473},
+  {"kind": "target", "sentence": 6, "start": 34.482, "end": 35.963},
+  {"kind": "en", "sentence": 6, "start": 36.565, "end": 37.678},
+  {"kind": "target", "sentence": 7, "start": 38.645, "end": 40.879},
+  {"kind": "en", "sentence": 7, "start": 41.562, "end": 42.461},
+  {"kind": "target", "sentence": 8, "start": 43.459, "end": 46.044},
+  {"kind": "en", "sentence": 8, "start": 46.778, "end": 48.254},
+  {"kind": "target", "sentence": 9, "start": 49.199, "end": 51.831},
+  {"kind": "en", "sentence": 9, "start": 52.419, "end": 54.274}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 885,
+ "audio": "00885 Staaten.mp3",
+ "audio_sha256": "d2082fdeeb9848b1e87ee0f00e2ceb42a29afa652505a14f6b83a8935989294f",
+ "duration": 42.09,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.574},
+  {"kind": "target", "sentence": 0, "start": 2.309, "end": 4.64},
+  {"kind": "en", "sentence": 0, "start": 5.446, "end": 6.953},
+  {"kind": "target", "sentence": 1, "start": 8.021, "end": 10.843},
+  {"kind": "en", "sentence": 1, "start": 11.496, "end": 13.486},
+  {"kind": "target", "sentence": 2, "start": 14.441, "end": 16.822},
+  {"kind": "en", "sentence": 2, "start": 17.499, "end": 19.328},
+  {"kind": "target", "sentence": 3, "start": 20.361, "end": 23.042},
+  {"kind": "en", "sentence": 3, "start": 23.573, "end": 24.969},
+  {"kind": "target", "sentence": 4, "start": 25.947, "end": 28.415},
+  {"kind": "en", "sentence": 4, "start": 29.182, "end": 30.687},
+  {"kind": "target", "sentence": 5, "start": 31.612, "end": 33.675},
+  {"kind": "en", "sentence": 5, "start": 34.262, "end": 35.472},
+  {"kind": "target", "sentence": 6, "start": 36.409, "end": 38.711},
+  {"kind": "en", "sentence": 6, "start": 39.366, "end": 40.98}
+ ]
+}

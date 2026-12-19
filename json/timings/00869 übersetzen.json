@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 869,
+ "audio": "00869 übersetzen.mp3",
+ "audio_sha256": "912276ce8eeb12243ab962ce9b27db0f3c03ec1a354ad9d54be0971edb53b677",
+ "duration": 52.61,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.817},
+  {"kind": "target", "sentence": 0, "start": 2.373, "end": 3.754},
+  {"kind": "en", "sentence": 0, "start": 4.391, "end": 5.341},
+  {"kind": "target", "sentence": 1, "start": 6.43, "end": 8.407},
+  {"kind": "en", "sentence": 1, "start": 9.078, "end": 10.344},
+  {"kind": "target", "sentence": 2, "start": 11.378, "end": 13.507},
+  {"kind": "en", "sentence": 2, "start": 14.129, "end": 15.648},
+  {"kind": "target", "sentence": 3, "start": 16.717, "end": 18.278},
+  {"kind": "en", "sentence": 3, "start": 18.894, "end": 20.411},
+  {"kind": "target", "sentence": 4, "start": 21.401, "end": 23.727},
+  {"kind": "en", "sentence": 4, "start": 24.389, "end": 25.879},
+  {"kind": "target", "sentence": 5, "start": 26.812, "end": 28.741},
+  {"kind": "en", "sentence": 5, "start": 29.374, "end": 30.798},
+  {"kind": "target", "sentence": 6, "start": 31.725, "end": 34.569},
+  {"kind": "en", "sentence": 6, "start": 35.247, "end": 36.587},
+  {"kind": "target", "sentence": 7, "start": 37.632, "end": 39.601},
+  {"kind": "en", "sentence": 7, "start": 40.292, "end": 41.907},
+  {"kind": "target", "sentence": 8, "start": 42.93, "end": 44.25},
+  {"kind": "en", "sentence": 8, "start": 44.843, "end": 45.589},
+  {"kind": "target", "sentence": 9, "start": 46.73, "end": 49.557},
+  {"kind": "en", "sentence": 9, "start": 50.192, "end": 51.581}
+ ]
+}

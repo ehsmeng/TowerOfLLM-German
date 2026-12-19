@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 883,
+ "audio": "00883 benutzen.mp3",
+ "audio_sha256": "e91338dd4bf48518631252ab530baa9193da07986939499cd8e5262b8d55249f",
+ "duration": 46.35,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.604},
+  {"kind": "target", "sentence": 0, "start": 2.214, "end": 3.994},
+  {"kind": "en", "sentence": 0, "start": 4.669, "end": 5.498},
+  {"kind": "target", "sentence": 1, "start": 6.559, "end": 8.505},
+  {"kind": "en", "sentence": 1, "start": 9.189, "end": 10.073},
+  {"kind": "target", "sentence": 2, "start": 11.097, "end": 12.75},
+  {"kind": "en", "sentence": 2, "start": 13.451, "end": 14.364},
+  {"kind": "target", "sentence": 3, "start": 15.372, "end": 17.659},
+  {"kind": "en", "sentence": 3, "start": 18.189, "end": 19.795},
+  {"kind": "target", "sentence": 4, "start": 20.83, "end": 23.134},
+  {"kind": "en", "sentence": 4, "start": 23.783, "end": 24.8},
+  {"kind": "target", "sentence": 5, "start": 25.855, "end": 27.95},
+  {"kind": "en", "sentence": 5, "start": 28.57, "end": 30.204},
+  {"kind": "target", "sentence": 6, "start": 31.215, "end": 33.595},
+  {"kind": "en", "sentence": 6, "start": 34.262, "end": 35.628},
+  {"kind": "target", "sentence": 7, "start": 36.71, "end": 38.808},
+  {"kind": "en", "sentence": 7, "start": 39.486, "end": 40.807},
+  {"kind": "target", "sentence": 8, "start": 41.73, "end": 43.743},
+  {"kind": "en", "sentence": 8, "start": 44.355, "end": 45.339}
+ ]
+}

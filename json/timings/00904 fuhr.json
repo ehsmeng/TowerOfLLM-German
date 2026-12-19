@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 904,
+ "audio": "00904 fuhr.mp3",
+ "audio_sha256": "f97fe46bb6dacafc4697355261ce23c337225a9e378bf43aa6a3ca38e40da1b9",
+ "duration": 50.95,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.329},
+  {"kind": "target", "sentence": 0, "start": 2.002, "end": 3.329},
+  {"kind": "en", "sentence": 0, "start": 3.886, "end": 4.735},
+  {"kind": "target", "sentence": 1, "start": 5.708, "end": 7.814},
+  {"kind": "en", "sentence": 1, "start": 8.537, "end": 9.632},
+  {"kind": "target", "sentence": 2, "start": 10.601, "end": 12.744},
+  {"kind": "en", "sentence": 2, "start": 13.419, "end": 14.598},
+  {"kind": "target", "sentence": 3, "start": 15.618, "end": 17.42},
+  {"kind": "en", "sentence": 3, "start": 18.131, "end": 19.186},
+  {"kind": "target", "sentence": 4, "start": 20.223, "end": 22.37},
+  {"kind": "en", "sentence": 4, "start": 22.982, "end": 24.82},
+  {"kind": "target", "sentence": 5, "start": 25.75, "end": 27.735},
+  {"kind": "en", "sentence": 5, "start": 28.357, "end": 29.866},
+  {"kind": "target", "sentence": 6, "start": 30.89, "end": 32.583},
+  {"kind": "en", "sentence": 6, "start": 33.206, "end": 34.385},
+  {"kind": "target", "sentence": 7, "start": 35.327, "end": 36.873},
+  {"kind": "en", "sentence": 7, "start": 37.469, "end": 38.444},
+  {"kind": "target", "sentence": 8, "start": 39.498, "end": 41.07},
+  {"kind": "en", "sentence": 8, "start": 41.637, "end": 43.013},
+  {"kind": "target", "sentence": 9, "start": 44.068, "end": 47.082},
+  {"kind": "en", "sentence": 9, "start": 47.774, "end": 49.908}
+ ]
+}

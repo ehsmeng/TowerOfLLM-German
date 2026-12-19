@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 915,
+ "audio": "00915 Katzen.mp3",
+ "audio_sha256": "77ca2d1cf9f0ca5c30485c1a092202ff4f618fbf1e7319c21dbd01f3cd9a53ac",
+ "duration": 44.3,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.483},
+  {"kind": "target", "sentence": 0, "start": 2.18, "end": 3.19},
+  {"kind": "en", "sentence": 0, "start": 3.865, "end": 4.679},
+  {"kind": "target", "sentence": 1, "start": 5.6, "end": 7.137},
+  {"kind": "en", "sentence": 1, "start": 7.843, "end": 9.197},
+  {"kind": "target", "sentence": 2, "start": 10.144, "end": 11.496},
+  {"kind": "en", "sentence": 2, "start": 12.137, "end": 13.05},
+  {"kind": "target", "sentence": 3, "start": 14.103, "end": 15.931},
+  {"kind": "en", "sentence": 3, "start": 16.595, "end": 17.942},
+  {"kind": "target", "sentence": 4, "start": 18.887, "end": 20.547},
+  {"kind": "en", "sentence": 4, "start": 21.27, "end": 22.338},
+  {"kind": "target", "sentence": 5, "start": 23.3, "end": 25.709},
+  {"kind": "en", "sentence": 5, "start": 26.425, "end": 27.913},
+  {"kind": "target", "sentence": 6, "start": 28.843, "end": 30.505},
+  {"kind": "en", "sentence": 6, "start": 31.321, "end": 32.43},
+  {"kind": "target", "sentence": 7, "start": 33.521, "end": 36.003},
+  {"kind": "en", "sentence": 7, "start": 36.681, "end": 38.135},
+  {"kind": "target", "sentence": 8, "start": 39.188, "end": 41.183},
+  {"kind": "en", "sentence": 8, "start": 41.881, "end": 43.397}
+ ]
+}

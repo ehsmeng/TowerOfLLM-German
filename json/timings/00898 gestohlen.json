@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 898,
+ "audio": "00898 gestohlen.mp3",
+ "audio_sha256": "89e2f38aa0bf7dfba592a356fa7a63ca29eb1cadfccd866b2a0abafa61acefcd",
+ "duration": 48.19,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.649},
+  {"kind": "target", "sentence": 0, "start": 2.328, "end": 4.184},
+  {"kind": "en", "sentence": 0, "start": 4.895, "end": 5.831},
+  {"kind": "target", "sentence": 1, "start": 6.792, "end": 8.77},
+  {"kind": "en", "sentence": 1, "start": 9.449, "end": 10.323},
+  {"kind": "target", "sentence": 2, "start": 11.353, "end": 13.455},
+  {"kind": "en", "sentence": 2, "start": 14.142, "end": 15.049},
+  {"kind": "target", "sentence": 3, "start": 16.098, "end": 17.966},
+  {"kind": "en", "sentence": 3, "start": 18.698, "end": 19.544},
+  {"kind": "target", "sentence": 4, "start": 20.569, "end": 22.604},
+  {"kind": "en", "sentence": 4, "start": 23.307, "end": 24.457},
+  {"kind": "target", "sentence": 5, "start": 25.449, "end": 27.268},
+  {"kind": "en", "sentence": 5, "start": 27.937, "end": 29.349},
+  {"kind": "target", "sentence": 6, "start": 30.359, "end": 32.406},
+  {"kind": "en", "sentence": 6, "start": 33.069, "end": 34.045},
+  {"kind": "target", "sentence": 7, "start": 35.1, "end": 36.385},
+  {"kind": "en", "sentence": 7, "start": 37.043, "end": 37.983},
+  {"kind": "target", "sentence": 8, "start": 38.906, "end": 41.287},
+  {"kind": "en", "sentence": 8, "start": 41.951, "end": 43.255},
+  {"kind": "target", "sentence": 9, "start": 44.28, "end": 45.601},
+  {"kind": "en", "sentence": 9, "start": 46.272, "end": 47.094}
+ ]
+}
