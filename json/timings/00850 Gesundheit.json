@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 850,
+ "audio": "00850 Gesundheit.mp3",
+ "audio_sha256": "66c3c0b1d819ee5eb09c55541d7de974767ca275dd4389b6dcc55804a0f6db8e",
+ "duration": 44.38,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.857},
+  {"kind": "target", "sentence": 0, "start": 2.518, "end": 4.41},
+  {"kind": "en", "sentence": 0, "start": 5.054, "end": 5.967},
+  {"kind": "target", "sentence": 1, "start": 7.031, "end": 8.934},
+  {"kind": "en", "sentence": 1, "start": 9.668, "end": 10.768},
+  {"kind": "target", "sentence": 2, "start": 11.782, "end": 14.769},
+  {"kind": "en", "sentence": 2, "start": 15.435, "end": 16.837},
+  {"kind": "target", "sentence": 3, "start": 17.941, "end": 19.887},
+  {"kind": "en", "sentence": 3, "start": 20.684, "end": 21.997},
+  {"kind": "target", "sentence": 4, "start": 23.003, "end": 25.432},
+  {"kind": "en", "sentence": 4, "start": 26.152, "end": 27.259},
+  {"kind": "target", "sentence": 5, "start": 28.23, "end": 30.599},
+  {"kind": "en", "sentence": 5, "start": 31.231, "end": 32.394},
+  {"kind": "target", "sentence": 6, "start": 33.321, "end": 34.545},
+  {"kind": "en", "sentence": 6, "start": 35.277, "end": 35.796},
+  {"kind": "target", "sentence": 7, "start": 36.83, "end": 37.607},
+  {"kind": "en", "sentence": 7, "start": 38.286, "end": 39.011},
+  {"kind": "target", "sentence": 8, "start": 40.049, "end": 41.444},
+  {"kind": "en", "sentence": 8, "start": 42.0, "end": 43.478}
+ ]
+}

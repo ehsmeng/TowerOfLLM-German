@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 834,
+ "audio": "00834 Hunger.mp3",
+ "audio_sha256": "32a970f759b9921dcf817e988c614c05eef2caf35ce9d87aa9f0650ba76ac074",
+ "duration": 42.53,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.466},
+  {"kind": "target", "sentence": 0, "start": 2.071, "end": 2.991},
+  {"kind": "en", "sentence": 0, "start": 3.56, "end": 4.325},
+  {"kind": "target", "sentence": 1, "start": 5.286, "end": 6.159},
+  {"kind": "en", "sentence": 1, "start": 6.747, "end": 7.466},
+  {"kind": "target", "sentence": 2, "start": 8.43, "end": 9.784},
+  {"kind": "en", "sentence": 2, "start": 10.417, "end": 11.191},
+  {"kind": "target", "sentence": 3, "start": 12.14, "end": 13.217},
+  {"kind": "en", "sentence": 3, "start": 13.822, "end": 14.65},
+  {"kind": "target", "sentence": 4, "start": 15.656, "end": 17.741},
+  {"kind": "en", "sentence": 4, "start": 18.307, "end": 20.039},
+  {"kind": "target", "sentence": 5, "start": 21.092, "end": 22.706},
+  {"kind": "en", "sentence": 5, "start": 23.301, "end": 24.404},
+  {"kind": "target", "sentence": 6, "start": 25.35, "end": 27.241},
+  {"kind": "en", "sentence": 6, "start": 27.853, "end": 29.404},
+  {"kind": "target", "sentence": 7, "start": 30.439, "end": 31.791},
+  {"kind": "en", "sentence": 7, "start": 32.388, "end": 33.334},
+  {"kind": "target", "sentence": 8, "start": 34.311, "end": 35.524},
+  {"kind": "en", "sentence": 8, "start": 36.111, "end": 36.917},
+  {"kind": "target", "sentence": 9, "start": 37.919, "end": 39.743},
+  {"kind": "en", "sentence": 9, "start": 40.389, "end": 41.544}
+ ]
+}

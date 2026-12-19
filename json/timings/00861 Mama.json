@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 861,
+ "audio": "00861 Mama.mp3",
+ "audio_sha256": "efefaeec97f1426e3a045dca0c223bdaec34362d655ea1d5a9198e8807dfb95f",
+ "duration": 44.35,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.45},
+  {"kind": "target", "sentence": 0, "start": 2.103, "end": 2.995},
+  {"kind": "en", "sentence": 0, "start": 3.531, "end": 4.333},
+  {"kind": "target", "sentence": 1, "start": 5.288, "end": 6.63},
+  {"kind": "en", "sentence": 1, "start": 7.307, "end": 8.314},
+  {"kind": "target", "sentence": 2, "start": 9.353, "end": 10.881},
+  {"kind": "en", "sentence": 2, "start": 11.59, "end": 12.544},
+  {"kind": "target", "sentence": 3, "start": 13.513, "end": 14.852},
+  {"kind": "en", "sentence": 3, "start": 15.393, "end": 16.417},
+  {"kind": "target", "sentence": 4, "start": 17.509, "end": 18.786},
+  {"kind": "en", "sentence": 4, "start": 19.338, "end": 20.281},
+  {"kind": "target", "sentence": 5, "start": 21.252, "end": 22.457},
+  {"kind": "en", "sentence": 5, "start": 22.978, "end": 23.848},
+  {"kind": "target", "sentence": 6, "start": 24.812, "end": 26.797},
+  {"kind": "en", "sentence": 6, "start": 27.447, "end": 28.814},
+  {"kind": "target", "sentence": 7, "start": 29.833, "end": 31.573},
+  {"kind": "en", "sentence": 7, "start": 32.216, "end": 33.143},
+  {"kind": "target", "sentence": 8, "start": 34.167, "end": 35.948},
+  {"kind": "en", "sentence": 8, "start": 36.621, "end": 37.667},
+  {"kind": "target", "sentence": 9, "start": 38.712, "end": 41.607},
+  {"kind": "en", "sentence": 9, "start": 42.186, "end": 43.304}
+ ]
+}

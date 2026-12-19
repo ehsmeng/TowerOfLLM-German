@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 839,
+ "audio": "00839 lösen.mp3",
+ "audio_sha256": "37fbcf4647195a634aa9db8f046eb4669c048de9914bd1af1c195fb874188a60",
+ "duration": 51.85,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.521},
+  {"kind": "target", "sentence": 0, "start": 2.212, "end": 4.016},
+  {"kind": "en", "sentence": 0, "start": 4.731, "end": 5.979},
+  {"kind": "target", "sentence": 1, "start": 6.969, "end": 8.229},
+  {"kind": "en", "sentence": 1, "start": 8.889, "end": 9.68},
+  {"kind": "target", "sentence": 2, "start": 10.714, "end": 11.734},
+  {"kind": "en", "sentence": 2, "start": 12.377, "end": 13.159},
+  {"kind": "target", "sentence": 3, "start": 14.191, "end": 16.732},
+  {"kind": "en", "sentence": 3, "start": 17.516, "end": 18.834},
+  {"kind": "target", "sentence": 4, "start": 19.874, "end": 22.129},
+  {"kind": "en", "sentence": 4, "start": 22.886, "end": 24.286},
+  {"kind": "target", "sentence": 5, "start": 25.351, "end": 27.838},
+  {"kind": "en", "sentence": 5, "start": 28.532, "end": 29.794},
+  {"kind": "target", "sentence": 6, "start": 30.731, "end": 32.978},
+  {"kind": "en", "sentence": 6, "start": 33.643, "end": 35.397},
+  {"kind": "target", "sentence": 7, "start": 36.411, "end": 38.539},
+  {"kind": "en", "sentence": 7, "start": 39.231, "end": 40.413},
+  {"kind": "target", "sentence": 8, "start": 41.436, "end": 42.783},
+  {"kind": "en", "sentence": 8, "start": 43.578, "end": 44.304},
+  {"kind": "target", "sentence": 9, "start": 45.269, "end": 48.443},
+  {"kind": "en", "sentence": 9, "start": 49.14, "end": 50.851}
+ ]
+}

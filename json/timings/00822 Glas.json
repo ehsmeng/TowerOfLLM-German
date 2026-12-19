@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 822,
+ "audio": "00822 Glas.mp3",
+ "audio_sha256": "3318c79760561f6c1d547190751469447c33d2b3ae6ab51a51b8e08014842135",
+ "duration": 47.27,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.468},
+  {"kind": "target", "sentence": 0, "start": 1.988, "end": 3.926},
+  {"kind": "en", "sentence": 0, "start": 4.539, "end": 5.545},
+  {"kind": "target", "sentence": 1, "start": 6.588, "end": 7.993},
+  {"kind": "en", "sentence": 1, "start": 8.587, "end": 9.609},
+  {"kind": "target", "sentence": 2, "start": 10.586, "end": 13.61},
+  {"kind": "en", "sentence": 2, "start": 14.367, "end": 16.128},
+  {"kind": "target", "sentence": 3, "start": 17.172, "end": 18.979},
+  {"kind": "en", "sentence": 3, "start": 19.723, "end": 21.009},
+  {"kind": "target", "sentence": 4, "start": 21.995, "end": 23.215},
+  {"kind": "en", "sentence": 4, "start": 23.751, "end": 24.609},
+  {"kind": "target", "sentence": 5, "start": 25.527, "end": 27.592},
+  {"kind": "en", "sentence": 5, "start": 28.21, "end": 29.495},
+  {"kind": "target", "sentence": 6, "start": 30.597, "end": 32.035},
+  {"kind": "en", "sentence": 6, "start": 32.571, "end": 33.508},
+  {"kind": "target", "sentence": 7, "start": 34.432, "end": 35.958},
+  {"kind": "en", "sentence": 7, "start": 36.577, "end": 37.465},
+  {"kind": "target", "sentence": 8, "start": 38.55, "end": 40.275},
+  {"kind": "en", "sentence": 8, "start": 40.808, "end": 41.991},
+  {"kind": "target", "sentence": 9, "start": 42.939, "end": 44.497},
+  {"kind": "en", "sentence": 9, "start": 45.066, "end": 46.364}
+ ]
+}

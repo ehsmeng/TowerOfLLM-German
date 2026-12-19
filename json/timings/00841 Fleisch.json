@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 841,
+ "audio": "00841 Fleisch.mp3",
+ "audio_sha256": "28df51ed467376d0f20f05777f8416a0a6a36a8e6f82f131d928b4c616dd4b95",
+ "duration": 45.43,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.48},
+  {"kind": "target", "sentence": 0, "start": 2.006, "end": 3.459},
+  {"kind": "en", "sentence": 0, "start": 3.981, "end": 4.712},
+  {"kind": "target", "sentence": 1, "start": 5.726, "end": 6.56},
+  {"kind": "en", "sentence": 1, "start": 7.186, "end": 7.853},
+  {"kind": "target", "sentence": 2, "start": 8.909, "end": 10.131},
+  {"kind": "en", "sentence": 2, "start": 10.759, "end": 11.586},
+  {"kind": "target", "sentence": 3, "start": 12.592, "end": 15.014},
+  {"kind": "en", "sentence": 3, "start": 15.612, "end": 17.282},
+  {"kind": "target", "sentence": 4, "start": 18.23, "end": 20.407},
+  {"kind": "en", "sentence": 4, "start": 20.991, "end": 21.9},
+  {"kind": "target", "sentence": 5, "start": 23.091, "end": 24.624},
+  {"kind": "en", "sentence": 5, "start": 25.389, "end": 26.24},
+  {"kind": "target", "sentence": 6, "start": 27.225, "end": 29.269},
+  {"kind": "en", "sentence": 6, "start": 30.011, "end": 31.162},
+  {"kind": "target", "sentence": 7, "start": 32.094, "end": 34.103},
+  {"kind": "en", "sentence": 7, "start": 34.825, "end": 35.916},
+  {"kind": "target", "sentence": 8, "start": 36.979, "end": 38.506},
+  {"kind": "en", "sentence": 8, "start": 39.05, "end": 39.899},
+  {"kind": "target", "sentence": 9, "start": 40.958, "end": 42.676},
+  {"kind": "en", "sentence": 9, "start": 43.33, "end": 44.349}
+ ]
+}

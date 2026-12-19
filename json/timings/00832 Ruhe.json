@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 832,
+ "audio": "00832 Ruhe.mp3",
+ "audio_sha256": "1aed9712660853e58a5b35a701f636b2217cb107f03c29345b19816a5859f7db",
+ "duration": 45.46,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.484},
+  {"kind": "target", "sentence": 0, "start": 2.134, "end": 2.974},
+  {"kind": "en", "sentence": 0, "start": 3.597, "end": 4.383},
+  {"kind": "target", "sentence": 1, "start": 5.313, "end": 6.401},
+  {"kind": "en", "sentence": 1, "start": 7.19, "end": 8.074},
+  {"kind": "target", "sentence": 2, "start": 9.01, "end": 10.854},
+  {"kind": "en", "sentence": 2, "start": 11.579, "end": 12.987},
+  {"kind": "target", "sentence": 3, "start": 14.078, "end": 15.22},
+  {"kind": "en", "sentence": 3, "start": 16.025, "end": 16.783},
+  {"kind": "target", "sentence": 4, "start": 17.774, "end": 19.436},
+  {"kind": "en", "sentence": 4, "start": 20.168, "end": 21.163},
+  {"kind": "target", "sentence": 5, "start": 22.112, "end": 23.523},
+  {"kind": "en", "sentence": 5, "start": 24.25, "end": 25.478},
+  {"kind": "target", "sentence": 6, "start": 26.411, "end": 27.825},
+  {"kind": "en", "sentence": 6, "start": 28.55, "end": 29.902},
+  {"kind": "target", "sentence": 7, "start": 30.95, "end": 33.103},
+  {"kind": "en", "sentence": 7, "start": 33.818, "end": 34.919},
+  {"kind": "target", "sentence": 8, "start": 35.958, "end": 38.425},
+  {"kind": "en", "sentence": 8, "start": 39.067, "end": 40.382},
+  {"kind": "target", "sentence": 9, "start": 41.334, "end": 42.836},
+  {"kind": "en", "sentence": 9, "start": 43.605, "end": 44.357}
+ ]
+}

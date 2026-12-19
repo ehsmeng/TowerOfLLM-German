@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 830,
+ "audio": "00830 Kleid.mp3",
+ "audio_sha256": "3e9157c4c9d46b139ff25a79a96cd85aca1399c99c428bb791c51e6d481142ad",
+ "duration": 46.51,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.534},
+  {"kind": "target", "sentence": 0, "start": 2.189, "end": 3.587},
+  {"kind": "en", "sentence": 0, "start": 4.191, "end": 5.351},
+  {"kind": "target", "sentence": 1, "start": 6.286, "end": 7.632},
+  {"kind": "en", "sentence": 1, "start": 8.4, "end": 9.699},
+  {"kind": "target", "sentence": 2, "start": 10.677, "end": 12.291},
+  {"kind": "en", "sentence": 2, "start": 13.074, "end": 14.279},
+  {"kind": "target", "sentence": 3, "start": 15.207, "end": 17.224},
+  {"kind": "en", "sentence": 3, "start": 17.84, "end": 19.01},
+  {"kind": "target", "sentence": 4, "start": 19.988, "end": 21.59},
+  {"kind": "en", "sentence": 4, "start": 22.346, "end": 23.185},
+  {"kind": "target", "sentence": 5, "start": 24.198, "end": 25.759},
+  {"kind": "en", "sentence": 5, "start": 26.501, "end": 27.598},
+  {"kind": "target", "sentence": 6, "start": 28.518, "end": 30.472},
+  {"kind": "en", "sentence": 6, "start": 31.128, "end": 32.334},
+  {"kind": "target", "sentence": 7, "start": 33.444, "end": 35.339},
+  {"kind": "en", "sentence": 7, "start": 35.981, "end": 37.098},
+  {"kind": "target", "sentence": 8, "start": 38.028, "end": 39.404},
+  {"kind": "en", "sentence": 8, "start": 40.017, "end": 40.907},
+  {"kind": "target", "sentence": 9, "start": 41.831, "end": 43.866},
+  {"kind": "en", "sentence": 9, "start": 44.553, "end": 45.553}
+ ]
+}

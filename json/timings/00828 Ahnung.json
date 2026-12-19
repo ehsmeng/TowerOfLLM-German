@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 828,
+ "audio": "00828 Ahnung.mp3",
+ "audio_sha256": "151fe81b0812f7b89a14da486e0be2b4871c4a89e9527c1d170a7e0c171e08bc",
+ "duration": 46.56,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.518},
+  {"kind": "target", "sentence": 0, "start": 2.127, "end": 3.018},
+  {"kind": "en", "sentence": 0, "start": 3.681, "end": 4.572},
+  {"kind": "target", "sentence": 1, "start": 5.499, "end": 6.925},
+  {"kind": "en", "sentence": 1, "start": 7.629, "end": 8.542},
+  {"kind": "target", "sentence": 2, "start": 9.567, "end": 11.54},
+  {"kind": "en", "sentence": 2, "start": 12.24, "end": 13.706},
+  {"kind": "target", "sentence": 3, "start": 14.731, "end": 16.9},
+  {"kind": "en", "sentence": 3, "start": 17.562, "end": 19.249},
+  {"kind": "target", "sentence": 4, "start": 20.241, "end": 22.715},
+  {"kind": "en", "sentence": 4, "start": 23.401, "end": 24.652},
+  {"kind": "target", "sentence": 5, "start": 25.708, "end": 27.123},
+  {"kind": "en", "sentence": 5, "start": 27.841, "end": 29.06},
+  {"kind": "target", "sentence": 6, "start": 30.061, "end": 32.732},
+  {"kind": "en", "sentence": 6, "start": 33.379, "end": 35.124},
+  {"kind": "target", "sentence": 7, "start": 36.178, "end": 38.7},
+  {"kind": "en", "sentence": 7, "start": 39.392, "end": 41.081},
+  {"kind": "target", "sentence": 8, "start": 42.167, "end": 43.87},
+  {"kind": "en", "sentence": 8, "start": 44.599, "end": 45.57}
+ ]
+}

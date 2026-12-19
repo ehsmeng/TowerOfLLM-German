@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 831,
+ "audio": "00831 Mund.mp3",
+ "audio_sha256": "58bf4c530baa13a51b2f7aec689cf9125f04b1cfe8853b920e36958e39f191c9",
+ "duration": 37.23,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.388},
+  {"kind": "target", "sentence": 0, "start": 1.971, "end": 3.227},
+  {"kind": "en", "sentence": 0, "start": 3.845, "end": 4.737},
+  {"kind": "target", "sentence": 1, "start": 5.709, "end": 6.773},
+  {"kind": "en", "sentence": 1, "start": 7.47, "end": 8.29},
+  {"kind": "target", "sentence": 2, "start": 9.314, "end": 10.919},
+  {"kind": "en", "sentence": 2, "start": 11.526, "end": 12.842},
+  {"kind": "target", "sentence": 3, "start": 13.809, "end": 15.749},
+  {"kind": "en", "sentence": 3, "start": 16.477, "end": 18.007},
+  {"kind": "target", "sentence": 4, "start": 19.013, "end": 20.398},
+  {"kind": "en", "sentence": 4, "start": 21.032, "end": 22.621},
+  {"kind": "target", "sentence": 5, "start": 23.58, "end": 25.494},
+  {"kind": "en", "sentence": 5, "start": 26.13, "end": 27.146},
+  {"kind": "target", "sentence": 6, "start": 28.176, "end": 30.078},
+  {"kind": "en", "sentence": 6, "start": 30.786, "end": 31.974},
+  {"kind": "target", "sentence": 7, "start": 33.031, "end": 34.607},
+  {"kind": "en", "sentence": 7, "start": 35.261, "end": 36.267}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 812,
+ "audio": "00812 Geburtstag.mp3",
+ "audio_sha256": "12e3505720e6ee5ecc6fcf80dd154e34df8d35898adefd0c3c18f8b99cfb2611",
+ "duration": 52.42,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.746},
+  {"kind": "target", "sentence": 0, "start": 2.375, "end": 3.942},
+  {"kind": "en", "sentence": 0, "start": 4.597, "end": 5.65},
+  {"kind": "target", "sentence": 1, "start": 6.642, "end": 8.289},
+  {"kind": "en", "sentence": 1, "start": 8.922, "end": 9.826},
+  {"kind": "target", "sentence": 2, "start": 10.761, "end": 12.826},
+  {"kind": "en", "sentence": 2, "start": 13.494, "end": 14.985},
+  {"kind": "target", "sentence": 3, "start": 16.042, "end": 18.211},
+  {"kind": "en", "sentence": 3, "start": 18.771, "end": 19.779},
+  {"kind": "target", "sentence": 4, "start": 20.762, "end": 22.742},
+  {"kind": "en", "sentence": 4, "start": 23.384, "end": 24.619},
+  {"kind": "target", "sentence": 5, "start": 25.607, "end": 27.986},
+  {"kind": "en", "sentence": 5, "start": 28.714, "end": 30.206},
+  {"kind": "target", "sentence": 6, "start": 31.211, "end": 34.283},
+  {"kind": "en", "sentence": 6, "start": 34.853, "end": 36.182},
+  {"kind": "target", "sentence": 7, "start": 37.213, "end": 38.782},
+  {"kind": "en", "sentence": 7, "start": 39.398, "end": 40.402},
+  {"kind": "target", "sentence": 8, "start": 41.401, "end": 44.073},
+  {"kind": "en", "sentence": 8, "start": 44.685, "end": 45.985},
+  {"kind": "target", "sentence": 9, "start": 47.003, "end": 49.18},
+  {"kind": "en", "sentence": 9, "start": 49.914, "end": 51.404}
+ ]
+}

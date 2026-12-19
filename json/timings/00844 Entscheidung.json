@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 844,
+ "audio": "00844 Entscheidung.mp3",
+ "audio_sha256": "13546e037f62a461952d91d6bfc6fbcc320cee28365ce0890e2666bd9e6238c3",
+ "duration": 49.0,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.477},
+  {"kind": "target", "sentence": 0, "start": 1.998, "end": 3.508},
+  {"kind": "en", "sentence": 0, "start": 4.058, "end": 4.85},
+  {"kind": "target", "sentence": 1, "start": 5.877, "end": 7.698},
+  {"kind": "en", "sentence": 1, "start": 8.31, "end": 9.282},
+  {"kind": "target", "sentence": 2, "start": 10.281, "end": 12.408},
+  {"kind": "en", "sentence": 2, "start": 13.108, "end": 14.056},
+  {"kind": "target", "sentence": 3, "start": 14.984, "end": 16.992},
+  {"kind": "en", "sentence": 3, "start": 17.7, "end": 18.776},
+  {"kind": "target", "sentence": 4, "start": 19.738, "end": 21.65},
+  {"kind": "en", "sentence": 4, "start": 22.339, "end": 23.298},
+  {"kind": "target", "sentence": 5, "start": 24.439, "end": 26.381},
+  {"kind": "en", "sentence": 5, "start": 26.945, "end": 28.096},
+  {"kind": "target", "sentence": 6, "start": 29.119, "end": 30.832},
+  {"kind": "en", "sentence": 6, "start": 31.382, "end": 32.538},
+  {"kind": "target", "sentence": 7, "start": 33.641, "end": 35.458},
+  {"kind": "en", "sentence": 7, "start": 36.189, "end": 37.751},
+  {"kind": "target", "sentence": 8, "start": 38.819, "end": 40.574},
+  {"kind": "en", "sentence": 8, "start": 41.232, "end": 42.357},
+  {"kind": "target", "sentence": 9, "start": 43.34, "end": 45.77},
+  {"kind": "en", "sentence": 9, "start": 46.388, "end": 47.943}
+ ]
+}

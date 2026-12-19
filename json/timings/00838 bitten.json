@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 838,
+ "audio": "00838 bitten.mp3",
+ "audio_sha256": "ff49e840e9e67093f437499e3b71594103c9b6b0aafe05d1fe91a16bb21cf485",
+ "duration": 48.89,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.405},
+  {"kind": "target", "sentence": 0, "start": 2.026, "end": 3.726},
+  {"kind": "en", "sentence": 0, "start": 4.36, "end": 5.333},
+  {"kind": "target", "sentence": 1, "start": 6.376, "end": 8.219},
+  {"kind": "en", "sentence": 1, "start": 8.827, "end": 9.906},
+  {"kind": "target", "sentence": 2, "start": 10.877, "end": 12.577},
+  {"kind": "en", "sentence": 2, "start": 13.209, "end": 14.24},
+  {"kind": "target", "sentence": 3, "start": 15.293, "end": 17.147},
+  {"kind": "en", "sentence": 3, "start": 17.796, "end": 19.06},
+  {"kind": "target", "sentence": 4, "start": 20.053, "end": 21.206},
+  {"kind": "en", "sentence": 4, "start": 21.969, "end": 23.146},
+  {"kind": "target", "sentence": 5, "start": 24.193, "end": 26.195},
+  {"kind": "en", "sentence": 5, "start": 26.81, "end": 27.93},
+  {"kind": "target", "sentence": 6, "start": 28.959, "end": 30.978},
+  {"kind": "en", "sentence": 6, "start": 31.588, "end": 32.696},
+  {"kind": "target", "sentence": 7, "start": 33.711, "end": 35.585},
+  {"kind": "en", "sentence": 7, "start": 36.241, "end": 37.643},
+  {"kind": "target", "sentence": 8, "start": 38.649, "end": 40.767},
+  {"kind": "en", "sentence": 8, "start": 41.415, "end": 42.603},
+  {"kind": "target", "sentence": 9, "start": 43.628, "end": 45.784},
+  {"kind": "en", "sentence": 9, "start": 46.467, "end": 47.898}
+ ]
+}
