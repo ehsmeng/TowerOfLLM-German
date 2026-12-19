@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 418,
+ "audio": "00418 Straße.mp3",
+ "audio_sha256": "c879a4eba5c61f1152035438af761c74412be632382196607eb88d5229bc5fce",
+ "duration": 43.43,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.737},
+  {"kind": "target", "sentence": 0, "start": 2.346, "end": 3.853},
+  {"kind": "en", "sentence": 0, "start": 4.477, "end": 5.418},
+  {"kind": "target", "sentence": 1, "start": 6.409, "end": 8.418},
+  {"kind": "en", "sentence": 1, "start": 9.078, "end": 10.277},
+  {"kind": "target", "sentence": 2, "start": 11.297, "end": 13.486},
+  {"kind": "en", "sentence": 2, "start": 14.072, "end": 15.145},
+  {"kind": "target", "sentence": 3, "start": 16.19, "end": 17.579},
+  {"kind": "en", "sentence": 3, "start": 18.113, "end": 19.368},
+  {"kind": "target", "sentence": 4, "start": 20.332, "end": 22.358},
+  {"kind": "en", "sentence": 4, "start": 22.919, "end": 24.402},
+  {"kind": "target", "sentence": 5, "start": 25.392, "end": 27.714},
+  {"kind": "en", "sentence": 5, "start": 28.319, "end": 29.151},
+  {"kind": "target", "sentence": 6, "start": 30.252, "end": 31.739},
+  {"kind": "en", "sentence": 6, "start": 32.26, "end": 33.055},
+  {"kind": "target", "sentence": 7, "start": 34.069, "end": 36.435},
+  {"kind": "en", "sentence": 7, "start": 37.087, "end": 38.271},
+  {"kind": "target", "sentence": 8, "start": 39.316, "end": 40.882},
+  {"kind": "en", "sentence": 8, "start": 41.471, "end": 42.375}
+ ]
+}

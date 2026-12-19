@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 438,
+ "audio": "00438 wichtig.mp3",
+ "audio_sha256": "405622f2eb13d54ecfb3651520e2da3cab83b0913dd91daab5beb6ce6cb88db1",
+ "duration": 48.71,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.464},
+  {"kind": "target", "sentence": 0, "start": 2.008, "end": 3.0},
+  {"kind": "en", "sentence": 0, "start": 3.648, "end": 4.264},
+  {"kind": "target", "sentence": 1, "start": 5.23, "end": 6.653},
+  {"kind": "en", "sentence": 1, "start": 7.257, "end": 8.173},
+  {"kind": "target", "sentence": 2, "start": 9.25, "end": 10.668},
+  {"kind": "en", "sentence": 2, "start": 11.309, "end": 12.342},
+  {"kind": "target", "sentence": 3, "start": 13.371, "end": 15.592},
+  {"kind": "en", "sentence": 3, "start": 16.25, "end": 17.758},
+  {"kind": "target", "sentence": 4, "start": 18.85, "end": 20.752},
+  {"kind": "en", "sentence": 4, "start": 21.372, "end": 22.579},
+  {"kind": "target", "sentence": 5, "start": 23.592, "end": 24.903},
+  {"kind": "en", "sentence": 5, "start": 25.495, "end": 26.502},
+  {"kind": "target", "sentence": 6, "start": 27.569, "end": 28.99},
+  {"kind": "en", "sentence": 6, "start": 29.631, "end": 30.557},
+  {"kind": "target", "sentence": 7, "start": 31.571, "end": 34.195},
+  {"kind": "en", "sentence": 7, "start": 34.751, "end": 36.37},
+  {"kind": "target", "sentence": 8, "start": 37.411, "end": 39.477},
+  {"kind": "en", "sentence": 8, "start": 40.162, "end": 41.571},
+  {"kind": "target", "sentence": 9, "start": 42.61, "end": 45.48},
+  {"kind": "en", "sentence": 9, "start": 46.216, "end": 47.731}
+ ]
+}

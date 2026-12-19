@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 405,
+ "audio": "00405 kaum.mp3",
+ "audio_sha256": "637ce0c8ae1737c947d8fa8181919b629e0bc35d25a95b7d8af376f667c9d29d",
+ "duration": 46.69,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.454},
+  {"kind": "target", "sentence": 0, "start": 1.99, "end": 3.339},
+  {"kind": "en", "sentence": 0, "start": 3.996, "end": 5.24},
+  {"kind": "target", "sentence": 1, "start": 6.271, "end": 7.857},
+  {"kind": "en", "sentence": 1, "start": 8.48, "end": 9.505},
+  {"kind": "target", "sentence": 2, "start": 10.669, "end": 12.524},
+  {"kind": "en", "sentence": 2, "start": 13.199, "end": 14.169},
+  {"kind": "target", "sentence": 3, "start": 15.232, "end": 16.936},
+  {"kind": "en", "sentence": 3, "start": 17.494, "end": 18.752},
+  {"kind": "target", "sentence": 4, "start": 19.87, "end": 21.693},
+  {"kind": "en", "sentence": 4, "start": 22.27, "end": 23.55},
+  {"kind": "target", "sentence": 5, "start": 24.652, "end": 26.19},
+  {"kind": "en", "sentence": 5, "start": 26.752, "end": 27.705},
+  {"kind": "target", "sentence": 6, "start": 28.671, "end": 30.218},
+  {"kind": "en", "sentence": 6, "start": 30.996, "end": 32.361},
+  {"kind": "target", "sentence": 7, "start": 33.299, "end": 34.681},
+  {"kind": "en", "sentence": 7, "start": 35.318, "end": 36.497},
+  {"kind": "target", "sentence": 8, "start": 37.512, "end": 39.665},
+  {"kind": "en", "sentence": 8, "start": 40.239, "end": 41.556},
+  {"kind": "target", "sentence": 9, "start": 42.55, "end": 43.975},
+  {"kind": "en", "sentence": 9, "start": 44.614, "end": 45.723}
+ ]
+}

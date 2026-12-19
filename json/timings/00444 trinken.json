@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 444,
+ "audio": "00444 trinken.mp3",
+ "audio_sha256": "7c8ccf00cee32a90a966c3be6f8123ae461dedb19eedec1b540329ff6f31dcd4",
+ "duration": 46.38,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.568},
+  {"kind": "target", "sentence": 0, "start": 2.146, "end": 3.474},
+  {"kind": "en", "sentence": 0, "start": 4.1, "end": 5.096},
+  {"kind": "target", "sentence": 1, "start": 6.082, "end": 7.824},
+  {"kind": "en", "sentence": 1, "start": 8.472, "end": 9.486},
+  {"kind": "target", "sentence": 2, "start": 10.538, "end": 11.777},
+  {"kind": "en", "sentence": 2, "start": 12.428, "end": 13.195},
+  {"kind": "target", "sentence": 3, "start": 14.229, "end": 16.463},
+  {"kind": "en", "sentence": 3, "start": 17.19, "end": 18.618},
+  {"kind": "target", "sentence": 4, "start": 19.626, "end": 20.84},
+  {"kind": "en", "sentence": 4, "start": 21.472, "end": 22.101},
+  {"kind": "target", "sentence": 5, "start": 23.166, "end": 24.927},
+  {"kind": "en", "sentence": 5, "start": 25.638, "end": 26.538},
+  {"kind": "target", "sentence": 6, "start": 27.5, "end": 28.878},
+  {"kind": "en", "sentence": 6, "start": 29.537, "end": 30.552},
+  {"kind": "target", "sentence": 7, "start": 31.544, "end": 33.744},
+  {"kind": "en", "sentence": 7, "start": 34.504, "end": 35.537},
+  {"kind": "target", "sentence": 8, "start": 36.611, "end": 38.498},
+  {"kind": "en", "sentence": 8, "start": 39.282, "end": 40.686},
+  {"kind": "target", "sentence": 9, "start": 41.7, "end": 43.749},
+  {"kind": "en", "sentence": 9, "start": 44.381, "end": 45.389}
+ ]
+}

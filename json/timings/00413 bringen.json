@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 413,
+ "audio": "00413 bringen.mp3",
+ "audio_sha256": "1dccc4173cbf7e93ec23dc194b8525744627bb138029897d6b0b98d3fbaf4c4f",
+ "duration": 48.16,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.434},
+  {"kind": "target", "sentence": 0, "start": 1.974, "end": 3.934},
+  {"kind": "en", "sentence": 0, "start": 4.515, "end": 5.453},
+  {"kind": "target", "sentence": 1, "start": 6.491, "end": 8.74},
+  {"kind": "en", "sentence": 1, "start": 9.336, "end": 10.523},
+  {"kind": "target", "sentence": 2, "start": 11.451, "end": 13.179},
+  {"kind": "en", "sentence": 2, "start": 13.872, "end": 14.955},
+  {"kind": "target", "sentence": 3, "start": 15.957, "end": 17.665},
+  {"kind": "en", "sentence": 3, "start": 18.231, "end": 19.06},
+  {"kind": "target", "sentence": 4, "start": 20.113, "end": 21.646},
+  {"kind": "en", "sentence": 4, "start": 22.249, "end": 23.217},
+  {"kind": "target", "sentence": 5, "start": 24.171, "end": 26.108},
+  {"kind": "en", "sentence": 5, "start": 26.799, "end": 27.728},
+  {"kind": "target", "sentence": 6, "start": 28.725, "end": 31.119},
+  {"kind": "en", "sentence": 6, "start": 31.737, "end": 33.376},
+  {"kind": "target", "sentence": 7, "start": 34.363, "end": 36.556},
+  {"kind": "en", "sentence": 7, "start": 37.181, "end": 38.574},
+  {"kind": "target", "sentence": 8, "start": 39.721, "end": 41.25},
+  {"kind": "en", "sentence": 8, "start": 41.836, "end": 42.811},
+  {"kind": "target", "sentence": 9, "start": 43.869, "end": 45.245},
+  {"kind": "en", "sentence": 9, "start": 45.802, "end": 47.052}
+ ]
+}

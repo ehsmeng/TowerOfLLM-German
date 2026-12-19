@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 420,
+ "audio": "00420 Kopf.mp3",
+ "audio_sha256": "06b0b860a6f840873d1f42528b1276bc1c3951c8fbb5ed7845fedcc042bc6900",
+ "duration": 38.09,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.38},
+  {"kind": "target", "sentence": 0, "start": 1.988, "end": 3.649},
+  {"kind": "en", "sentence": 0, "start": 4.276, "end": 5.213},
+  {"kind": "target", "sentence": 1, "start": 6.25, "end": 8.511},
+  {"kind": "en", "sentence": 1, "start": 9.205, "end": 10.379},
+  {"kind": "target", "sentence": 2, "start": 11.513, "end": 13.345},
+  {"kind": "en", "sentence": 2, "start": 14.011, "end": 15.196},
+  {"kind": "target", "sentence": 3, "start": 16.291, "end": 17.747},
+  {"kind": "en", "sentence": 3, "start": 18.402, "end": 19.732},
+  {"kind": "target", "sentence": 4, "start": 20.732, "end": 22.349},
+  {"kind": "en", "sentence": 4, "start": 23.058, "end": 24.354},
+  {"kind": "target", "sentence": 5, "start": 25.427, "end": 27.057},
+  {"kind": "en", "sentence": 5, "start": 27.597, "end": 28.288},
+  {"kind": "target", "sentence": 6, "start": 29.356, "end": 31.395},
+  {"kind": "en", "sentence": 6, "start": 32.055, "end": 32.832},
+  {"kind": "target", "sentence": 7, "start": 33.831, "end": 35.253},
+  {"kind": "en", "sentence": 7, "start": 35.891, "end": 37.007}
+ ]
+}

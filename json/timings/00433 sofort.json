@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 433,
+ "audio": "00433 sofort.mp3",
+ "audio_sha256": "f4dd44c04393585b099ae355140e329094e200e6e3ac18266fbd6fc939bda4d7",
+ "duration": 45.86,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.645},
+  {"kind": "target", "sentence": 0, "start": 2.221, "end": 3.247},
+  {"kind": "en", "sentence": 0, "start": 3.83, "end": 4.701},
+  {"kind": "target", "sentence": 1, "start": 5.75, "end": 7.332},
+  {"kind": "en", "sentence": 1, "start": 7.963, "end": 9.129},
+  {"kind": "target", "sentence": 2, "start": 10.119, "end": 11.709},
+  {"kind": "en", "sentence": 2, "start": 12.307, "end": 13.51},
+  {"kind": "target", "sentence": 3, "start": 14.459, "end": 15.765},
+  {"kind": "en", "sentence": 3, "start": 16.378, "end": 17.244},
+  {"kind": "target", "sentence": 4, "start": 18.25, "end": 19.623},
+  {"kind": "en", "sentence": 4, "start": 20.23, "end": 21.084},
+  {"kind": "target", "sentence": 5, "start": 22.079, "end": 23.933},
+  {"kind": "en", "sentence": 5, "start": 24.687, "end": 25.871},
+  {"kind": "target", "sentence": 6, "start": 26.799, "end": 28.284},
+  {"kind": "en", "sentence": 6, "start": 28.964, "end": 29.998},
+  {"kind": "target", "sentence": 7, "start": 31.063, "end": 32.769},
+  {"kind": "en", "sentence": 7, "start": 33.409, "end": 34.616},
+  {"kind": "target", "sentence": 8, "start": 35.678, "end": 37.918},
+  {"kind": "en", "sentence": 8, "start": 38.457, "end": 40.003},
+  {"kind": "target", "sentence": 9, "start": 41.121, "end": 43.028},
+  {"kind": "en", "sentence": 9, "start": 43.639, "end": 44.806}
+ ]
+}

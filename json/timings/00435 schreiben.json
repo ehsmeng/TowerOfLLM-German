@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 435,
+ "audio": "00435 schreiben.mp3",
+ "audio_sha256": "f65c819923c296b29ec6304bca008e28f33a8efef9ffd538962e72359d02881f",
+ "duration": 49.21,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.612},
+  {"kind": "target", "sentence": 0, "start": 2.221, "end": 3.817},
+  {"kind": "en", "sentence": 0, "start": 4.424, "end": 5.301},
+  {"kind": "target", "sentence": 1, "start": 6.327, "end": 7.62},
+  {"kind": "en", "sentence": 1, "start": 8.219, "end": 9.021},
+  {"kind": "target", "sentence": 2, "start": 10.08, "end": 11.744},
+  {"kind": "en", "sentence": 2, "start": 12.351, "end": 13.363},
+  {"kind": "target", "sentence": 3, "start": 14.417, "end": 17.218},
+  {"kind": "en", "sentence": 3, "start": 17.8, "end": 19.495},
+  {"kind": "target", "sentence": 4, "start": 20.502, "end": 22.147},
+  {"kind": "en", "sentence": 4, "start": 22.691, "end": 23.547},
+  {"kind": "target", "sentence": 5, "start": 24.568, "end": 26.084},
+  {"kind": "en", "sentence": 5, "start": 26.684, "end": 27.507},
+  {"kind": "target", "sentence": 6, "start": 28.606, "end": 30.893},
+  {"kind": "en", "sentence": 6, "start": 31.464, "end": 32.534},
+  {"kind": "target", "sentence": 7, "start": 33.46, "end": 35.087},
+  {"kind": "en", "sentence": 7, "start": 35.612, "end": 36.719},
+  {"kind": "target", "sentence": 8, "start": 37.686, "end": 40.212},
+  {"kind": "en", "sentence": 8, "start": 40.876, "end": 42.207},
+  {"kind": "target", "sentence": 9, "start": 43.219, "end": 45.921},
+  {"kind": "en", "sentence": 9, "start": 46.639, "end": 48.279}
+ ]
+}

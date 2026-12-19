@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 419,
+ "audio": "00419 fünf.mp3",
+ "audio_sha256": "e21633d3833685731bc68de08e87be5f19da19c0a02689b4ac15a16686fb042e",
+ "duration": 47.21,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.458},
+  {"kind": "target", "sentence": 0, "start": 2.18, "end": 3.501},
+  {"kind": "en", "sentence": 0, "start": 4.129, "end": 5.195},
+  {"kind": "target", "sentence": 1, "start": 6.231, "end": 7.487},
+  {"kind": "en", "sentence": 1, "start": 8.223, "end": 8.924},
+  {"kind": "target", "sentence": 2, "start": 10.05, "end": 11.327},
+  {"kind": "en", "sentence": 2, "start": 11.885, "end": 12.848},
+  {"kind": "target", "sentence": 3, "start": 13.808, "end": 15.044},
+  {"kind": "en", "sentence": 3, "start": 15.597, "end": 16.407},
+  {"kind": "target", "sentence": 4, "start": 17.401, "end": 19.23},
+  {"kind": "en", "sentence": 4, "start": 19.825, "end": 21.412},
+  {"kind": "target", "sentence": 5, "start": 22.35, "end": 24.832},
+  {"kind": "en", "sentence": 5, "start": 25.525, "end": 27.295},
+  {"kind": "target", "sentence": 6, "start": 28.329, "end": 30.35},
+  {"kind": "en", "sentence": 6, "start": 31.002, "end": 32.375},
+  {"kind": "target", "sentence": 7, "start": 33.311, "end": 35.154},
+  {"kind": "en", "sentence": 7, "start": 35.681, "end": 36.724},
+  {"kind": "target", "sentence": 8, "start": 37.79, "end": 39.427},
+  {"kind": "en", "sentence": 8, "start": 40.138, "end": 41.266},
+  {"kind": "target", "sentence": 9, "start": 42.188, "end": 44.48},
+  {"kind": "en", "sentence": 9, "start": 45.167, "end": 46.257}
+ ]
+}

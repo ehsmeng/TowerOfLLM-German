@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 453,
+ "audio": "00453 Arzt.mp3",
+ "audio_sha256": "124d22bda71c3758afba5d04c8c088e1370b8fe38b3492936216e2c06b46d89c",
+ "duration": 47.78,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.529},
+  {"kind": "target", "sentence": 0, "start": 2.227, "end": 3.34},
+  {"kind": "en", "sentence": 0, "start": 4.1, "end": 5.414},
+  {"kind": "target", "sentence": 1, "start": 6.445, "end": 7.955},
+  {"kind": "en", "sentence": 1, "start": 8.727, "end": 9.962},
+  {"kind": "target", "sentence": 2, "start": 10.948, "end": 12.873},
+  {"kind": "en", "sentence": 2, "start": 13.497, "end": 14.467},
+  {"kind": "target", "sentence": 3, "start": 15.523, "end": 17.186},
+  {"kind": "en", "sentence": 3, "start": 17.932, "end": 18.819},
+  {"kind": "target", "sentence": 4, "start": 19.758, "end": 21.121},
+  {"kind": "en", "sentence": 4, "start": 21.84, "end": 22.896},
+  {"kind": "target", "sentence": 5, "start": 23.924, "end": 25.495},
+  {"kind": "en", "sentence": 5, "start": 26.077, "end": 27.487},
+  {"kind": "target", "sentence": 6, "start": 28.425, "end": 29.917},
+  {"kind": "en", "sentence": 6, "start": 30.603, "end": 31.686},
+  {"kind": "target", "sentence": 7, "start": 32.769, "end": 34.097},
+  {"kind": "en", "sentence": 7, "start": 34.818, "end": 35.962},
+  {"kind": "target", "sentence": 8, "start": 36.901, "end": 38.523},
+  {"kind": "en", "sentence": 8, "start": 39.276, "end": 40.565},
+  {"kind": "target", "sentence": 9, "start": 41.539, "end": 44.35},
+  {"kind": "en", "sentence": 9, "start": 45.065, "end": 46.776}
+ ]
+}
