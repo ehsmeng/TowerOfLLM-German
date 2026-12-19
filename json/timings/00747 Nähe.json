@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 747,
+ "audio": "00747 Nähe.mp3",
+ "audio_sha256": "48a469cbc4d4560c958f72f3585bf607ed7f68aeee0d8edf8345d6821d973659",
+ "duration": 53.48,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.443},
+  {"kind": "target", "sentence": 0, "start": 2.22, "end": 3.865},
+  {"kind": "en", "sentence": 0, "start": 4.571, "end": 5.599},
+  {"kind": "target", "sentence": 1, "start": 6.618, "end": 9.238},
+  {"kind": "en", "sentence": 1, "start": 9.848, "end": 11.036},
+  {"kind": "target", "sentence": 2, "start": 11.999, "end": 14.651},
+  {"kind": "en", "sentence": 2, "start": 15.423, "end": 17.213},
+  {"kind": "target", "sentence": 3, "start": 18.191, "end": 20.624},
+  {"kind": "en", "sentence": 3, "start": 21.352, "end": 22.656},
+  {"kind": "target", "sentence": 4, "start": 23.702, "end": 27.166},
+  {"kind": "en", "sentence": 4, "start": 27.878, "end": 29.335},
+  {"kind": "target", "sentence": 5, "start": 30.32, "end": 31.948},
+  {"kind": "en", "sentence": 5, "start": 32.652, "end": 33.697},
+  {"kind": "target", "sentence": 6, "start": 34.803, "end": 36.719},
+  {"kind": "en", "sentence": 6, "start": 37.262, "end": 38.179},
+  {"kind": "target", "sentence": 7, "start": 39.107, "end": 41.265},
+  {"kind": "en", "sentence": 7, "start": 41.801, "end": 42.736},
+  {"kind": "target", "sentence": 8, "start": 43.821, "end": 46.224},
+  {"kind": "en", "sentence": 8, "start": 46.853, "end": 48.277},
+  {"kind": "target", "sentence": 9, "start": 49.253, "end": 50.615},
+  {"kind": "en", "sentence": 9, "start": 51.358, "end": 52.373}
+ ]
+}

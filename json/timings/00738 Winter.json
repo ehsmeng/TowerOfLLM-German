@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 738,
+ "audio": "00738 Winter.mp3",
+ "audio_sha256": "9869d2b80815faf993c34c62b0cbf02f041b76e2b47ec6212e91f3b360bd816d",
+ "duration": 50.11,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.522},
+  {"kind": "target", "sentence": 0, "start": 2.088, "end": 4.19},
+  {"kind": "en", "sentence": 0, "start": 4.973, "end": 6.237},
+  {"kind": "target", "sentence": 1, "start": 7.23, "end": 8.533},
+  {"kind": "en", "sentence": 1, "start": 9.195, "end": 10.084},
+  {"kind": "target", "sentence": 2, "start": 11.091, "end": 12.513},
+  {"kind": "en", "sentence": 2, "start": 13.158, "end": 14.078},
+  {"kind": "target", "sentence": 3, "start": 15.028, "end": 17.357},
+  {"kind": "en", "sentence": 3, "start": 18.052, "end": 20.023},
+  {"kind": "target", "sentence": 4, "start": 20.972, "end": 22.46},
+  {"kind": "en", "sentence": 4, "start": 23.052, "end": 24.187},
+  {"kind": "target", "sentence": 5, "start": 25.207, "end": 27.352},
+  {"kind": "en", "sentence": 5, "start": 27.908, "end": 29.536},
+  {"kind": "target", "sentence": 6, "start": 30.539, "end": 32.567},
+  {"kind": "en", "sentence": 6, "start": 33.206, "end": 34.358},
+  {"kind": "target", "sentence": 7, "start": 35.455, "end": 37.819},
+  {"kind": "en", "sentence": 7, "start": 38.579, "end": 40.176},
+  {"kind": "target", "sentence": 8, "start": 41.153, "end": 42.666},
+  {"kind": "en", "sentence": 8, "start": 43.319, "end": 44.251},
+  {"kind": "target", "sentence": 9, "start": 45.269, "end": 47.039},
+  {"kind": "en", "sentence": 9, "start": 47.804, "end": 49.104}
+ ]
+}

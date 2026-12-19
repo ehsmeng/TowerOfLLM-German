@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 713,
+ "audio": "00713 Kuchen.mp3",
+ "audio_sha256": "c3197898cdd7d783bfe4b2f03ccf68857001588cfda98322688177d97e63f610",
+ "duration": 48.12,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.501},
+  {"kind": "target", "sentence": 0, "start": 2.15, "end": 3.81},
+  {"kind": "en", "sentence": 0, "start": 4.499, "end": 5.447},
+  {"kind": "target", "sentence": 1, "start": 6.521, "end": 8.316},
+  {"kind": "en", "sentence": 1, "start": 8.98, "end": 9.984},
+  {"kind": "target", "sentence": 2, "start": 10.998, "end": 13.358},
+  {"kind": "en", "sentence": 2, "start": 14.076, "end": 15.626},
+  {"kind": "target", "sentence": 3, "start": 16.584, "end": 18.361},
+  {"kind": "en", "sentence": 3, "start": 19.045, "end": 20.247},
+  {"kind": "target", "sentence": 4, "start": 21.196, "end": 23.391},
+  {"kind": "en", "sentence": 4, "start": 24.017, "end": 25.168},
+  {"kind": "target", "sentence": 5, "start": 26.221, "end": 28.166},
+  {"kind": "en", "sentence": 5, "start": 28.871, "end": 29.537},
+  {"kind": "target", "sentence": 6, "start": 30.541, "end": 32.623},
+  {"kind": "en", "sentence": 6, "start": 33.166, "end": 34.215},
+  {"kind": "target", "sentence": 7, "start": 35.379, "end": 36.798},
+  {"kind": "en", "sentence": 7, "start": 37.518, "end": 38.53},
+  {"kind": "target", "sentence": 8, "start": 39.545, "end": 41.209},
+  {"kind": "en", "sentence": 8, "start": 41.841, "end": 42.749},
+  {"kind": "target", "sentence": 9, "start": 43.822, "end": 45.514},
+  {"kind": "en", "sentence": 9, "start": 46.164, "end": 47.218}
+ ]
+}

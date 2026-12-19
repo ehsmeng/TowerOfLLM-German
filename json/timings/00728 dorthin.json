@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 728,
+ "audio": "00728 dorthin.mp3",
+ "audio_sha256": "e0a8b4a753a1bfa5005329a2c1c4f2c3c750536308250746c7e2c0c810f140ee",
+ "duration": 46.12,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.514},
+  {"kind": "target", "sentence": 0, "start": 2.212, "end": 3.509},
+  {"kind": "en", "sentence": 0, "start": 4.212, "end": 4.85},
+  {"kind": "target", "sentence": 1, "start": 5.93, "end": 7.367},
+  {"kind": "en", "sentence": 1, "start": 8.05, "end": 8.98},
+  {"kind": "target", "sentence": 2, "start": 10.075, "end": 11.745},
+  {"kind": "en", "sentence": 2, "start": 12.527, "end": 13.311},
+  {"kind": "target", "sentence": 3, "start": 14.277, "end": 16.035},
+  {"kind": "en", "sentence": 3, "start": 16.633, "end": 17.482},
+  {"kind": "target", "sentence": 4, "start": 18.569, "end": 19.543},
+  {"kind": "en", "sentence": 4, "start": 20.255, "end": 20.911},
+  {"kind": "target", "sentence": 5, "start": 21.991, "end": 25.22},
+  {"kind": "en", "sentence": 5, "start": 25.85, "end": 27.366},
+  {"kind": "target", "sentence": 6, "start": 28.443, "end": 30.042},
+  {"kind": "en", "sentence": 6, "start": 30.801, "end": 31.655},
+  {"kind": "target", "sentence": 7, "start": 32.71, "end": 34.259},
+  {"kind": "en", "sentence": 7, "start": 34.85, "end": 35.556},
+  {"kind": "target", "sentence": 8, "start": 36.608, "end": 38.614},
+  {"kind": "en", "sentence": 8, "start": 39.34, "end": 40.727},
+  {"kind": "target", "sentence": 9, "start": 41.822, "end": 43.434},
+  {"kind": "en", "sentence": 9, "start": 44.169, "end": 45.125}
+ ]
+}

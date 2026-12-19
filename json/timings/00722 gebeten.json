@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 722,
+ "audio": "00722 gebeten.mp3",
+ "audio_sha256": "1e83ebc49722893e248e27f1f7a92f73ff8c38f82f216104715831ba7bbea2f3",
+ "duration": 48.65,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.607},
+  {"kind": "target", "sentence": 0, "start": 2.311, "end": 4.365},
+  {"kind": "en", "sentence": 0, "start": 5.12, "end": 6.014},
+  {"kind": "target", "sentence": 1, "start": 7.07, "end": 9.398},
+  {"kind": "en", "sentence": 1, "start": 9.974, "end": 11.183},
+  {"kind": "target", "sentence": 2, "start": 12.272, "end": 14.047},
+  {"kind": "en", "sentence": 2, "start": 14.767, "end": 15.664},
+  {"kind": "target", "sentence": 3, "start": 16.692, "end": 18.512},
+  {"kind": "en", "sentence": 3, "start": 19.239, "end": 20.472},
+  {"kind": "target", "sentence": 4, "start": 21.426, "end": 24.564},
+  {"kind": "en", "sentence": 4, "start": 25.239, "end": 26.4},
+  {"kind": "target", "sentence": 5, "start": 27.545, "end": 29.699},
+  {"kind": "en", "sentence": 5, "start": 30.435, "end": 31.675},
+  {"kind": "target", "sentence": 6, "start": 32.711, "end": 35.386},
+  {"kind": "en", "sentence": 6, "start": 36.258, "end": 37.355},
+  {"kind": "target", "sentence": 7, "start": 38.388, "end": 40.834},
+  {"kind": "en", "sentence": 7, "start": 41.556, "end": 42.801},
+  {"kind": "target", "sentence": 8, "start": 43.83, "end": 45.994},
+  {"kind": "en", "sentence": 8, "start": 46.602, "end": 47.617}
+ ]
+}

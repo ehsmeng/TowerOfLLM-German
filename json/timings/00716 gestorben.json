@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 716,
+ "audio": "00716 gestorben.mp3",
+ "audio_sha256": "e5be36beb2cf12664ec87614b4e641b545593c58754569d8419588e2e07d38f5",
+ "duration": 49.02,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.596},
+  {"kind": "target", "sentence": 0, "start": 2.312, "end": 4.751},
+  {"kind": "en", "sentence": 0, "start": 5.445, "end": 6.647},
+  {"kind": "target", "sentence": 1, "start": 7.619, "end": 9.4},
+  {"kind": "en", "sentence": 1, "start": 10.1, "end": 10.9},
+  {"kind": "target", "sentence": 2, "start": 11.902, "end": 13.333},
+  {"kind": "en", "sentence": 2, "start": 14.021, "end": 14.826},
+  {"kind": "target", "sentence": 3, "start": 15.841, "end": 17.958},
+  {"kind": "en", "sentence": 3, "start": 18.75, "end": 19.803},
+  {"kind": "target", "sentence": 4, "start": 20.866, "end": 22.379},
+  {"kind": "en", "sentence": 4, "start": 23.079, "end": 23.938},
+  {"kind": "target", "sentence": 5, "start": 24.919, "end": 26.775},
+  {"kind": "en", "sentence": 5, "start": 27.507, "end": 28.331},
+  {"kind": "target", "sentence": 6, "start": 29.391, "end": 31.239},
+  {"kind": "en", "sentence": 6, "start": 31.94, "end": 32.853},
+  {"kind": "target", "sentence": 7, "start": 33.859, "end": 36.199},
+  {"kind": "en", "sentence": 7, "start": 36.883, "end": 37.999},
+  {"kind": "target", "sentence": 8, "start": 38.96, "end": 41.113},
+  {"kind": "en", "sentence": 8, "start": 41.795, "end": 42.892},
+  {"kind": "target", "sentence": 9, "start": 43.868, "end": 46.028},
+  {"kind": "en", "sentence": 9, "start": 46.716, "end": 47.987}
+ ]
+}

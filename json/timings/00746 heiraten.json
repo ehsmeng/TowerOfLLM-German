@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 746,
+ "audio": "00746 heiraten.mp3",
+ "audio_sha256": "03a9cf646c3e66cf2c881413572b068e5519b201c558503d7e83c05fb5f45915",
+ "duration": 51.69,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.692},
+  {"kind": "target", "sentence": 0, "start": 2.337, "end": 3.632},
+  {"kind": "en", "sentence": 0, "start": 4.384, "end": 5.404},
+  {"kind": "target", "sentence": 1, "start": 6.356, "end": 7.72},
+  {"kind": "en", "sentence": 1, "start": 8.35, "end": 9.137},
+  {"kind": "target", "sentence": 2, "start": 10.204, "end": 12.004},
+  {"kind": "en", "sentence": 2, "start": 12.69, "end": 13.906},
+  {"kind": "target", "sentence": 3, "start": 14.975, "end": 17.416},
+  {"kind": "en", "sentence": 3, "start": 17.948, "end": 19.54},
+  {"kind": "target", "sentence": 4, "start": 20.59, "end": 22.198},
+  {"kind": "en", "sentence": 4, "start": 22.855, "end": 24.119},
+  {"kind": "target", "sentence": 5, "start": 25.133, "end": 27.241},
+  {"kind": "en", "sentence": 5, "start": 27.898, "end": 29.09},
+  {"kind": "target", "sentence": 6, "start": 30.034, "end": 31.712},
+  {"kind": "en", "sentence": 6, "start": 32.408, "end": 33.286},
+  {"kind": "target", "sentence": 7, "start": 34.336, "end": 36.421},
+  {"kind": "en", "sentence": 7, "start": 37.07, "end": 38.337},
+  {"kind": "target", "sentence": 8, "start": 39.355, "end": 41.967},
+  {"kind": "en", "sentence": 8, "start": 42.63, "end": 44.539},
+  {"kind": "target", "sentence": 9, "start": 45.597, "end": 48.077},
+  {"kind": "en", "sentence": 9, "start": 48.671, "end": 50.764}
+ ]
+}

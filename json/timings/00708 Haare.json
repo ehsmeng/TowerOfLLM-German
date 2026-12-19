@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 708,
+ "audio": "00708 Haare.mp3",
+ "audio_sha256": "a07108e57cc7fa65affadf4af689969b052075c42d25325ec0f69de602edb124",
+ "duration": 43.64,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.521},
+  {"kind": "target", "sentence": 0, "start": 2.208, "end": 3.522},
+  {"kind": "en", "sentence": 0, "start": 4.2, "end": 5.001},
+  {"kind": "target", "sentence": 1, "start": 6.024, "end": 7.483},
+  {"kind": "en", "sentence": 1, "start": 8.125, "end": 9.472},
+  {"kind": "target", "sentence": 2, "start": 10.399, "end": 12.016},
+  {"kind": "en", "sentence": 2, "start": 12.605, "end": 13.587},
+  {"kind": "target", "sentence": 3, "start": 14.599, "end": 16.419},
+  {"kind": "en", "sentence": 3, "start": 17.08, "end": 18.177},
+  {"kind": "target", "sentence": 4, "start": 19.221, "end": 21.558},
+  {"kind": "en", "sentence": 4, "start": 22.16, "end": 23.731},
+  {"kind": "target", "sentence": 5, "start": 24.748, "end": 26.181},
+  {"kind": "en", "sentence": 5, "start": 26.9, "end": 28.141},
+  {"kind": "target", "sentence": 6, "start": 29.142, "end": 30.703},
+  {"kind": "en", "sentence": 6, "start": 31.381, "end": 32.533},
+  {"kind": "target", "sentence": 7, "start": 33.561, "end": 35.417},
+  {"kind": "en", "sentence": 7, "start": 36.068, "end": 37.155},
+  {"kind": "target", "sentence": 8, "start": 38.159, "end": 40.589},
+  {"kind": "en", "sentence": 8, "start": 41.16, "end": 42.644}
+ ]
+}
