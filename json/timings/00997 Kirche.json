@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 997,
+ "audio": "00997 Kirche.mp3",
+ "audio_sha256": "5814d1cf97ee0725ae731a5fa919dad3c65088a5fbdf9c2e5ae16dff579ce828",
+ "duration": 40.8,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.514},
+  {"kind": "target", "sentence": 0, "start": 2.202, "end": 3.921},
+  {"kind": "en", "sentence": 0, "start": 4.638, "end": 5.898},
+  {"kind": "target", "sentence": 1, "start": 6.92, "end": 8.79},
+  {"kind": "en", "sentence": 1, "start": 9.518, "end": 10.582},
+  {"kind": "target", "sentence": 2, "start": 11.592, "end": 13.636},
+  {"kind": "en", "sentence": 2, "start": 14.319, "end": 15.695},
+  {"kind": "target", "sentence": 3, "start": 16.623, "end": 18.723},
+  {"kind": "en", "sentence": 3, "start": 19.443, "end": 20.818},
+  {"kind": "target", "sentence": 4, "start": 21.74, "end": 23.702},
+  {"kind": "en", "sentence": 4, "start": 24.355, "end": 25.563},
+  {"kind": "target", "sentence": 5, "start": 26.627, "end": 28.688},
+  {"kind": "en", "sentence": 5, "start": 29.275, "end": 30.78},
+  {"kind": "target", "sentence": 6, "start": 31.729, "end": 33.667},
+  {"kind": "en", "sentence": 6, "start": 34.222, "end": 35.312},
+  {"kind": "target", "sentence": 7, "start": 36.303, "end": 37.978},
+  {"kind": "en", "sentence": 7, "start": 38.682, "end": 39.709}
+ ]
+}

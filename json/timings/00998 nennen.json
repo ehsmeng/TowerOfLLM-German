@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 998,
+ "audio": "00998 nennen.mp3",
+ "audio_sha256": "e6b209cec4a2a63d6de0147320451268fcd6887a7a2f63e555264128dd064208",
+ "duration": 36.95,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.452},
+  {"kind": "target", "sentence": 0, "start": 2.094, "end": 3.224},
+  {"kind": "en", "sentence": 0, "start": 3.827, "end": 5.007},
+  {"kind": "target", "sentence": 1, "start": 6.001, "end": 7.728},
+  {"kind": "en", "sentence": 1, "start": 8.372, "end": 9.392},
+  {"kind": "target", "sentence": 2, "start": 10.357, "end": 12.025},
+  {"kind": "en", "sentence": 2, "start": 12.699, "end": 13.726},
+  {"kind": "target", "sentence": 3, "start": 14.655, "end": 15.975},
+  {"kind": "en", "sentence": 3, "start": 16.608, "end": 17.609},
+  {"kind": "target", "sentence": 4, "start": 18.592, "end": 20.267},
+  {"kind": "en", "sentence": 4, "start": 20.975, "end": 21.944},
+  {"kind": "target", "sentence": 5, "start": 22.972, "end": 24.968},
+  {"kind": "en", "sentence": 5, "start": 25.647, "end": 26.694},
+  {"kind": "target", "sentence": 6, "start": 27.688, "end": 29.539},
+  {"kind": "en", "sentence": 6, "start": 30.217, "end": 31.427},
+  {"kind": "target", "sentence": 7, "start": 32.354, "end": 34.361},
+  {"kind": "en", "sentence": 7, "start": 34.949, "end": 35.939}
+ ]
+}

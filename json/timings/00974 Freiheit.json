@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 974,
+ "audio": "00974 Freiheit.mp3",
+ "audio_sha256": "1be251f2f06350223f60e8a9d3acc4a0f43f02b2a8401b1ced30bd7fd8f8c07e",
+ "duration": 41.19,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.621},
+  {"kind": "target", "sentence": 0, "start": 2.159, "end": 3.77},
+  {"kind": "en", "sentence": 0, "start": 4.414, "end": 5.57},
+  {"kind": "target", "sentence": 1, "start": 6.554, "end": 8.661},
+  {"kind": "en", "sentence": 1, "start": 9.333, "end": 10.825},
+  {"kind": "target", "sentence": 2, "start": 11.833, "end": 13.98},
+  {"kind": "en", "sentence": 2, "start": 14.582, "end": 15.802},
+  {"kind": "target", "sentence": 3, "start": 16.872, "end": 18.379},
+  {"kind": "en", "sentence": 3, "start": 18.984, "end": 19.972},
+  {"kind": "target", "sentence": 4, "start": 21.048, "end": 23.307},
+  {"kind": "en", "sentence": 4, "start": 23.892, "end": 25.662},
+  {"kind": "target", "sentence": 5, "start": 26.63, "end": 28.543},
+  {"kind": "en", "sentence": 5, "start": 29.236, "end": 30.487},
+  {"kind": "target", "sentence": 6, "start": 31.5, "end": 33.538},
+  {"kind": "en", "sentence": 6, "start": 34.232, "end": 35.176},
+  {"kind": "target", "sentence": 7, "start": 36.159, "end": 38.413},
+  {"kind": "en", "sentence": 7, "start": 39.112, "end": 40.195}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 968,
+ "audio": "00968 gefährlich.mp3",
+ "audio_sha256": "b6b674ca536aecc2622f7fb5361993d93f4e832fda3f5b540be83e42f103e129",
+ "duration": 53.17,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.681},
+  {"kind": "target", "sentence": 0, "start": 2.392, "end": 3.674},
+  {"kind": "en", "sentence": 0, "start": 4.439, "end": 5.269},
+  {"kind": "target", "sentence": 1, "start": 6.189, "end": 7.57},
+  {"kind": "en", "sentence": 1, "start": 8.328, "end": 9.367},
+  {"kind": "target", "sentence": 2, "start": 10.288, "end": 12.87},
+  {"kind": "en", "sentence": 2, "start": 13.632, "end": 14.967},
+  {"kind": "target", "sentence": 3, "start": 16.071, "end": 18.257},
+  {"kind": "en", "sentence": 3, "start": 18.955, "end": 20.253},
+  {"kind": "target", "sentence": 4, "start": 21.376, "end": 23.274},
+  {"kind": "en", "sentence": 4, "start": 24.009, "end": 25.271},
+  {"kind": "target", "sentence": 5, "start": 26.211, "end": 27.799},
+  {"kind": "en", "sentence": 5, "start": 28.606, "end": 29.674},
+  {"kind": "target", "sentence": 6, "start": 30.771, "end": 33.392},
+  {"kind": "en", "sentence": 6, "start": 34.03, "end": 35.498},
+  {"kind": "target", "sentence": 7, "start": 36.431, "end": 39.273},
+  {"kind": "en", "sentence": 7, "start": 39.888, "end": 42.107},
+  {"kind": "target", "sentence": 8, "start": 43.05, "end": 45.026},
+  {"kind": "en", "sentence": 8, "start": 45.752, "end": 47.299},
+  {"kind": "target", "sentence": 9, "start": 48.274, "end": 50.374},
+  {"kind": "en", "sentence": 9, "start": 51.101, "end": 52.268}
+ ]
+}

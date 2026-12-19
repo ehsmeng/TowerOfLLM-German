@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 986,
+ "audio": "00986 Lehrerin.mp3",
+ "audio_sha256": "33f1a9d8ebec1de9d2a67e6866c83da20423bbfe80eba480da8b608a7c9cb089",
+ "duration": 51.74,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.569},
+  {"kind": "target", "sentence": 0, "start": 2.223, "end": 3.914},
+  {"kind": "en", "sentence": 0, "start": 4.624, "end": 5.845},
+  {"kind": "target", "sentence": 1, "start": 6.813, "end": 8.67},
+  {"kind": "en", "sentence": 1, "start": 9.381, "end": 10.702},
+  {"kind": "target", "sentence": 2, "start": 11.649, "end": 14.117},
+  {"kind": "en", "sentence": 2, "start": 14.863, "end": 16.131},
+  {"kind": "target", "sentence": 3, "start": 17.079, "end": 18.973},
+  {"kind": "en", "sentence": 3, "start": 19.589, "end": 20.871},
+  {"kind": "target", "sentence": 4, "start": 21.888, "end": 25.088},
+  {"kind": "en", "sentence": 4, "start": 25.648, "end": 27.237},
+  {"kind": "target", "sentence": 5, "start": 28.172, "end": 29.967},
+  {"kind": "en", "sentence": 5, "start": 30.536, "end": 31.275},
+  {"kind": "target", "sentence": 6, "start": 32.273, "end": 33.923},
+  {"kind": "en", "sentence": 6, "start": 34.583, "end": 35.498},
+  {"kind": "target", "sentence": 7, "start": 36.559, "end": 38.407},
+  {"kind": "en", "sentence": 7, "start": 38.989, "end": 39.789},
+  {"kind": "target", "sentence": 8, "start": 40.769, "end": 42.7},
+  {"kind": "en", "sentence": 8, "start": 43.408, "end": 44.583},
+  {"kind": "target", "sentence": 9, "start": 45.612, "end": 48.494},
+  {"kind": "en", "sentence": 9, "start": 49.235, "end": 50.67}
+ ]
+}

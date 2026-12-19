@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 976,
+ "audio": "00976 miteinander.mp3",
+ "audio_sha256": "1559a57386721af24adeb86e96277cf61e6f6512c9706f77e1e7ccb7241a9352",
+ "duration": 46.94,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.727},
+  {"kind": "target", "sentence": 0, "start": 2.36, "end": 4.339},
+  {"kind": "en", "sentence": 0, "start": 4.948, "end": 6.312},
+  {"kind": "target", "sentence": 1, "start": 7.269, "end": 8.967},
+  {"kind": "en", "sentence": 1, "start": 9.5, "end": 10.825},
+  {"kind": "target", "sentence": 2, "start": 11.909, "end": 13.712},
+  {"kind": "en", "sentence": 2, "start": 14.378, "end": 15.568},
+  {"kind": "target", "sentence": 3, "start": 16.647, "end": 19.029},
+  {"kind": "en", "sentence": 3, "start": 19.727, "end": 20.968},
+  {"kind": "target", "sentence": 4, "start": 21.981, "end": 24.077},
+  {"kind": "en", "sentence": 4, "start": 24.813, "end": 25.793},
+  {"kind": "target", "sentence": 5, "start": 26.881, "end": 28.89},
+  {"kind": "en", "sentence": 5, "start": 29.522, "end": 31.145},
+  {"kind": "target", "sentence": 6, "start": 32.183, "end": 34.484},
+  {"kind": "en", "sentence": 6, "start": 35.142, "end": 36.709},
+  {"kind": "target", "sentence": 7, "start": 37.71, "end": 39.265},
+  {"kind": "en", "sentence": 7, "start": 39.803, "end": 40.96},
+  {"kind": "target", "sentence": 8, "start": 42.065, "end": 44.129},
+  {"kind": "en", "sentence": 8, "start": 44.682, "end": 45.943}
+ ]
+}

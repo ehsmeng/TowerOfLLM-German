@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 999,
+ "audio": "00999 Tasse.mp3",
+ "audio_sha256": "9c002a74e321d732e59c5401a3b6669338ce2f2aad7e0964497dc7fb174ddc2d",
+ "duration": 42.48,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.396},
+  {"kind": "target", "sentence": 0, "start": 2.1, "end": 3.948},
+  {"kind": "en", "sentence": 0, "start": 4.636, "end": 5.856},
+  {"kind": "target", "sentence": 1, "start": 6.84, "end": 9.544},
+  {"kind": "en", "sentence": 1, "start": 10.107, "end": 11.595},
+  {"kind": "target", "sentence": 2, "start": 12.666, "end": 14.002},
+  {"kind": "en", "sentence": 2, "start": 14.641, "end": 15.419},
+  {"kind": "target", "sentence": 3, "start": 16.399, "end": 18.915},
+  {"kind": "en", "sentence": 3, "start": 19.469, "end": 20.587},
+  {"kind": "target", "sentence": 4, "start": 21.579, "end": 23.877},
+  {"kind": "en", "sentence": 4, "start": 24.57, "end": 25.716},
+  {"kind": "target", "sentence": 5, "start": 26.729, "end": 28.223},
+  {"kind": "en", "sentence": 5, "start": 28.925, "end": 30.052},
+  {"kind": "target", "sentence": 6, "start": 30.99, "end": 32.26},
+  {"kind": "en", "sentence": 6, "start": 32.855, "end": 33.833},
+  {"kind": "target", "sentence": 7, "start": 34.809, "end": 35.98},
+  {"kind": "en", "sentence": 7, "start": 36.68, "end": 37.359},
+  {"kind": "target", "sentence": 8, "start": 38.446, "end": 40.14},
+  {"kind": "en", "sentence": 8, "start": 40.742, "end": 41.521}
+ ]
+}

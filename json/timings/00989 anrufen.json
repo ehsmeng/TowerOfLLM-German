@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 989,
+ "audio": "00989 anrufen.mp3",
+ "audio_sha256": "5f624663c74ba209100d551f4fc0631a71fd4e47cdc56cfa9d7f2da69a35a7b1",
+ "duration": 43.11,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.713},
+  {"kind": "target", "sentence": 0, "start": 2.371, "end": 4.119},
+  {"kind": "en", "sentence": 0, "start": 4.84, "end": 5.834},
+  {"kind": "target", "sentence": 1, "start": 6.877, "end": 8.754},
+  {"kind": "en", "sentence": 1, "start": 9.459, "end": 10.379},
+  {"kind": "target", "sentence": 2, "start": 11.372, "end": 13.163},
+  {"kind": "en", "sentence": 2, "start": 13.868, "end": 14.846},
+  {"kind": "target", "sentence": 3, "start": 15.779, "end": 17.555},
+  {"kind": "en", "sentence": 3, "start": 18.229, "end": 19.096},
+  {"kind": "target", "sentence": 4, "start": 20.191, "end": 22.065},
+  {"kind": "en", "sentence": 4, "start": 22.823, "end": 24.027},
+  {"kind": "target", "sentence": 5, "start": 25.016, "end": 27.271},
+  {"kind": "en", "sentence": 5, "start": 27.952, "end": 28.955},
+  {"kind": "target", "sentence": 6, "start": 29.932, "end": 32.223},
+  {"kind": "en", "sentence": 6, "start": 32.891, "end": 33.595},
+  {"kind": "target", "sentence": 7, "start": 34.645, "end": 36.245},
+  {"kind": "en", "sentence": 7, "start": 36.986, "end": 37.816},
+  {"kind": "target", "sentence": 8, "start": 38.848, "end": 40.27},
+  {"kind": "en", "sentence": 8, "start": 40.969, "end": 42.088}
+ ]
+}

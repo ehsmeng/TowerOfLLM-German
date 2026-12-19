@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 973,
+ "audio": "00973 Auge.mp3",
+ "audio_sha256": "7c1d23ede00937d6299c888cb8d0842b624dd506e366915f441906af4b0057c0",
+ "duration": 41.41,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.401},
+  {"kind": "target", "sentence": 0, "start": 2.12, "end": 3.734},
+  {"kind": "en", "sentence": 0, "start": 4.59, "end": 5.581},
+  {"kind": "target", "sentence": 1, "start": 6.51, "end": 8.151},
+  {"kind": "en", "sentence": 1, "start": 8.86, "end": 10.097},
+  {"kind": "target", "sentence": 2, "start": 11.212, "end": 13.309},
+  {"kind": "en", "sentence": 2, "start": 13.93, "end": 15.256},
+  {"kind": "target", "sentence": 3, "start": 16.229, "end": 17.612},
+  {"kind": "en", "sentence": 3, "start": 18.292, "end": 19.384},
+  {"kind": "target", "sentence": 4, "start": 20.439, "end": 22.575},
+  {"kind": "en", "sentence": 4, "start": 23.169, "end": 24.18},
+  {"kind": "target", "sentence": 5, "start": 25.252, "end": 27.561},
+  {"kind": "en", "sentence": 5, "start": 28.3, "end": 30.016},
+  {"kind": "target", "sentence": 6, "start": 31.01, "end": 32.632},
+  {"kind": "en", "sentence": 6, "start": 33.337, "end": 34.757},
+  {"kind": "target", "sentence": 7, "start": 35.792, "end": 38.38},
+  {"kind": "en", "sentence": 7, "start": 39.011, "end": 40.368}
+ ]
+}

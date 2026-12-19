@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 981,
+ "audio": "00981 Ausland.mp3",
+ "audio_sha256": "c8932fe40645a96e25f01cc8a23673c58a38da7b455e23fa06275baf23131c39",
+ "duration": 48.62,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.603},
+  {"kind": "target", "sentence": 0, "start": 2.26, "end": 4.218},
+  {"kind": "en", "sentence": 0, "start": 4.898, "end": 6.041},
+  {"kind": "target", "sentence": 1, "start": 6.984, "end": 9.12},
+  {"kind": "en", "sentence": 1, "start": 9.802, "end": 10.888},
+  {"kind": "target", "sentence": 2, "start": 11.932, "end": 14.069},
+  {"kind": "en", "sentence": 2, "start": 14.699, "end": 15.806},
+  {"kind": "target", "sentence": 3, "start": 16.739, "end": 19.69},
+  {"kind": "en", "sentence": 3, "start": 20.405, "end": 22.45},
+  {"kind": "target", "sentence": 4, "start": 23.433, "end": 25.09},
+  {"kind": "en", "sentence": 4, "start": 25.699, "end": 26.623},
+  {"kind": "target", "sentence": 5, "start": 27.598, "end": 29.703},
+  {"kind": "en", "sentence": 5, "start": 30.408, "end": 31.55},
+  {"kind": "target", "sentence": 6, "start": 32.517, "end": 34.636},
+  {"kind": "en", "sentence": 6, "start": 35.183, "end": 36.457},
+  {"kind": "target", "sentence": 7, "start": 37.421, "end": 39.623},
+  {"kind": "en", "sentence": 7, "start": 40.263, "end": 41.446},
+  {"kind": "target", "sentence": 8, "start": 42.469, "end": 45.528},
+  {"kind": "en", "sentence": 8, "start": 46.07, "end": 47.717}
+ ]
+}

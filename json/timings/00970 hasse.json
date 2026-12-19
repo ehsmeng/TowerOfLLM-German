@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 970,
+ "audio": "00970 hasse.mp3",
+ "audio_sha256": "3de94a5de33ca5aa1db66de298d0deb01e03c5f80970be9ca452341ca7fb5cb7",
+ "duration": 41.58,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.421},
+  {"kind": "target", "sentence": 0, "start": 2.197, "end": 3.034},
+  {"kind": "en", "sentence": 0, "start": 3.669, "end": 4.674},
+  {"kind": "target", "sentence": 1, "start": 5.702, "end": 6.93},
+  {"kind": "en", "sentence": 1, "start": 7.548, "end": 8.646},
+  {"kind": "target", "sentence": 2, "start": 9.658, "end": 11.393},
+  {"kind": "en", "sentence": 2, "start": 11.959, "end": 12.903},
+  {"kind": "target", "sentence": 3, "start": 13.837, "end": 15.861},
+  {"kind": "en", "sentence": 3, "start": 16.471, "end": 17.585},
+  {"kind": "target", "sentence": 4, "start": 18.677, "end": 19.661},
+  {"kind": "en", "sentence": 4, "start": 20.342, "end": 21.556},
+  {"kind": "target", "sentence": 5, "start": 22.541, "end": 23.759},
+  {"kind": "en", "sentence": 5, "start": 24.408, "end": 25.575},
+  {"kind": "target", "sentence": 6, "start": 26.62, "end": 29.455},
+  {"kind": "en", "sentence": 6, "start": 30.132, "end": 32.04},
+  {"kind": "target", "sentence": 7, "start": 33.181, "end": 34.169},
+  {"kind": "en", "sentence": 7, "start": 34.868, "end": 35.923},
+  {"kind": "target", "sentence": 8, "start": 36.88, "end": 38.822},
+  {"kind": "en", "sentence": 8, "start": 39.449, "end": 40.681}
+ ]
+}

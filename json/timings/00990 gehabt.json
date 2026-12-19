@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 990,
+ "audio": "00990 gehabt.mp3",
+ "audio_sha256": "ad8c306220fc94bf19ed40b061935c0b840ce993c7b4418f1dfced2b9b61bcb9",
+ "duration": 41.17,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.406},
+  {"kind": "target", "sentence": 0, "start": 2.01, "end": 3.507},
+  {"kind": "en", "sentence": 0, "start": 4.055, "end": 4.663},
+  {"kind": "target", "sentence": 1, "start": 5.646, "end": 7.393},
+  {"kind": "en", "sentence": 1, "start": 8.098, "end": 8.834},
+  {"kind": "target", "sentence": 2, "start": 9.91, "end": 11.542},
+  {"kind": "en", "sentence": 2, "start": 12.12, "end": 13.095},
+  {"kind": "target", "sentence": 3, "start": 14.059, "end": 15.757},
+  {"kind": "en", "sentence": 3, "start": 16.308, "end": 17.134},
+  {"kind": "target", "sentence": 4, "start": 18.07, "end": 19.775},
+  {"kind": "en", "sentence": 4, "start": 20.413, "end": 21.132},
+  {"kind": "target", "sentence": 5, "start": 22.173, "end": 24.472},
+  {"kind": "en", "sentence": 5, "start": 25.021, "end": 26.079},
+  {"kind": "target", "sentence": 6, "start": 27.078, "end": 28.339},
+  {"kind": "en", "sentence": 6, "start": 28.927, "end": 29.588},
+  {"kind": "target", "sentence": 7, "start": 30.592, "end": 33.503},
+  {"kind": "en", "sentence": 7, "start": 34.187, "end": 35.614},
+  {"kind": "target", "sentence": 8, "start": 36.611, "end": 38.529},
+  {"kind": "en", "sentence": 8, "start": 39.107, "end": 40.156}
+ ]
+}
