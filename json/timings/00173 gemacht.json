@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 173,
+ "audio": "00173 gemacht.mp3",
+ "audio_sha256": "9887f6b79db8d3d8205e5bf3c1bf7a04d38574a030f42f5ce7bd659298ea8153",
+ "duration": 44.01,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.472},
+  {"kind": "target", "sentence": 0, "start": 2.052, "end": 3.025},
+  {"kind": "en", "sentence": 0, "start": 3.649, "end": 4.745},
+  {"kind": "target", "sentence": 1, "start": 5.716, "end": 6.776},
+  {"kind": "en", "sentence": 1, "start": 7.426, "end": 8.272},
+  {"kind": "target", "sentence": 2, "start": 9.214, "end": 10.522},
+  {"kind": "en", "sentence": 2, "start": 11.088, "end": 12.061},
+  {"kind": "target", "sentence": 3, "start": 12.993, "end": 14.49},
+  {"kind": "en", "sentence": 3, "start": 15.061, "end": 15.977},
+  {"kind": "target", "sentence": 4, "start": 16.95, "end": 18.466},
+  {"kind": "en", "sentence": 4, "start": 19.093, "end": 20.018},
+  {"kind": "target", "sentence": 5, "start": 21.071, "end": 22.931},
+  {"kind": "en", "sentence": 5, "start": 23.512, "end": 24.868},
+  {"kind": "target", "sentence": 6, "start": 25.874, "end": 27.859},
+  {"kind": "en", "sentence": 6, "start": 28.554, "end": 29.388},
+  {"kind": "target", "sentence": 7, "start": 30.394, "end": 31.734},
+  {"kind": "en", "sentence": 7, "start": 32.398, "end": 33.356},
+  {"kind": "target", "sentence": 8, "start": 34.515, "end": 36.601},
+  {"kind": "en", "sentence": 8, "start": 37.289, "end": 38.779},
+  {"kind": "target", "sentence": 9, "start": 39.789, "end": 41.375},
+  {"kind": "en", "sentence": 9, "start": 41.967, "end": 42.977}
+ ]
+}

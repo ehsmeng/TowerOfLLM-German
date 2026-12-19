@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 30,
+ "audio": "00030 mein.mp3",
+ "audio_sha256": "299d96699bdd31fa2d97a4606203153a57e4d06eda7e143873d3f6c31634b8ce",
+ "duration": 9.91,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.466},
+  {"kind": "target", "sentence": 0, "start": 2.091, "end": 3.632},
+  {"kind": "en", "sentence": 0, "start": 4.221, "end": 4.985},
+  {"kind": "target", "sentence": 1, "start": 6.01, "end": 7.322},
+  {"kind": "en", "sentence": 1, "start": 8.018, "end": 8.93}
+ ]
+}

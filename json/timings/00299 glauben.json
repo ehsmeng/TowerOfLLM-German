@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 299,
+ "audio": "00299 glauben.mp3",
+ "audio_sha256": "d5f875268f44c8a1d9674e90ca4a0da993b46de82160ecb7b4b34cfcc27ad5f8",
+ "duration": 44.42,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.78},
+  {"kind": "target", "sentence": 0, "start": 2.311, "end": 3.85},
+  {"kind": "en", "sentence": 0, "start": 4.432, "end": 5.187},
+  {"kind": "target", "sentence": 1, "start": 6.378, "end": 7.325},
+  {"kind": "en", "sentence": 1, "start": 8.001, "end": 8.831},
+  {"kind": "target", "sentence": 2, "start": 9.768, "end": 10.795},
+  {"kind": "en", "sentence": 2, "start": 11.43, "end": 12.078},
+  {"kind": "target", "sentence": 3, "start": 13.139, "end": 14.411},
+  {"kind": "en", "sentence": 3, "start": 14.951, "end": 15.657},
+  {"kind": "target", "sentence": 4, "start": 16.777, "end": 18.177},
+  {"kind": "en", "sentence": 4, "start": 18.793, "end": 19.866},
+  {"kind": "target", "sentence": 5, "start": 21.001, "end": 22.779},
+  {"kind": "en", "sentence": 5, "start": 23.415, "end": 24.482},
+  {"kind": "target", "sentence": 6, "start": 25.622, "end": 27.352},
+  {"kind": "en", "sentence": 6, "start": 27.994, "end": 29.038},
+  {"kind": "target", "sentence": 7, "start": 30.128, "end": 33.234},
+  {"kind": "en", "sentence": 7, "start": 33.973, "end": 35.312},
+  {"kind": "target", "sentence": 8, "start": 36.288, "end": 37.802},
+  {"kind": "en", "sentence": 8, "start": 38.381, "end": 39.467},
+  {"kind": "target", "sentence": 9, "start": 40.56, "end": 41.767},
+  {"kind": "en", "sentence": 9, "start": 42.525, "end": 43.355}
+ ]
+}

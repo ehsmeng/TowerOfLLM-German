@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 273,
+ "audio": "00273 Fehler.mp3",
+ "audio_sha256": "5ac9600bcd608c1fbe13be5ab65a355dda8aed9def520a7b6b0be71f01a64ffe",
+ "duration": 42.04,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.525},
+  {"kind": "target", "sentence": 0, "start": 2.082, "end": 3.497},
+  {"kind": "en", "sentence": 0, "start": 4.097, "end": 4.949},
+  {"kind": "target", "sentence": 1, "start": 5.901, "end": 7.029},
+  {"kind": "en", "sentence": 1, "start": 7.602, "end": 8.487},
+  {"kind": "target", "sentence": 2, "start": 9.424, "end": 10.656},
+  {"kind": "en", "sentence": 2, "start": 11.242, "end": 12.317},
+  {"kind": "target", "sentence": 3, "start": 13.241, "end": 14.994},
+  {"kind": "en", "sentence": 3, "start": 15.653, "end": 16.452},
+  {"kind": "target", "sentence": 4, "start": 17.386, "end": 19.13},
+  {"kind": "en", "sentence": 4, "start": 19.683, "end": 20.574},
+  {"kind": "target", "sentence": 5, "start": 21.543, "end": 23.321},
+  {"kind": "en", "sentence": 5, "start": 24.002, "end": 25.017},
+  {"kind": "target", "sentence": 6, "start": 25.945, "end": 27.224},
+  {"kind": "en", "sentence": 6, "start": 27.782, "end": 28.668},
+  {"kind": "target", "sentence": 7, "start": 29.601, "end": 30.971},
+  {"kind": "en", "sentence": 7, "start": 31.593, "end": 32.44},
+  {"kind": "target", "sentence": 8, "start": 33.421, "end": 35.016},
+  {"kind": "en", "sentence": 8, "start": 35.648, "end": 36.679},
+  {"kind": "target", "sentence": 9, "start": 37.62, "end": 39.156},
+  {"kind": "en", "sentence": 9, "start": 39.785, "end": 41.138}
+ ]
+}

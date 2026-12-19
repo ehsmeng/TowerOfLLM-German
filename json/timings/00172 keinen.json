@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 172,
+ "audio": "00172 keinen.mp3",
+ "audio_sha256": "f5642db21853b681c739b003c4a7d75da3634e78202cc1b316ebfb2059e3138e",
+ "duration": 31.31,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.538},
+  {"kind": "target", "sentence": 0, "start": 2.204, "end": 3.533},
+  {"kind": "en", "sentence": 0, "start": 4.148, "end": 5.088},
+  {"kind": "target", "sentence": 1, "start": 6.071, "end": 7.927},
+  {"kind": "en", "sentence": 1, "start": 8.496, "end": 9.41},
+  {"kind": "target", "sentence": 2, "start": 10.37, "end": 13.246},
+  {"kind": "en", "sentence": 2, "start": 13.796, "end": 15.018},
+  {"kind": "target", "sentence": 3, "start": 16.022, "end": 17.452},
+  {"kind": "en", "sentence": 3, "start": 18.186, "end": 19.372},
+  {"kind": "target", "sentence": 4, "start": 20.32, "end": 23.002},
+  {"kind": "en", "sentence": 4, "start": 23.595, "end": 25.884},
+  {"kind": "target", "sentence": 5, "start": 26.832, "end": 28.448},
+  {"kind": "en", "sentence": 5, "start": 29.041, "end": 30.358}
+ ]
+}

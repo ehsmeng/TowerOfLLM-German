@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 116,
+ "audio": "00116 Menschen.mp3",
+ "audio_sha256": "5bb8b20f8e5581831aafa8c6d38339251da968c98d33ef830bd71e44470eecf7",
+ "duration": 51.06,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.532},
+  {"kind": "target", "sentence": 0, "start": 2.148, "end": 3.8},
+  {"kind": "en", "sentence": 0, "start": 4.463, "end": 5.761},
+  {"kind": "target", "sentence": 1, "start": 6.768, "end": 8.51},
+  {"kind": "en", "sentence": 1, "start": 9.184, "end": 10.203},
+  {"kind": "target", "sentence": 2, "start": 11.26, "end": 13.492},
+  {"kind": "en", "sentence": 2, "start": 14.064, "end": 15.515},
+  {"kind": "target", "sentence": 3, "start": 16.443, "end": 17.734},
+  {"kind": "en", "sentence": 3, "start": 18.396, "end": 19.25},
+  {"kind": "target", "sentence": 4, "start": 20.375, "end": 21.855},
+  {"kind": "en", "sentence": 4, "start": 22.538, "end": 23.743},
+  {"kind": "target", "sentence": 5, "start": 24.809, "end": 27.084},
+  {"kind": "en", "sentence": 5, "start": 27.752, "end": 29.439},
+  {"kind": "target", "sentence": 6, "start": 30.49, "end": 32.511},
+  {"kind": "en", "sentence": 6, "start": 33.113, "end": 34.251},
+  {"kind": "target", "sentence": 7, "start": 35.279, "end": 37.249},
+  {"kind": "en", "sentence": 7, "start": 37.901, "end": 38.964},
+  {"kind": "target", "sentence": 8, "start": 40.031, "end": 42.151},
+  {"kind": "en", "sentence": 8, "start": 42.751, "end": 44.014},
+  {"kind": "target", "sentence": 9, "start": 45.029, "end": 47.689},
+  {"kind": "en", "sentence": 9, "start": 48.404, "end": 50.035}
+ ]
+}

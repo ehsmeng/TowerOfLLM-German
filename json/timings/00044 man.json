@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 44,
+ "audio": "00044 man.mp3",
+ "audio_sha256": "65e6133e842e36079090797f234fbc623b86b0f69015c3d1c34c1484dad1af20",
+ "duration": 23.68,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.36},
+  {"kind": "target", "sentence": 0, "start": 1.977, "end": 3.525},
+  {"kind": "en", "sentence": 0, "start": 4.218, "end": 5.428},
+  {"kind": "target", "sentence": 1, "start": 6.507, "end": 7.748},
+  {"kind": "en", "sentence": 1, "start": 8.404, "end": 9.223},
+  {"kind": "target", "sentence": 2, "start": 10.261, "end": 11.513},
+  {"kind": "en", "sentence": 2, "start": 12.178, "end": 13.312},
+  {"kind": "target", "sentence": 3, "start": 14.324, "end": 16.375},
+  {"kind": "en", "sentence": 3, "start": 17.081, "end": 18.459},
+  {"kind": "target", "sentence": 4, "start": 19.431, "end": 20.804},
+  {"kind": "en", "sentence": 4, "start": 21.514, "end": 22.672}
+ ]
+}

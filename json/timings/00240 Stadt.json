@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 240,
+ "audio": "00240 Stadt.mp3",
+ "audio_sha256": "dc28d3ee5f21b68bebe2f038ac2777b801414d202b9ba6640cfd25ee722dfbfc",
+ "duration": 44.44,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.377},
+  {"kind": "target", "sentence": 0, "start": 2.04, "end": 3.376},
+  {"kind": "en", "sentence": 0, "start": 4.001, "end": 5.099},
+  {"kind": "target", "sentence": 1, "start": 6.1, "end": 7.525},
+  {"kind": "en", "sentence": 1, "start": 8.191, "end": 9.288},
+  {"kind": "target", "sentence": 2, "start": 10.306, "end": 12.17},
+  {"kind": "en", "sentence": 2, "start": 12.831, "end": 13.66},
+  {"kind": "target", "sentence": 3, "start": 14.76, "end": 17.046},
+  {"kind": "en", "sentence": 3, "start": 17.632, "end": 19.16},
+  {"kind": "target", "sentence": 4, "start": 20.201, "end": 21.535},
+  {"kind": "en", "sentence": 4, "start": 22.16, "end": 22.948},
+  {"kind": "target", "sentence": 5, "start": 24.001, "end": 26.315},
+  {"kind": "en", "sentence": 5, "start": 27.039, "end": 28.64},
+  {"kind": "target", "sentence": 6, "start": 29.819, "end": 31.161},
+  {"kind": "en", "sentence": 6, "start": 31.841, "end": 33.135},
+  {"kind": "target", "sentence": 7, "start": 34.14, "end": 36.456},
+  {"kind": "en", "sentence": 7, "start": 37.063, "end": 38.354},
+  {"kind": "target", "sentence": 8, "start": 39.389, "end": 41.482},
+  {"kind": "en", "sentence": 8, "start": 42.142, "end": 43.442}
+ ]
+}

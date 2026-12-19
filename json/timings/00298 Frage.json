@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 298,
+ "audio": "00298 Frage.mp3",
+ "audio_sha256": "e7422b78bfd670bc53d71fb8e4b1d29f7febb94245a9fce77bd338f27a4d1a5d",
+ "duration": 43.57,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.508},
+  {"kind": "target", "sentence": 0, "start": 2.031, "end": 3.277},
+  {"kind": "en", "sentence": 0, "start": 3.797, "end": 4.584},
+  {"kind": "target", "sentence": 1, "start": 5.571, "end": 7.255},
+  {"kind": "en", "sentence": 1, "start": 7.829, "end": 8.623},
+  {"kind": "target", "sentence": 2, "start": 9.71, "end": 11.198},
+  {"kind": "en", "sentence": 2, "start": 11.833, "end": 12.943},
+  {"kind": "target", "sentence": 3, "start": 13.896, "end": 15.756},
+  {"kind": "en", "sentence": 3, "start": 16.332, "end": 17.21},
+  {"kind": "target", "sentence": 4, "start": 18.352, "end": 20.016},
+  {"kind": "en", "sentence": 4, "start": 20.548, "end": 21.296},
+  {"kind": "target", "sentence": 5, "start": 22.376, "end": 24.186},
+  {"kind": "en", "sentence": 5, "start": 24.834, "end": 26.351},
+  {"kind": "target", "sentence": 6, "start": 27.411, "end": 28.386},
+  {"kind": "en", "sentence": 6, "start": 28.932, "end": 29.491},
+  {"kind": "target", "sentence": 7, "start": 30.469, "end": 32.577},
+  {"kind": "en", "sentence": 7, "start": 33.254, "end": 34.433},
+  {"kind": "target", "sentence": 8, "start": 35.395, "end": 36.877},
+  {"kind": "en", "sentence": 8, "start": 37.538, "end": 38.753},
+  {"kind": "target", "sentence": 9, "start": 39.737, "end": 41.176},
+  {"kind": "en", "sentence": 9, "start": 41.807, "end": 42.606}
+ ]
+}

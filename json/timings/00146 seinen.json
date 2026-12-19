@@ -1,0 +1,18 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 146,
+ "audio": "00146 seinen.mp3",
+ "audio_sha256": "e4d90ae490dba57aae79cdc46bc6e67d5a70e763b3c11cc53027c04fa7d2f673",
+ "duration": 16.59,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.57},
+  {"kind": "target", "sentence": 0, "start": 2.181, "end": 3.95},
+  {"kind": "en", "sentence": 0, "start": 4.611, "end": 5.416},
+  {"kind": "target", "sentence": 1, "start": 6.5, "end": 8.495},
+  {"kind": "en", "sentence": 1, "start": 9.049, "end": 10.571},
+  {"kind": "target", "sentence": 2, "start": 11.625, "end": 13.756},
+  {"kind": "en", "sentence": 2, "start": 14.428, "end": 15.688}
+ ]
+}

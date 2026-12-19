@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 233,
+ "audio": "00233 jemand.mp3",
+ "audio_sha256": "57aec45a8c28140925bf3b6d822596d0816466ba34f6b881d388709be96bf356",
+ "duration": 49.69,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.662},
+  {"kind": "target", "sentence": 0, "start": 2.31, "end": 3.399},
+  {"kind": "en", "sentence": 0, "start": 3.996, "end": 4.822},
+  {"kind": "target", "sentence": 1, "start": 5.872, "end": 7.198},
+  {"kind": "en", "sentence": 1, "start": 7.832, "end": 8.757},
+  {"kind": "target", "sentence": 2, "start": 9.76, "end": 11.812},
+  {"kind": "en", "sentence": 2, "start": 12.417, "end": 13.732},
+  {"kind": "target", "sentence": 3, "start": 14.737, "end": 16.038},
+  {"kind": "en", "sentence": 3, "start": 16.629, "end": 17.659},
+  {"kind": "target", "sentence": 4, "start": 18.674, "end": 20.465},
+  {"kind": "en", "sentence": 4, "start": 21.196, "end": 22.737},
+  {"kind": "target", "sentence": 5, "start": 23.812, "end": 25.615},
+  {"kind": "en", "sentence": 5, "start": 26.248, "end": 27.587},
+  {"kind": "target", "sentence": 6, "start": 28.659, "end": 30.791},
+  {"kind": "en", "sentence": 6, "start": 31.489, "end": 33.525},
+  {"kind": "target", "sentence": 7, "start": 34.572, "end": 36.321},
+  {"kind": "en", "sentence": 7, "start": 36.881, "end": 38.006},
+  {"kind": "target", "sentence": 8, "start": 39.007, "end": 41.841},
+  {"kind": "en", "sentence": 8, "start": 42.491, "end": 44.437},
+  {"kind": "target", "sentence": 9, "start": 45.375, "end": 46.722},
+  {"kind": "en", "sentence": 9, "start": 47.321, "end": 48.673}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 271,
+ "audio": "00271 Abend.mp3",
+ "audio_sha256": "ec55f45517a9a9a6b51e0f3b2dbf9381867d5f73d683cf1b0827945ae21d60b9",
+ "duration": 49.45,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.49},
+  {"kind": "target", "sentence": 0, "start": 2.126, "end": 4.493},
+  {"kind": "en", "sentence": 0, "start": 5.1, "end": 5.965},
+  {"kind": "target", "sentence": 1, "start": 7.035, "end": 8.865},
+  {"kind": "en", "sentence": 1, "start": 9.469, "end": 10.624},
+  {"kind": "target", "sentence": 2, "start": 11.55, "end": 13.605},
+  {"kind": "en", "sentence": 2, "start": 14.212, "end": 14.922},
+  {"kind": "target", "sentence": 3, "start": 15.878, "end": 17.608},
+  {"kind": "en", "sentence": 3, "start": 18.247, "end": 19.557},
+  {"kind": "target", "sentence": 4, "start": 20.701, "end": 23.085},
+  {"kind": "en", "sentence": 4, "start": 23.783, "end": 24.999},
+  {"kind": "target", "sentence": 5, "start": 26.19, "end": 28.096},
+  {"kind": "en", "sentence": 5, "start": 28.752, "end": 30.061},
+  {"kind": "target", "sentence": 6, "start": 31.13, "end": 33.195},
+  {"kind": "en", "sentence": 6, "start": 33.747, "end": 35.351},
+  {"kind": "target", "sentence": 7, "start": 36.311, "end": 38.649},
+  {"kind": "en", "sentence": 7, "start": 39.422, "end": 40.958},
+  {"kind": "target", "sentence": 8, "start": 41.921, "end": 43.607},
+  {"kind": "en", "sentence": 8, "start": 44.261, "end": 45.164},
+  {"kind": "target", "sentence": 9, "start": 46.211, "end": 47.371},
+  {"kind": "en", "sentence": 9, "start": 47.971, "end": 48.429}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 256,
+ "audio": "00256 Angst.mp3",
+ "audio_sha256": "f24b831edf3a30e4f4cd5c0d857ac3368445a09e9d878bb0dc8c54b2fa30cbea",
+ "duration": 40.75,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.46},
+  {"kind": "target", "sentence": 0, "start": 1.99, "end": 2.963},
+  {"kind": "en", "sentence": 0, "start": 3.504, "end": 4.05},
+  {"kind": "target", "sentence": 1, "start": 5.058, "end": 6.037},
+  {"kind": "en", "sentence": 1, "start": 6.561, "end": 7.223},
+  {"kind": "target", "sentence": 2, "start": 8.19, "end": 9.574},
+  {"kind": "en", "sentence": 2, "start": 10.157, "end": 10.848},
+  {"kind": "target", "sentence": 3, "start": 11.837, "end": 12.731},
+  {"kind": "en", "sentence": 3, "start": 13.267, "end": 13.872},
+  {"kind": "target", "sentence": 4, "start": 14.871, "end": 16.586},
+  {"kind": "en", "sentence": 4, "start": 17.279, "end": 18.39},
+  {"kind": "target", "sentence": 5, "start": 19.33, "end": 20.659},
+  {"kind": "en", "sentence": 5, "start": 21.333, "end": 22.314},
+  {"kind": "target", "sentence": 6, "start": 23.277, "end": 24.841},
+  {"kind": "en", "sentence": 6, "start": 25.39, "end": 26.276},
+  {"kind": "target", "sentence": 7, "start": 27.208, "end": 29.42},
+  {"kind": "en", "sentence": 7, "start": 30.07, "end": 31.194},
+  {"kind": "target", "sentence": 8, "start": 32.261, "end": 33.984},
+  {"kind": "en", "sentence": 8, "start": 34.592, "end": 35.72},
+  {"kind": "target", "sentence": 9, "start": 36.686, "end": 38.04},
+  {"kind": "en", "sentence": 9, "start": 38.72, "end": 39.633}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 1,
+ "audio": "00001 ich.mp3",
+ "audio_sha256": "d346cfc5ff70efa877c71aeed5b2dbc908e18fed31bf73bfdc35673d3ef8f2b2",
+ "duration": 10.24,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.422},
+  {"kind": "target", "sentence": 0, "start": 1.975, "end": 2.277},
+  {"kind": "en", "sentence": 0, "start": 3.098, "end": 3.518},
+  {"kind": "target", "sentence": 1, "start": 4.458, "end": 4.713},
+  {"kind": "en", "sentence": 1, "start": 5.49, "end": 5.88},
+  {"kind": "target", "sentence": 2, "start": 6.807, "end": 7.987},
+  {"kind": "en", "sentence": 2, "start": 8.517, "end": 9.3}
+ ]
+}

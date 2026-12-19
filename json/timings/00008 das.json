@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 8,
+ "audio": "00008 das.mp3",
+ "audio_sha256": "1059aec37926285f2377ce20a1f10e469977983607983618c7552d4ab69250c6",
+ "duration": 29.04,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.348},
+  {"kind": "target", "sentence": 0, "start": 1.961, "end": 2.899},
+  {"kind": "en", "sentence": 0, "start": 3.507, "end": 4.206},
+  {"kind": "target", "sentence": 1, "start": 5.18, "end": 5.968},
+  {"kind": "en", "sentence": 1, "start": 6.664, "end": 7.202},
+  {"kind": "target", "sentence": 2, "start": 8.261, "end": 9.161},
+  {"kind": "en", "sentence": 2, "start": 9.771, "end": 10.518},
+  {"kind": "target", "sentence": 3, "start": 11.442, "end": 12.309},
+  {"kind": "en", "sentence": 3, "start": 13.047, "end": 13.535},
+  {"kind": "target", "sentence": 4, "start": 14.564, "end": 15.585},
+  {"kind": "en", "sentence": 4, "start": 16.271, "end": 16.822},
+  {"kind": "target", "sentence": 5, "start": 17.881, "end": 18.79},
+  {"kind": "en", "sentence": 5, "start": 19.546, "end": 20.526},
+  {"kind": "target", "sentence": 6, "start": 21.58, "end": 22.948},
+  {"kind": "en", "sentence": 6, "start": 23.67, "end": 24.492},
+  {"kind": "target", "sentence": 7, "start": 25.5, "end": 26.781},
+  {"kind": "en", "sentence": 7, "start": 27.474, "end": 27.978}
+ ]
+}

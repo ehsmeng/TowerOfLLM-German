@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 128,
+ "audio": "00128 zur.mp3",
+ "audio_sha256": "2430f8384dea6f9116ca1212bf8928f87b6d9f91d1de40b10622d729a4464fb1",
+ "duration": 11.85,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.457},
+  {"kind": "target", "sentence": 0, "start": 2.031, "end": 4.289},
+  {"kind": "en", "sentence": 0, "start": 4.882, "end": 6.096},
+  {"kind": "target", "sentence": 1, "start": 7.153, "end": 8.94},
+  {"kind": "en", "sentence": 1, "start": 9.616, "end": 10.857}
+ ]
+}

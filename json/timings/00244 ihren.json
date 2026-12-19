@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 244,
+ "audio": "00244 ihren.mp3",
+ "audio_sha256": "16347b25d2ffbef00d80638797668af004dc25cc62358f83e08530fa00309d19",
+ "duration": 45.12,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.517},
+  {"kind": "target", "sentence": 0, "start": 2.189, "end": 4.551},
+  {"kind": "en", "sentence": 0, "start": 5.104, "end": 6.367},
+  {"kind": "target", "sentence": 1, "start": 7.353, "end": 9.64},
+  {"kind": "en", "sentence": 1, "start": 10.259, "end": 11.634},
+  {"kind": "target", "sentence": 2, "start": 12.65, "end": 14.693},
+  {"kind": "en", "sentence": 2, "start": 15.239, "end": 16.433},
+  {"kind": "target", "sentence": 3, "start": 17.455, "end": 19.337},
+  {"kind": "en", "sentence": 3, "start": 20.0, "end": 21.09},
+  {"kind": "target", "sentence": 4, "start": 22.203, "end": 24.736},
+  {"kind": "en", "sentence": 4, "start": 25.42, "end": 26.949},
+  {"kind": "target", "sentence": 5, "start": 27.908, "end": 30.95},
+  {"kind": "en", "sentence": 5, "start": 31.617, "end": 33.902},
+  {"kind": "target", "sentence": 6, "start": 34.901, "end": 37.003},
+  {"kind": "en", "sentence": 6, "start": 37.581, "end": 38.882},
+  {"kind": "target", "sentence": 7, "start": 39.908, "end": 42.236},
+  {"kind": "en", "sentence": 7, "start": 42.857, "end": 44.167}
+ ]
+}

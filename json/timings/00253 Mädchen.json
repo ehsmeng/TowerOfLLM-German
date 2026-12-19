@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 253,
+ "audio": "00253 Mädchen.mp3",
+ "audio_sha256": "8075597a5ae409734b8d8dd0cbbd1695a9a80f4f91ca68d413b2ac6c529425d8",
+ "duration": 45.93,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.593},
+  {"kind": "target", "sentence": 0, "start": 2.297, "end": 3.806},
+  {"kind": "en", "sentence": 0, "start": 4.47, "end": 5.199},
+  {"kind": "target", "sentence": 1, "start": 6.231, "end": 7.487},
+  {"kind": "en", "sentence": 1, "start": 8.186, "end": 8.814},
+  {"kind": "target", "sentence": 2, "start": 9.815, "end": 12.294},
+  {"kind": "en", "sentence": 2, "start": 12.927, "end": 14.362},
+  {"kind": "target", "sentence": 3, "start": 15.323, "end": 17.038},
+  {"kind": "en", "sentence": 3, "start": 17.593, "end": 18.416},
+  {"kind": "target", "sentence": 4, "start": 19.511, "end": 21.364},
+  {"kind": "en", "sentence": 4, "start": 21.931, "end": 23.162},
+  {"kind": "target", "sentence": 5, "start": 24.197, "end": 27.293},
+  {"kind": "en", "sentence": 5, "start": 27.97, "end": 29.336},
+  {"kind": "target", "sentence": 6, "start": 30.308, "end": 32.1},
+  {"kind": "en", "sentence": 6, "start": 32.729, "end": 33.756},
+  {"kind": "target", "sentence": 7, "start": 34.728, "end": 37.447},
+  {"kind": "en", "sentence": 7, "start": 38.062, "end": 39.788},
+  {"kind": "target", "sentence": 8, "start": 40.714, "end": 43.054},
+  {"kind": "en", "sentence": 8, "start": 43.583, "end": 45.022}
+ ]
+}

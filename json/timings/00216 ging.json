@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 216,
+ "audio": "00216 ging.mp3",
+ "audio_sha256": "2cf194385e23180aa4a180e68b663fd354407e010e2ae750528c8ecdaee453d4",
+ "duration": 44.45,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.307},
+  {"kind": "target", "sentence": 0, "start": 1.91, "end": 3.081},
+  {"kind": "en", "sentence": 0, "start": 3.677, "end": 4.245},
+  {"kind": "target", "sentence": 1, "start": 5.438, "end": 6.214},
+  {"kind": "en", "sentence": 1, "start": 6.87, "end": 7.639},
+  {"kind": "target", "sentence": 2, "start": 8.71, "end": 10.587},
+  {"kind": "en", "sentence": 2, "start": 11.18, "end": 12.217},
+  {"kind": "target", "sentence": 3, "start": 13.293, "end": 14.669},
+  {"kind": "en", "sentence": 3, "start": 15.337, "end": 16.18},
+  {"kind": "target", "sentence": 4, "start": 17.23, "end": 18.331},
+  {"kind": "en", "sentence": 4, "start": 18.953, "end": 19.836},
+  {"kind": "target", "sentence": 5, "start": 20.87, "end": 23.23},
+  {"kind": "en", "sentence": 5, "start": 23.817, "end": 25.544},
+  {"kind": "target", "sentence": 6, "start": 26.546, "end": 28.046},
+  {"kind": "en", "sentence": 6, "start": 28.819, "end": 29.975},
+  {"kind": "target", "sentence": 7, "start": 30.95, "end": 31.77},
+  {"kind": "en", "sentence": 7, "start": 32.502, "end": 33.296},
+  {"kind": "target", "sentence": 8, "start": 34.312, "end": 36.432},
+  {"kind": "en", "sentence": 8, "start": 37.053, "end": 38.766},
+  {"kind": "target", "sentence": 9, "start": 39.735, "end": 41.594},
+  {"kind": "en", "sentence": 9, "start": 42.233, "end": 43.462}
+ ]
+}

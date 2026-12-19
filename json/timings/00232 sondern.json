@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 232,
+ "audio": "00232 sondern.mp3",
+ "audio_sha256": "039db19ebb7f00c9dd89b301ed14fa02611e1f4ec2402d03f41c6651a5e9fd48",
+ "duration": 63.51,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.566},
+  {"kind": "target", "sentence": 0, "start": 2.283, "end": 4.172},
+  {"kind": "en", "sentence": 0, "start": 4.722, "end": 6.066},
+  {"kind": "target", "sentence": 1, "start": 7.018, "end": 9.79},
+  {"kind": "en", "sentence": 1, "start": 10.507, "end": 12.201},
+  {"kind": "target", "sentence": 2, "start": 13.144, "end": 16.041},
+  {"kind": "en", "sentence": 2, "start": 16.702, "end": 18.28},
+  {"kind": "target", "sentence": 3, "start": 19.331, "end": 22.573},
+  {"kind": "en", "sentence": 3, "start": 23.18, "end": 24.991},
+  {"kind": "target", "sentence": 4, "start": 25.919, "end": 29.328},
+  {"kind": "en", "sentence": 4, "start": 29.895, "end": 31.79},
+  {"kind": "target", "sentence": 5, "start": 32.721, "end": 35.448},
+  {"kind": "en", "sentence": 5, "start": 36.088, "end": 37.092},
+  {"kind": "target", "sentence": 6, "start": 38.147, "end": 41.359},
+  {"kind": "en", "sentence": 6, "start": 42.032, "end": 44.039},
+  {"kind": "target", "sentence": 7, "start": 45.022, "end": 47.856},
+  {"kind": "en", "sentence": 7, "start": 48.519, "end": 50.132},
+  {"kind": "target", "sentence": 8, "start": 51.12, "end": 53.739},
+  {"kind": "en", "sentence": 8, "start": 54.38, "end": 56.28},
+  {"kind": "target", "sentence": 9, "start": 57.243, "end": 59.773},
+  {"kind": "en", "sentence": 9, "start": 60.438, "end": 62.583}
+ ]
+}

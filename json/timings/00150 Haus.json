@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 150,
+ "audio": "00150 Haus.mp3",
+ "audio_sha256": "d1f51643122324d9cd02516f9e5d1f5e7e36c249df72d124483d07caf2d0a518",
+ "duration": 39.49,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.505},
+  {"kind": "target", "sentence": 0, "start": 2.047, "end": 3.315},
+  {"kind": "en", "sentence": 0, "start": 3.917, "end": 4.759},
+  {"kind": "target", "sentence": 1, "start": 5.761, "end": 7.545},
+  {"kind": "en", "sentence": 1, "start": 8.228, "end": 9.335},
+  {"kind": "target", "sentence": 2, "start": 10.322, "end": 11.745},
+  {"kind": "en", "sentence": 2, "start": 12.343, "end": 13.269},
+  {"kind": "target", "sentence": 3, "start": 14.203, "end": 15.244},
+  {"kind": "en", "sentence": 3, "start": 15.814, "end": 16.58},
+  {"kind": "target", "sentence": 4, "start": 17.556, "end": 19.288},
+  {"kind": "en", "sentence": 4, "start": 19.989, "end": 21.125},
+  {"kind": "target", "sentence": 5, "start": 22.149, "end": 23.616},
+  {"kind": "en", "sentence": 5, "start": 24.257, "end": 25.624},
+  {"kind": "target", "sentence": 6, "start": 26.549, "end": 27.929},
+  {"kind": "en", "sentence": 6, "start": 28.515, "end": 29.545},
+  {"kind": "target", "sentence": 7, "start": 30.472, "end": 32.302},
+  {"kind": "en", "sentence": 7, "start": 33.033, "end": 33.997},
+  {"kind": "target", "sentence": 8, "start": 35.011, "end": 36.849},
+  {"kind": "en", "sentence": 8, "start": 37.451, "end": 38.503}
+ ]
+}

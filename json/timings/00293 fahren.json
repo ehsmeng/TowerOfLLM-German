@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 293,
+ "audio": "00293 fahren.mp3",
+ "audio_sha256": "2043d566cbbef8995da2cdce31c0ac26f29a1276d35385212c936ddebbda33a3",
+ "duration": 50.39,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.556},
+  {"kind": "target", "sentence": 0, "start": 2.128, "end": 4.168},
+  {"kind": "en", "sentence": 0, "start": 4.82, "end": 5.827},
+  {"kind": "target", "sentence": 1, "start": 6.826, "end": 8.198},
+  {"kind": "en", "sentence": 1, "start": 8.759, "end": 9.54},
+  {"kind": "target", "sentence": 2, "start": 10.481, "end": 11.871},
+  {"kind": "en", "sentence": 2, "start": 12.448, "end": 13.195},
+  {"kind": "target", "sentence": 3, "start": 14.281, "end": 17.471},
+  {"kind": "en", "sentence": 3, "start": 18.058, "end": 19.641},
+  {"kind": "target", "sentence": 4, "start": 20.625, "end": 22.431},
+  {"kind": "en", "sentence": 4, "start": 23.019, "end": 23.878},
+  {"kind": "target", "sentence": 5, "start": 24.948, "end": 26.168},
+  {"kind": "en", "sentence": 5, "start": 26.762, "end": 27.576},
+  {"kind": "target", "sentence": 6, "start": 28.681, "end": 29.98},
+  {"kind": "en", "sentence": 6, "start": 30.542, "end": 31.462},
+  {"kind": "target", "sentence": 7, "start": 32.516, "end": 34.552},
+  {"kind": "en", "sentence": 7, "start": 35.159, "end": 36.276},
+  {"kind": "target", "sentence": 8, "start": 37.2, "end": 41.099},
+  {"kind": "en", "sentence": 8, "start": 41.75, "end": 44.19},
+  {"kind": "target", "sentence": 9, "start": 45.232, "end": 47.675},
+  {"kind": "en", "sentence": 9, "start": 48.203, "end": 49.299}
+ ]
+}

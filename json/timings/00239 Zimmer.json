@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 239,
+ "audio": "00239 Zimmer.mp3",
+ "audio_sha256": "2bff2c8e9119643cdf1953a6cea79b39c5c35b36b16dc905628ee337ba520838",
+ "duration": 44.23,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.436},
+  {"kind": "target", "sentence": 0, "start": 2.049, "end": 3.399},
+  {"kind": "en", "sentence": 0, "start": 4.029, "end": 4.801},
+  {"kind": "target", "sentence": 1, "start": 5.83, "end": 7.287},
+  {"kind": "en", "sentence": 1, "start": 7.937, "end": 8.551},
+  {"kind": "target", "sentence": 2, "start": 9.658, "end": 11.199},
+  {"kind": "en", "sentence": 2, "start": 11.775, "end": 12.881},
+  {"kind": "target", "sentence": 3, "start": 13.862, "end": 15.51},
+  {"kind": "en", "sentence": 3, "start": 16.221, "end": 17.148},
+  {"kind": "target", "sentence": 4, "start": 18.191, "end": 19.689},
+  {"kind": "en", "sentence": 4, "start": 20.328, "end": 21.59},
+  {"kind": "target", "sentence": 5, "start": 22.677, "end": 24.447},
+  {"kind": "en", "sentence": 5, "start": 25.132, "end": 26.156},
+  {"kind": "target", "sentence": 6, "start": 27.203, "end": 28.945},
+  {"kind": "en", "sentence": 6, "start": 29.584, "end": 30.631},
+  {"kind": "target", "sentence": 7, "start": 31.671, "end": 33.461},
+  {"kind": "en", "sentence": 7, "start": 34.192, "end": 35.302},
+  {"kind": "target", "sentence": 8, "start": 36.275, "end": 37.824},
+  {"kind": "en", "sentence": 8, "start": 38.468, "end": 39.565},
+  {"kind": "target", "sentence": 9, "start": 40.596, "end": 41.866},
+  {"kind": "en", "sentence": 9, "start": 42.472, "end": 43.2}
+ ]
+}

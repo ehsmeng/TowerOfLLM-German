@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 2,
+ "audio": "00002 bin.mp3",
+ "audio_sha256": "c81df55fdd17648a05fab041be3a9e66a14924e3ca570b6a2ed54f1a01542aca",
+ "duration": 8.03,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.281},
+  {"kind": "target", "sentence": 0, "start": 1.935, "end": 2.797},
+  {"kind": "en", "sentence": 0, "start": 3.375, "end": 3.914},
+  {"kind": "target", "sentence": 1, "start": 4.953, "end": 5.93},
+  {"kind": "en", "sentence": 1, "start": 6.473, "end": 7.096}
+ ]
+}

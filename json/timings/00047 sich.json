@@ -1,0 +1,20 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 47,
+ "audio": "00047 sich.mp3",
+ "audio_sha256": "b8f1bdf816ea5194f4df581bd7dda85581460d2a31b175c405683024cbcd6615",
+ "duration": 21.53,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.376},
+  {"kind": "target", "sentence": 0, "start": 1.959, "end": 3.213},
+  {"kind": "en", "sentence": 0, "start": 3.806, "end": 4.956},
+  {"kind": "target", "sentence": 1, "start": 5.897, "end": 7.157},
+  {"kind": "en", "sentence": 1, "start": 7.785, "end": 8.764},
+  {"kind": "target", "sentence": 2, "start": 9.889, "end": 12.161},
+  {"kind": "en", "sentence": 2, "start": 12.809, "end": 14.774},
+  {"kind": "target", "sentence": 3, "start": 15.815, "end": 18.23},
+  {"kind": "en", "sentence": 3, "start": 18.909, "end": 20.48}
+ ]
+}

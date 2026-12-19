@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 287,
+ "audio": "00287 Tür.mp3",
+ "audio_sha256": "84835aea511e617b8ea876a078b7b054b4dc93d7327de50e6835fce77708bcf0",
+ "duration": 38.44,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.362},
+  {"kind": "target", "sentence": 0, "start": 1.997, "end": 3.163},
+  {"kind": "en", "sentence": 0, "start": 3.886, "end": 4.9},
+  {"kind": "target", "sentence": 1, "start": 5.846, "end": 7.099},
+  {"kind": "en", "sentence": 1, "start": 7.752, "end": 8.401},
+  {"kind": "target", "sentence": 2, "start": 9.4, "end": 11.174},
+  {"kind": "en", "sentence": 2, "start": 11.866, "end": 12.783},
+  {"kind": "target", "sentence": 3, "start": 13.887, "end": 15.137},
+  {"kind": "en", "sentence": 3, "start": 15.795, "end": 16.48},
+  {"kind": "target", "sentence": 4, "start": 17.498, "end": 18.863},
+  {"kind": "en", "sentence": 4, "start": 19.463, "end": 20.344},
+  {"kind": "target", "sentence": 5, "start": 21.362, "end": 22.893},
+  {"kind": "en", "sentence": 5, "start": 23.539, "end": 24.673},
+  {"kind": "target", "sentence": 6, "start": 25.721, "end": 27.337},
+  {"kind": "en", "sentence": 6, "start": 28.132, "end": 29.407},
+  {"kind": "target", "sentence": 7, "start": 30.464, "end": 31.699},
+  {"kind": "en", "sentence": 7, "start": 32.299, "end": 32.966},
+  {"kind": "target", "sentence": 8, "start": 34.001, "end": 35.843},
+  {"kind": "en", "sentence": 8, "start": 36.501, "end": 37.389}
+ ]
+}

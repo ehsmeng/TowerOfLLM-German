@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 80,
+ "audio": "00080 einem.mp3",
+ "audio_sha256": "982b919af4c23bbeb3cc6d78d035bda4c3ef5e49bfba701b6723fb1850102781",
+ "duration": 27.31,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.497},
+  {"kind": "target", "sentence": 0, "start": 2.072, "end": 4.189},
+  {"kind": "en", "sentence": 0, "start": 4.742, "end": 5.855},
+  {"kind": "target", "sentence": 1, "start": 6.933, "end": 8.761},
+  {"kind": "en", "sentence": 1, "start": 9.409, "end": 10.409},
+  {"kind": "target", "sentence": 2, "start": 11.409, "end": 13.841},
+  {"kind": "en", "sentence": 2, "start": 14.554, "end": 15.772},
+  {"kind": "target", "sentence": 3, "start": 16.816, "end": 18.719},
+  {"kind": "en", "sentence": 3, "start": 19.471, "end": 20.666},
+  {"kind": "target", "sentence": 4, "start": 21.717, "end": 24.057},
+  {"kind": "en", "sentence": 4, "start": 24.734, "end": 26.28}
+ ]
+}

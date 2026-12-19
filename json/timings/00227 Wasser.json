@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 227,
+ "audio": "00227 Wasser.mp3",
+ "audio_sha256": "d7c7a8f56b67f0beea8c904810160b29039da7c8298da471668a1f99f193645a",
+ "duration": 43.19,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.484},
+  {"kind": "target", "sentence": 0, "start": 2.112, "end": 3.719},
+  {"kind": "en", "sentence": 0, "start": 4.271, "end": 5.363},
+  {"kind": "target", "sentence": 1, "start": 6.287, "end": 7.795},
+  {"kind": "en", "sentence": 1, "start": 8.337, "end": 9.506},
+  {"kind": "target", "sentence": 2, "start": 10.512, "end": 12.158},
+  {"kind": "en", "sentence": 2, "start": 12.771, "end": 13.556},
+  {"kind": "target", "sentence": 3, "start": 14.59, "end": 15.846},
+  {"kind": "en", "sentence": 3, "start": 16.566, "end": 17.582},
+  {"kind": "target", "sentence": 4, "start": 18.627, "end": 20.832},
+  {"kind": "en", "sentence": 4, "start": 21.476, "end": 22.924},
+  {"kind": "target", "sentence": 5, "start": 23.912, "end": 24.967},
+  {"kind": "en", "sentence": 5, "start": 25.512, "end": 26.561},
+  {"kind": "target", "sentence": 6, "start": 27.575, "end": 29.356},
+  {"kind": "en", "sentence": 6, "start": 30.015, "end": 30.917},
+  {"kind": "target", "sentence": 7, "start": 31.93, "end": 33.298},
+  {"kind": "en", "sentence": 7, "start": 33.947, "end": 35.138},
+  {"kind": "target", "sentence": 8, "start": 36.166, "end": 37.349},
+  {"kind": "en", "sentence": 8, "start": 38.001, "end": 38.745},
+  {"kind": "target", "sentence": 9, "start": 39.757, "end": 40.895},
+  {"kind": "en", "sentence": 9, "start": 41.496, "end": 42.213}
+ ]
+}

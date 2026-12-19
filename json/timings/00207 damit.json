@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 207,
+ "audio": "00207 damit.mp3",
+ "audio_sha256": "1f3e22435a7569a849a5b2bf5e38919c84ab7fdf17ed33810e60032540fd77cd",
+ "duration": 51.27,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.362},
+  {"kind": "target", "sentence": 0, "start": 2.001, "end": 4.412},
+  {"kind": "en", "sentence": 0, "start": 5.11, "end": 6.746},
+  {"kind": "target", "sentence": 1, "start": 7.72, "end": 11.07},
+  {"kind": "en", "sentence": 1, "start": 11.664, "end": 13.415},
+  {"kind": "target", "sentence": 2, "start": 14.441, "end": 16.844},
+  {"kind": "en", "sentence": 2, "start": 17.547, "end": 19.199},
+  {"kind": "target", "sentence": 3, "start": 20.201, "end": 23.102},
+  {"kind": "en", "sentence": 3, "start": 23.909, "end": 25.605},
+  {"kind": "target", "sentence": 4, "start": 26.593, "end": 28.262},
+  {"kind": "en", "sentence": 4, "start": 28.896, "end": 29.699},
+  {"kind": "target", "sentence": 5, "start": 30.791, "end": 31.85},
+  {"kind": "en", "sentence": 5, "start": 32.601, "end": 33.781},
+  {"kind": "target", "sentence": 6, "start": 34.949, "end": 36.77},
+  {"kind": "en", "sentence": 6, "start": 37.379, "end": 38.741},
+  {"kind": "target", "sentence": 7, "start": 39.832, "end": 41.219},
+  {"kind": "en", "sentence": 7, "start": 41.952, "end": 42.922},
+  {"kind": "target", "sentence": 8, "start": 43.872, "end": 44.989},
+  {"kind": "en", "sentence": 8, "start": 45.811, "end": 46.582},
+  {"kind": "target", "sentence": 9, "start": 47.741, "end": 48.886},
+  {"kind": "en", "sentence": 9, "start": 49.537, "end": 50.123}
+ ]
+}

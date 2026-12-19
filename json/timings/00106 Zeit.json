@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 106,
+ "audio": "00106 Zeit.mp3",
+ "audio_sha256": "3a87fa1fe02b329af1d395142917741b824025feab51dfc95b27fb4d9433bd58",
+ "duration": 41.35,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.439},
+  {"kind": "target", "sentence": 0, "start": 2.051, "end": 3.393},
+  {"kind": "en", "sentence": 0, "start": 4.025, "end": 4.844},
+  {"kind": "target", "sentence": 1, "start": 5.823, "end": 7.072},
+  {"kind": "en", "sentence": 1, "start": 7.704, "end": 8.503},
+  {"kind": "target", "sentence": 2, "start": 9.512, "end": 10.77},
+  {"kind": "en", "sentence": 2, "start": 11.414, "end": 12.185},
+  {"kind": "target", "sentence": 3, "start": 13.206, "end": 14.112},
+  {"kind": "en", "sentence": 3, "start": 14.771, "end": 15.465},
+  {"kind": "target", "sentence": 4, "start": 16.407, "end": 17.591},
+  {"kind": "en", "sentence": 4, "start": 18.273, "end": 18.76},
+  {"kind": "target", "sentence": 5, "start": 19.933, "end": 21.556},
+  {"kind": "en", "sentence": 5, "start": 22.193, "end": 23.176},
+  {"kind": "target", "sentence": 6, "start": 24.241, "end": 25.707},
+  {"kind": "en", "sentence": 6, "start": 26.46, "end": 27.319},
+  {"kind": "target", "sentence": 7, "start": 28.398, "end": 30.29},
+  {"kind": "en", "sentence": 7, "start": 30.914, "end": 32.014},
+  {"kind": "target", "sentence": 8, "start": 33.09, "end": 34.026},
+  {"kind": "en", "sentence": 8, "start": 34.674, "end": 35.504},
+  {"kind": "target", "sentence": 9, "start": 36.511, "end": 38.329},
+  {"kind": "en", "sentence": 9, "start": 38.957, "end": 40.305}
+ ]
+}
