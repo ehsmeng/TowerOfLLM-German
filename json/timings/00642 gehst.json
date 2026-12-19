@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 642,
+ "audio": "00642 gehst.mp3",
+ "audio_sha256": "6a4912966083d7868059c6e0d67c9282c68e7117e0c11ef57e08d32396587945",
+ "duration": 43.79,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.439},
+  {"kind": "target", "sentence": 0, "start": 2.205, "end": 3.194},
+  {"kind": "en", "sentence": 0, "start": 3.864, "end": 4.715},
+  {"kind": "target", "sentence": 1, "start": 5.76, "end": 7.576},
+  {"kind": "en", "sentence": 1, "start": 8.152, "end": 9.265},
+  {"kind": "target", "sentence": 2, "start": 10.263, "end": 11.717},
+  {"kind": "en", "sentence": 2, "start": 12.252, "end": 13.223},
+  {"kind": "target", "sentence": 3, "start": 14.29, "end": 15.636},
+  {"kind": "en", "sentence": 3, "start": 16.353, "end": 17.693},
+  {"kind": "target", "sentence": 4, "start": 18.668, "end": 20.053},
+  {"kind": "en", "sentence": 4, "start": 20.66, "end": 21.693},
+  {"kind": "target", "sentence": 5, "start": 22.638, "end": 23.997},
+  {"kind": "en", "sentence": 5, "start": 24.537, "end": 25.558},
+  {"kind": "target", "sentence": 6, "start": 26.492, "end": 27.693},
+  {"kind": "en", "sentence": 6, "start": 28.297, "end": 29.392},
+  {"kind": "target", "sentence": 7, "start": 30.33, "end": 32.144},
+  {"kind": "en", "sentence": 7, "start": 32.806, "end": 34.126},
+  {"kind": "target", "sentence": 8, "start": 35.171, "end": 36.591},
+  {"kind": "en", "sentence": 8, "start": 37.287, "end": 38.621},
+  {"kind": "target", "sentence": 9, "start": 39.691, "end": 41.253},
+  {"kind": "en", "sentence": 9, "start": 41.8, "end": 42.819}
+ ]
+}

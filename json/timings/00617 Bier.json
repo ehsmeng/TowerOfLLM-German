@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 617,
+ "audio": "00617 Bier.mp3",
+ "audio_sha256": "3409a62877301f74b49a188bf22e56e4c0a66fda30ac010cea2585dcd8403c67",
+ "duration": 44.77,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.357},
+  {"kind": "target", "sentence": 0, "start": 1.93, "end": 3.081},
+  {"kind": "en", "sentence": 0, "start": 3.63, "end": 4.527},
+  {"kind": "target", "sentence": 1, "start": 5.451, "end": 6.737},
+  {"kind": "en", "sentence": 1, "start": 7.329, "end": 8.286},
+  {"kind": "target", "sentence": 2, "start": 9.3, "end": 11.271},
+  {"kind": "en", "sentence": 2, "start": 11.909, "end": 12.846},
+  {"kind": "target", "sentence": 3, "start": 13.894, "end": 15.179},
+  {"kind": "en", "sentence": 3, "start": 15.888, "end": 16.797},
+  {"kind": "target", "sentence": 4, "start": 17.73, "end": 18.975},
+  {"kind": "en", "sentence": 4, "start": 19.611, "end": 20.451},
+  {"kind": "target", "sentence": 5, "start": 21.47, "end": 23.73},
+  {"kind": "en", "sentence": 5, "start": 24.393, "end": 26.026},
+  {"kind": "target", "sentence": 6, "start": 27.092, "end": 28.102},
+  {"kind": "en", "sentence": 6, "start": 28.646, "end": 29.382},
+  {"kind": "target", "sentence": 7, "start": 30.365, "end": 31.809},
+  {"kind": "en", "sentence": 7, "start": 32.38, "end": 33.07},
+  {"kind": "target", "sentence": 8, "start": 34.059, "end": 35.837},
+  {"kind": "en", "sentence": 8, "start": 36.534, "end": 37.941},
+  {"kind": "target", "sentence": 9, "start": 38.949, "end": 41.807},
+  {"kind": "en", "sentence": 9, "start": 42.401, "end": 43.73}
+ ]
+}

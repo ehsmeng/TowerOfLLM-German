@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 647,
+ "audio": "00647 trägt.mp3",
+ "audio_sha256": "2a1cf1bdcb4f71be6d499d6dbcf6e79d76381fadf0817b6f36c6907aab70b3a4",
+ "duration": 34.35,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.486},
+  {"kind": "target", "sentence": 0, "start": 2.176, "end": 3.985},
+  {"kind": "en", "sentence": 0, "start": 4.595, "end": 5.605},
+  {"kind": "target", "sentence": 1, "start": 6.612, "end": 7.929},
+  {"kind": "en", "sentence": 1, "start": 8.658, "end": 9.894},
+  {"kind": "target", "sentence": 2, "start": 10.835, "end": 12.559},
+  {"kind": "en", "sentence": 2, "start": 13.132, "end": 14.189},
+  {"kind": "target", "sentence": 3, "start": 15.289, "end": 16.474},
+  {"kind": "en", "sentence": 3, "start": 17.117, "end": 18.327},
+  {"kind": "target", "sentence": 4, "start": 19.313, "end": 20.811},
+  {"kind": "en", "sentence": 4, "start": 21.525, "end": 22.562},
+  {"kind": "target", "sentence": 5, "start": 23.502, "end": 25.629},
+  {"kind": "en", "sentence": 5, "start": 26.212, "end": 28.297},
+  {"kind": "target", "sentence": 6, "start": 29.3, "end": 31.493},
+  {"kind": "en", "sentence": 6, "start": 32.072, "end": 33.263}
+ ]
+}

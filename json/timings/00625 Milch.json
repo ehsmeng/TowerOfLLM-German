@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 625,
+ "audio": "00625 Milch.mp3",
+ "audio_sha256": "160ab07aa2bbb51d001085c9c87bfa17ea952faeeed15a3749c31366a3993efa",
+ "duration": 46.75,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.529},
+  {"kind": "target", "sentence": 0, "start": 2.256, "end": 3.6},
+  {"kind": "en", "sentence": 0, "start": 4.34, "end": 5.422},
+  {"kind": "target", "sentence": 1, "start": 6.387, "end": 8.202},
+  {"kind": "en", "sentence": 1, "start": 8.882, "end": 9.689},
+  {"kind": "target", "sentence": 2, "start": 10.792, "end": 12.236},
+  {"kind": "en", "sentence": 2, "start": 12.82, "end": 13.69},
+  {"kind": "target", "sentence": 3, "start": 14.71, "end": 15.984},
+  {"kind": "en", "sentence": 3, "start": 16.726, "end": 17.603},
+  {"kind": "target", "sentence": 4, "start": 18.584, "end": 20.233},
+  {"kind": "en", "sentence": 4, "start": 20.99, "end": 22.096},
+  {"kind": "target", "sentence": 5, "start": 23.084, "end": 25.578},
+  {"kind": "en", "sentence": 5, "start": 26.205, "end": 27.443},
+  {"kind": "target", "sentence": 6, "start": 28.448, "end": 30.007},
+  {"kind": "en", "sentence": 6, "start": 30.787, "end": 31.931},
+  {"kind": "target", "sentence": 7, "start": 32.991, "end": 34.209},
+  {"kind": "en", "sentence": 7, "start": 34.828, "end": 35.883},
+  {"kind": "target", "sentence": 8, "start": 36.877, "end": 38.518},
+  {"kind": "en", "sentence": 8, "start": 39.287, "end": 40.462},
+  {"kind": "target", "sentence": 9, "start": 41.459, "end": 43.692},
+  {"kind": "en", "sentence": 9, "start": 44.417, "end": 45.767}
+ ]
+}

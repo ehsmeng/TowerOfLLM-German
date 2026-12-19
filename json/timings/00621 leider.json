@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 621,
+ "audio": "00621 leider.mp3",
+ "audio_sha256": "b050af7935c1cbcc84edb0da119202025c90a6c2ae7326eaf3c5c97096b062da",
+ "duration": 46.64,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.522},
+  {"kind": "target", "sentence": 0, "start": 2.141, "end": 3.961},
+  {"kind": "en", "sentence": 0, "start": 4.59, "end": 6.304},
+  {"kind": "target", "sentence": 1, "start": 7.262, "end": 8.889},
+  {"kind": "en", "sentence": 1, "start": 9.51, "end": 10.576},
+  {"kind": "target", "sentence": 2, "start": 11.62, "end": 12.957},
+  {"kind": "en", "sentence": 2, "start": 13.664, "end": 14.939},
+  {"kind": "target", "sentence": 3, "start": 15.941, "end": 17.744},
+  {"kind": "en", "sentence": 3, "start": 18.372, "end": 20.313},
+  {"kind": "target", "sentence": 4, "start": 21.306, "end": 22.049},
+  {"kind": "en", "sentence": 4, "start": 22.664, "end": 23.341},
+  {"kind": "target", "sentence": 5, "start": 24.404, "end": 25.114},
+  {"kind": "en", "sentence": 5, "start": 25.798, "end": 26.518},
+  {"kind": "target", "sentence": 6, "start": 27.559, "end": 28.662},
+  {"kind": "en", "sentence": 6, "start": 29.244, "end": 30.518},
+  {"kind": "target", "sentence": 7, "start": 31.546, "end": 33.624},
+  {"kind": "en", "sentence": 7, "start": 34.292, "end": 35.387},
+  {"kind": "target", "sentence": 8, "start": 36.419, "end": 38.325},
+  {"kind": "en", "sentence": 8, "start": 39.02, "end": 40.681},
+  {"kind": "target", "sentence": 9, "start": 41.772, "end": 43.489},
+  {"kind": "en", "sentence": 9, "start": 44.042, "end": 45.63}
+ ]
+}

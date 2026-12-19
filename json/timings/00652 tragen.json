@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 652,
+ "audio": "00652 tragen.mp3",
+ "audio_sha256": "06762a4a5ed9283191da9377cd3e6f170a43f09b7e4ac8df5546c842f3b8fb48",
+ "duration": 47.46,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.586},
+  {"kind": "target", "sentence": 0, "start": 2.264, "end": 3.517},
+  {"kind": "en", "sentence": 0, "start": 4.061, "end": 4.889},
+  {"kind": "target", "sentence": 1, "start": 5.979, "end": 8.565},
+  {"kind": "en", "sentence": 1, "start": 9.225, "end": 10.364},
+  {"kind": "target", "sentence": 2, "start": 11.321, "end": 13.613},
+  {"kind": "en", "sentence": 2, "start": 14.18, "end": 15.815},
+  {"kind": "target", "sentence": 3, "start": 16.766, "end": 19.93},
+  {"kind": "en", "sentence": 3, "start": 20.601, "end": 22.319},
+  {"kind": "target", "sentence": 4, "start": 23.451, "end": 25.119},
+  {"kind": "en", "sentence": 4, "start": 25.648, "end": 26.635},
+  {"kind": "target", "sentence": 5, "start": 27.627, "end": 29.871},
+  {"kind": "en", "sentence": 5, "start": 30.46, "end": 31.687},
+  {"kind": "target", "sentence": 6, "start": 32.612, "end": 34.899},
+  {"kind": "en", "sentence": 6, "start": 35.504, "end": 36.516},
+  {"kind": "target", "sentence": 7, "start": 37.47, "end": 39.753},
+  {"kind": "en", "sentence": 7, "start": 40.46, "end": 41.897},
+  {"kind": "target", "sentence": 8, "start": 42.822, "end": 44.284},
+  {"kind": "en", "sentence": 8, "start": 44.869, "end": 46.385}
+ ]
+}

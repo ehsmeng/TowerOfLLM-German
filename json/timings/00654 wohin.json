@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 654,
+ "audio": "00654 wohin.mp3",
+ "audio_sha256": "f43c033fab37a101e6dd5a547e4518f4ec7b60c43d67d94e5c4ec5b651d42b08",
+ "duration": 42.16,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.553},
+  {"kind": "target", "sentence": 0, "start": 2.228, "end": 3.255},
+  {"kind": "en", "sentence": 0, "start": 3.984, "end": 4.835},
+  {"kind": "target", "sentence": 1, "start": 5.888, "end": 7.271},
+  {"kind": "en", "sentence": 1, "start": 7.946, "end": 8.838},
+  {"kind": "target", "sentence": 2, "start": 9.887, "end": 10.911},
+  {"kind": "en", "sentence": 2, "start": 11.603, "end": 12.694},
+  {"kind": "target", "sentence": 3, "start": 13.762, "end": 15.504},
+  {"kind": "en", "sentence": 3, "start": 16.138, "end": 17.346},
+  {"kind": "target", "sentence": 4, "start": 18.281, "end": 20.642},
+  {"kind": "en", "sentence": 4, "start": 21.31, "end": 22.417},
+  {"kind": "target", "sentence": 5, "start": 23.381, "end": 25.634},
+  {"kind": "en", "sentence": 5, "start": 26.242, "end": 27.416},
+  {"kind": "target", "sentence": 6, "start": 28.365, "end": 30.325},
+  {"kind": "en", "sentence": 6, "start": 30.921, "end": 31.842},
+  {"kind": "target", "sentence": 7, "start": 32.871, "end": 34.78},
+  {"kind": "en", "sentence": 7, "start": 35.567, "end": 36.341},
+  {"kind": "target", "sentence": 8, "start": 37.386, "end": 39.293},
+  {"kind": "en", "sentence": 8, "start": 40.017, "end": 41.167}
+ ]
+}

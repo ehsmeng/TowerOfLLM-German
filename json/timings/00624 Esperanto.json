@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 624,
+ "audio": "00624 Esperanto.mp3",
+ "audio_sha256": "18a23cfb5d5191492a0d6972aa814014d44771e5f549cebb8f126715079850e6",
+ "duration": 57.29,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.878},
+  {"kind": "target", "sentence": 0, "start": 2.493, "end": 4.148},
+  {"kind": "en", "sentence": 0, "start": 4.716, "end": 6.101},
+  {"kind": "target", "sentence": 1, "start": 7.09, "end": 9.53},
+  {"kind": "en", "sentence": 1, "start": 10.154, "end": 12.167},
+  {"kind": "target", "sentence": 2, "start": 13.189, "end": 15.392},
+  {"kind": "en", "sentence": 2, "start": 16.005, "end": 17.691},
+  {"kind": "target", "sentence": 3, "start": 18.751, "end": 20.373},
+  {"kind": "en", "sentence": 3, "start": 20.897, "end": 22.517},
+  {"kind": "target", "sentence": 4, "start": 23.512, "end": 25.538},
+  {"kind": "en", "sentence": 4, "start": 26.112, "end": 27.743},
+  {"kind": "target", "sentence": 5, "start": 28.695, "end": 30.752},
+  {"kind": "en", "sentence": 5, "start": 31.354, "end": 33.236},
+  {"kind": "target", "sentence": 6, "start": 34.221, "end": 36.287},
+  {"kind": "en", "sentence": 6, "start": 36.924, "end": 37.978},
+  {"kind": "target", "sentence": 7, "start": 39.03, "end": 42.143},
+  {"kind": "en", "sentence": 7, "start": 42.803, "end": 44.92},
+  {"kind": "target", "sentence": 8, "start": 46.005, "end": 49.379},
+  {"kind": "en", "sentence": 8, "start": 49.909, "end": 51.951},
+  {"kind": "target", "sentence": 9, "start": 52.916, "end": 54.395},
+  {"kind": "en", "sentence": 9, "start": 54.931, "end": 56.364}
+ ]
+}
