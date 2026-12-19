@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 551,
+ "audio": "00551 Herz.mp3",
+ "audio_sha256": "1550151f81399a076fa44cdf21e215c39c4760389a11e65d2e6b536872be660d",
+ "duration": 53.65,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.513},
+  {"kind": "target", "sentence": 0, "start": 2.139, "end": 3.513},
+  {"kind": "en", "sentence": 0, "start": 4.13, "end": 4.93},
+  {"kind": "target", "sentence": 1, "start": 5.929, "end": 7.192},
+  {"kind": "en", "sentence": 1, "start": 7.795, "end": 8.689},
+  {"kind": "target", "sentence": 2, "start": 9.74, "end": 11.448},
+  {"kind": "en", "sentence": 2, "start": 12.048, "end": 13.538},
+  {"kind": "target", "sentence": 3, "start": 14.488, "end": 15.779},
+  {"kind": "en", "sentence": 3, "start": 16.495, "end": 17.566},
+  {"kind": "target", "sentence": 4, "start": 18.57, "end": 21.004},
+  {"kind": "en", "sentence": 4, "start": 21.641, "end": 23.127},
+  {"kind": "target", "sentence": 5, "start": 24.06, "end": 25.687},
+  {"kind": "en", "sentence": 5, "start": 26.247, "end": 27.222},
+  {"kind": "target", "sentence": 6, "start": 28.209, "end": 31.581},
+  {"kind": "en", "sentence": 6, "start": 32.153, "end": 33.865},
+  {"kind": "target", "sentence": 7, "start": 34.927, "end": 38.243},
+  {"kind": "en", "sentence": 7, "start": 38.927, "end": 41.282},
+  {"kind": "target", "sentence": 8, "start": 42.349, "end": 45.899},
+  {"kind": "en", "sentence": 8, "start": 46.603, "end": 48.676},
+  {"kind": "target", "sentence": 9, "start": 49.673, "end": 51.07},
+  {"kind": "en", "sentence": 9, "start": 51.671, "end": 52.596}
+ ]
+}

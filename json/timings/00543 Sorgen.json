@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 543,
+ "audio": "00543 Sorgen.mp3",
+ "audio_sha256": "8b19b63834d4584ed57fb74dc8606cb32357606afc52a2cf4c3b35e4f7ef42bc",
+ "duration": 48.29,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.551},
+  {"kind": "target", "sentence": 0, "start": 2.192, "end": 3.523},
+  {"kind": "en", "sentence": 0, "start": 4.247, "end": 4.852},
+  {"kind": "target", "sentence": 1, "start": 5.854, "end": 7.59},
+  {"kind": "en", "sentence": 1, "start": 8.294, "end": 9.25},
+  {"kind": "target", "sentence": 2, "start": 10.292, "end": 11.623},
+  {"kind": "en", "sentence": 2, "start": 12.329, "end": 12.927},
+  {"kind": "target", "sentence": 3, "start": 13.95, "end": 15.748},
+  {"kind": "en", "sentence": 3, "start": 16.476, "end": 17.035},
+  {"kind": "target", "sentence": 4, "start": 18.046, "end": 20.383},
+  {"kind": "en", "sentence": 4, "start": 21.132, "end": 22.532},
+  {"kind": "target", "sentence": 5, "start": 23.547, "end": 24.506},
+  {"kind": "en", "sentence": 5, "start": 25.214, "end": 26.396},
+  {"kind": "target", "sentence": 6, "start": 27.449, "end": 28.972},
+  {"kind": "en", "sentence": 6, "start": 29.735, "end": 30.667},
+  {"kind": "target", "sentence": 7, "start": 31.591, "end": 34.808},
+  {"kind": "en", "sentence": 7, "start": 35.54, "end": 36.951},
+  {"kind": "target", "sentence": 8, "start": 38.092, "end": 40.067},
+  {"kind": "en", "sentence": 8, "start": 40.711, "end": 41.516},
+  {"kind": "target", "sentence": 9, "start": 42.529, "end": 44.952},
+  {"kind": "en", "sentence": 9, "start": 45.742, "end": 47.237}
+ ]
+}

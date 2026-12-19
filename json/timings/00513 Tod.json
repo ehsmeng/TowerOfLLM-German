@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 513,
+ "audio": "00513 Tod.mp3",
+ "audio_sha256": "4bc2a4493e8cd9920e5d45e5982c44f47ecbd971dd3bbde115d655a61f94e5fc",
+ "duration": 44.01,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.397},
+  {"kind": "target", "sentence": 0, "start": 1.99, "end": 4.092},
+  {"kind": "en", "sentence": 0, "start": 4.781, "end": 5.871},
+  {"kind": "target", "sentence": 1, "start": 6.912, "end": 10.078},
+  {"kind": "en", "sentence": 1, "start": 10.605, "end": 13.046},
+  {"kind": "target", "sentence": 2, "start": 14.091, "end": 15.954},
+  {"kind": "en", "sentence": 2, "start": 16.612, "end": 17.94},
+  {"kind": "target", "sentence": 3, "start": 18.948, "end": 20.709},
+  {"kind": "en", "sentence": 3, "start": 21.328, "end": 22.699},
+  {"kind": "target", "sentence": 4, "start": 23.66, "end": 25.897},
+  {"kind": "en", "sentence": 4, "start": 26.597, "end": 27.86},
+  {"kind": "target", "sentence": 5, "start": 28.85, "end": 30.275},
+  {"kind": "en", "sentence": 5, "start": 30.91, "end": 32.008},
+  {"kind": "target", "sentence": 6, "start": 32.982, "end": 35.393},
+  {"kind": "en", "sentence": 6, "start": 36.037, "end": 37.542},
+  {"kind": "target", "sentence": 7, "start": 38.609, "end": 40.917},
+  {"kind": "en", "sentence": 7, "start": 41.569, "end": 42.927}
+ ]
+}

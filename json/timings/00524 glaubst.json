@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 524,
+ "audio": "00524 glaubst.mp3",
+ "audio_sha256": "9c365ade0149c0e16e2539ec3f49ccc8e8f68b3a34ea7999376a1defe49df249",
+ "duration": 44.58,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.539},
+  {"kind": "target", "sentence": 0, "start": 2.263, "end": 3.361},
+  {"kind": "en", "sentence": 0, "start": 4.06, "end": 4.898},
+  {"kind": "target", "sentence": 1, "start": 5.973, "end": 6.981},
+  {"kind": "en", "sentence": 1, "start": 7.64, "end": 8.882},
+  {"kind": "target", "sentence": 2, "start": 9.862, "end": 10.844},
+  {"kind": "en", "sentence": 2, "start": 11.463, "end": 12.167},
+  {"kind": "target", "sentence": 3, "start": 13.151, "end": 14.802},
+  {"kind": "en", "sentence": 3, "start": 15.422, "end": 16.26},
+  {"kind": "target", "sentence": 4, "start": 17.324, "end": 20.101},
+  {"kind": "en", "sentence": 4, "start": 20.779, "end": 22.646},
+  {"kind": "target", "sentence": 5, "start": 23.73, "end": 25.59},
+  {"kind": "en", "sentence": 5, "start": 26.229, "end": 27.067},
+  {"kind": "target", "sentence": 6, "start": 28.167, "end": 29.493},
+  {"kind": "en", "sentence": 6, "start": 30.124, "end": 30.939},
+  {"kind": "target", "sentence": 7, "start": 32.069, "end": 33.603},
+  {"kind": "en", "sentence": 7, "start": 34.202, "end": 34.921},
+  {"kind": "target", "sentence": 8, "start": 36.029, "end": 37.114},
+  {"kind": "en", "sentence": 8, "start": 37.822, "end": 38.906},
+  {"kind": "target", "sentence": 9, "start": 40.007, "end": 42.047},
+  {"kind": "en", "sentence": 9, "start": 42.604, "end": 43.468}
+ ]
+}

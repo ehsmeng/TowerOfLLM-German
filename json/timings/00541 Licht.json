@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 541,
+ "audio": "00541 Licht.mp3",
+ "audio_sha256": "ef44e6d11c0434f607e24306eb9a6b7a5eee4110256962488086c70630bcd8c4",
+ "duration": 48.91,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.443},
+  {"kind": "target", "sentence": 0, "start": 1.99, "end": 3.329},
+  {"kind": "en", "sentence": 0, "start": 3.949, "end": 4.88},
+  {"kind": "target", "sentence": 1, "start": 5.888, "end": 7.245},
+  {"kind": "en", "sentence": 1, "start": 7.891, "end": 8.812},
+  {"kind": "target", "sentence": 2, "start": 9.849, "end": 11.104},
+  {"kind": "en", "sentence": 2, "start": 11.775, "end": 12.521},
+  {"kind": "target", "sentence": 3, "start": 13.572, "end": 15.631},
+  {"kind": "en", "sentence": 3, "start": 16.352, "end": 17.475},
+  {"kind": "target", "sentence": 4, "start": 18.566, "end": 20.191},
+  {"kind": "en", "sentence": 4, "start": 20.88, "end": 22.064},
+  {"kind": "target", "sentence": 5, "start": 23.018, "end": 24.59},
+  {"kind": "en", "sentence": 5, "start": 25.197, "end": 26.291},
+  {"kind": "target", "sentence": 6, "start": 27.353, "end": 29.652},
+  {"kind": "en", "sentence": 6, "start": 30.378, "end": 31.758},
+  {"kind": "target", "sentence": 7, "start": 32.831, "end": 35.727},
+  {"kind": "en", "sentence": 7, "start": 36.331, "end": 38.316},
+  {"kind": "target", "sentence": 8, "start": 39.291, "end": 41.312},
+  {"kind": "en", "sentence": 8, "start": 41.972, "end": 43.135},
+  {"kind": "target", "sentence": 9, "start": 44.188, "end": 45.945},
+  {"kind": "en", "sentence": 9, "start": 46.593, "end": 47.855}
+ ]
+}

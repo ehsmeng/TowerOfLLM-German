@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 527,
+ "audio": "00527 endlich.mp3",
+ "audio_sha256": "64cbf7457c889cbf829fb35dbc65c58874915dab09495a639cd54aa513a95f1f",
+ "duration": 46.53,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.588},
+  {"kind": "target", "sentence": 0, "start": 2.257, "end": 3.46},
+  {"kind": "en", "sentence": 0, "start": 4.121, "end": 5.012},
+  {"kind": "target", "sentence": 1, "start": 6.14, "end": 7.799},
+  {"kind": "en", "sentence": 1, "start": 8.362, "end": 9.436},
+  {"kind": "target", "sentence": 2, "start": 10.46, "end": 12.443},
+  {"kind": "en", "sentence": 2, "start": 13.099, "end": 14.477},
+  {"kind": "target", "sentence": 3, "start": 15.48, "end": 17.559},
+  {"kind": "en", "sentence": 3, "start": 18.21, "end": 19.419},
+  {"kind": "target", "sentence": 4, "start": 20.42, "end": 22.927},
+  {"kind": "en", "sentence": 4, "start": 23.463, "end": 24.72},
+  {"kind": "target", "sentence": 5, "start": 25.738, "end": 26.34},
+  {"kind": "en", "sentence": 5, "start": 27.112, "end": 27.766},
+  {"kind": "target", "sentence": 6, "start": 28.701, "end": 30.017},
+  {"kind": "en", "sentence": 6, "start": 30.561, "end": 32.047},
+  {"kind": "target", "sentence": 7, "start": 33.124, "end": 34.965},
+  {"kind": "en", "sentence": 7, "start": 35.601, "end": 37.128},
+  {"kind": "target", "sentence": 8, "start": 38.063, "end": 39.961},
+  {"kind": "en", "sentence": 8, "start": 40.71, "end": 41.817},
+  {"kind": "target", "sentence": 9, "start": 42.774, "end": 44.116},
+  {"kind": "en", "sentence": 9, "start": 44.757, "end": 45.552}
+ ]
+}

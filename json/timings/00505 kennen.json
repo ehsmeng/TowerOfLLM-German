@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 505,
+ "audio": "00505 kennen.mp3",
+ "audio_sha256": "293ad84b2beea388e24e809d5da04c0d523047ce349ae913ac0e64c171cb28eb",
+ "duration": 44.41,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.471},
+  {"kind": "target", "sentence": 0, "start": 2.017, "end": 3.078},
+  {"kind": "en", "sentence": 0, "start": 3.61, "end": 4.264},
+  {"kind": "target", "sentence": 1, "start": 5.198, "end": 6.744},
+  {"kind": "en", "sentence": 1, "start": 7.43, "end": 8.912},
+  {"kind": "target", "sentence": 2, "start": 9.957, "end": 10.892},
+  {"kind": "en", "sentence": 2, "start": 11.494, "end": 12.298},
+  {"kind": "target", "sentence": 3, "start": 13.399, "end": 14.652},
+  {"kind": "en", "sentence": 3, "start": 15.323, "end": 16.23},
+  {"kind": "target", "sentence": 4, "start": 17.253, "end": 18.218},
+  {"kind": "en", "sentence": 4, "start": 18.881, "end": 19.685},
+  {"kind": "target", "sentence": 5, "start": 20.797, "end": 22.763},
+  {"kind": "en", "sentence": 5, "start": 23.585, "end": 25.048},
+  {"kind": "target", "sentence": 6, "start": 25.977, "end": 27.018},
+  {"kind": "en", "sentence": 6, "start": 27.652, "end": 28.452},
+  {"kind": "target", "sentence": 7, "start": 29.56, "end": 30.872},
+  {"kind": "en", "sentence": 7, "start": 31.408, "end": 32.453},
+  {"kind": "target", "sentence": 8, "start": 33.58, "end": 35.547},
+  {"kind": "en", "sentence": 8, "start": 36.185, "end": 37.422},
+  {"kind": "target", "sentence": 9, "start": 38.379, "end": 40.861},
+  {"kind": "en", "sentence": 9, "start": 41.509, "end": 43.386}
+ ]
+}

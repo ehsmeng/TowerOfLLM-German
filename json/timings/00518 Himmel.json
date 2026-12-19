@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 518,
+ "audio": "00518 Himmel.mp3",
+ "audio_sha256": "d2520822a5e6957c90250053ab3723d61a714030580b47c59dcded74c044ce11",
+ "duration": 37.48,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.359},
+  {"kind": "target", "sentence": 0, "start": 2.157, "end": 4.104},
+  {"kind": "en", "sentence": 0, "start": 4.756, "end": 6.313},
+  {"kind": "target", "sentence": 1, "start": 7.327, "end": 9.541},
+  {"kind": "en", "sentence": 1, "start": 10.244, "end": 11.807},
+  {"kind": "target", "sentence": 2, "start": 12.883, "end": 14.697},
+  {"kind": "en", "sentence": 2, "start": 15.479, "end": 17.535},
+  {"kind": "target", "sentence": 3, "start": 18.586, "end": 20.706},
+  {"kind": "en", "sentence": 3, "start": 21.463, "end": 22.585},
+  {"kind": "target", "sentence": 4, "start": 23.731, "end": 25.254},
+  {"kind": "en", "sentence": 4, "start": 25.96, "end": 26.861},
+  {"kind": "target", "sentence": 5, "start": 27.839, "end": 30.949},
+  {"kind": "en", "sentence": 5, "start": 31.539, "end": 33.115},
+  {"kind": "target", "sentence": 6, "start": 34.139, "end": 35.107},
+  {"kind": "en", "sentence": 6, "start": 35.858, "end": 36.577}
+ ]
+}

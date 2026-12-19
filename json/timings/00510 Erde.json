@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 510,
+ "audio": "00510 Erde.mp3",
+ "audio_sha256": "bc21d41bc4902414e7328486aefe5b6a253c06ea9c14226dfc53c140361a8351",
+ "duration": 42.57,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.452},
+  {"kind": "target", "sentence": 0, "start": 2.013, "end": 3.422},
+  {"kind": "en", "sentence": 0, "start": 4.071, "end": 5.263},
+  {"kind": "target", "sentence": 1, "start": 6.241, "end": 7.897},
+  {"kind": "en", "sentence": 1, "start": 8.609, "end": 9.787},
+  {"kind": "target", "sentence": 2, "start": 10.792, "end": 12.942},
+  {"kind": "en", "sentence": 2, "start": 13.653, "end": 14.887},
+  {"kind": "target", "sentence": 3, "start": 15.909, "end": 18.083},
+  {"kind": "en", "sentence": 3, "start": 18.807, "end": 20.053},
+  {"kind": "target", "sentence": 4, "start": 21.04, "end": 22.872},
+  {"kind": "en", "sentence": 4, "start": 23.527, "end": 24.979},
+  {"kind": "target", "sentence": 5, "start": 26.021, "end": 27.855},
+  {"kind": "en", "sentence": 5, "start": 28.551, "end": 29.87},
+  {"kind": "target", "sentence": 6, "start": 30.91, "end": 33.809},
+  {"kind": "en", "sentence": 6, "start": 34.422, "end": 36.03},
+  {"kind": "target", "sentence": 7, "start": 37.009, "end": 38.983},
+  {"kind": "en", "sentence": 7, "start": 39.686, "end": 41.56}
+ ]
+}

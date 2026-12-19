@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 547,
+ "audio": "00547 schwimmen.mp3",
+ "audio_sha256": "e7b88931d518e53e59946c2a9178d3d405dbd1b4ab64e36a2cbd1854fb966b87",
+ "duration": 46.2,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.517},
+  {"kind": "target", "sentence": 0, "start": 2.187, "end": 3.295},
+  {"kind": "en", "sentence": 0, "start": 3.927, "end": 4.561},
+  {"kind": "target", "sentence": 1, "start": 5.562, "end": 6.948},
+  {"kind": "en", "sentence": 1, "start": 7.569, "end": 8.592},
+  {"kind": "target", "sentence": 2, "start": 9.568, "end": 10.981},
+  {"kind": "en", "sentence": 2, "start": 11.619, "end": 12.39},
+  {"kind": "target", "sentence": 3, "start": 13.402, "end": 14.701},
+  {"kind": "en", "sentence": 3, "start": 15.389, "end": 16.195},
+  {"kind": "target", "sentence": 4, "start": 17.137, "end": 18.858},
+  {"kind": "en", "sentence": 4, "start": 19.522, "end": 20.592},
+  {"kind": "target", "sentence": 5, "start": 21.73, "end": 23.36},
+  {"kind": "en", "sentence": 5, "start": 23.944, "end": 25.009},
+  {"kind": "target", "sentence": 6, "start": 26.016, "end": 28.072},
+  {"kind": "en", "sentence": 6, "start": 28.739, "end": 29.955},
+  {"kind": "target", "sentence": 7, "start": 30.931, "end": 32.314},
+  {"kind": "en", "sentence": 7, "start": 33.042, "end": 34.255},
+  {"kind": "target", "sentence": 8, "start": 35.349, "end": 37.348},
+  {"kind": "en", "sentence": 8, "start": 38.043, "end": 39.668},
+  {"kind": "target", "sentence": 9, "start": 40.739, "end": 42.936},
+  {"kind": "en", "sentence": 9, "start": 43.557, "end": 45.262}
+ ]
+}

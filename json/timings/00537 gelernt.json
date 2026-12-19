@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 537,
+ "audio": "00537 gelernt.mp3",
+ "audio_sha256": "c292523d9e2b5e0bad427eb42683575b065524e65114f80dc3769c71f1f8ee04",
+ "duration": 49.62,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.416},
+  {"kind": "target", "sentence": 0, "start": 1.94, "end": 3.338},
+  {"kind": "en", "sentence": 0, "start": 3.93, "end": 4.665},
+  {"kind": "target", "sentence": 1, "start": 5.786, "end": 7.839},
+  {"kind": "en", "sentence": 1, "start": 8.461, "end": 9.832},
+  {"kind": "target", "sentence": 2, "start": 10.898, "end": 13.52},
+  {"kind": "en", "sentence": 2, "start": 14.136, "end": 15.554},
+  {"kind": "target", "sentence": 3, "start": 16.509, "end": 18.158},
+  {"kind": "en", "sentence": 3, "start": 18.843, "end": 20.015},
+  {"kind": "target", "sentence": 4, "start": 20.978, "end": 22.741},
+  {"kind": "en", "sentence": 4, "start": 23.393, "end": 24.326},
+  {"kind": "target", "sentence": 5, "start": 25.38, "end": 27.799},
+  {"kind": "en", "sentence": 5, "start": 28.425, "end": 30.127},
+  {"kind": "target", "sentence": 6, "start": 31.059, "end": 33.162},
+  {"kind": "en", "sentence": 6, "start": 33.811, "end": 35.008},
+  {"kind": "target", "sentence": 7, "start": 36.052, "end": 37.315},
+  {"kind": "en", "sentence": 7, "start": 38.019, "end": 38.807},
+  {"kind": "target", "sentence": 8, "start": 39.761, "end": 41.735},
+  {"kind": "en", "sentence": 8, "start": 42.33, "end": 43.439},
+  {"kind": "target", "sentence": 9, "start": 44.421, "end": 46.445},
+  {"kind": "en", "sentence": 9, "start": 47.119, "end": 48.638}
+ ]
+}
