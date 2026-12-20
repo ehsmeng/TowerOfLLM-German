@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 663,
+ "audio": "00663 geh.mp3",
+ "audio_sha256": "cf657bad8197aed5059f6c8faae42e360b16f994c1a2521614004d803dd4b987",
+ "duration": 38.3,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.034, "end": 0.324},
+  {"kind": "target", "sentence": 0, "start": 1.913, "end": 2.701},
+  {"kind": "en", "sentence": 0, "start": 3.324, "end": 3.926},
+  {"kind": "target", "sentence": 1, "start": 4.87, "end": 5.404},
+  {"kind": "en", "sentence": 1, "start": 6.108, "end": 6.757},
+  {"kind": "target", "sentence": 2, "start": 7.748, "end": 9.851},
+  {"kind": "en", "sentence": 2, "start": 10.534, "end": 11.777},
+  {"kind": "target", "sentence": 3, "start": 12.824, "end": 13.722},
+  {"kind": "en", "sentence": 3, "start": 14.359, "end": 15.376},
+  {"kind": "target", "sentence": 4, "start": 16.376, "end": 17.556},
+  {"kind": "en", "sentence": 4, "start": 18.271, "end": 19.525},
+  {"kind": "target", "sentence": 5, "start": 20.496, "end": 22.408},
+  {"kind": "en", "sentence": 5, "start": 23.148, "end": 24.241},
+  {"kind": "target", "sentence": 6, "start": 25.19, "end": 27.127},
+  {"kind": "en", "sentence": 6, "start": 27.851, "end": 29.035},
+  {"kind": "target", "sentence": 7, "start": 30.121, "end": 31.26},
+  {"kind": "en", "sentence": 7, "start": 31.912, "end": 32.735},
+  {"kind": "target", "sentence": 8, "start": 33.848, "end": 35.539},
+  {"kind": "en", "sentence": 8, "start": 36.163, "end": 37.321}
+ ]
+}

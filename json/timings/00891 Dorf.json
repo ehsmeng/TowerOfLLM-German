@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 891,
+ "audio": "00891 Dorf.mp3",
+ "audio_sha256": "b1877d5ea3c3f0c1fac55086e780e2f489896ad1fb6fde1546432b2f2d74725e",
+ "duration": 49.98,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.021, "end": 0.385},
+  {"kind": "target", "sentence": 0, "start": 2.041, "end": 4.015},
+  {"kind": "en", "sentence": 0, "start": 4.82, "end": 5.981},
+  {"kind": "target", "sentence": 1, "start": 6.928, "end": 8.802},
+  {"kind": "en", "sentence": 1, "start": 9.364, "end": 10.543},
+  {"kind": "target", "sentence": 2, "start": 11.551, "end": 13.116},
+  {"kind": "en", "sentence": 2, "start": 13.926, "end": 14.861},
+  {"kind": "target", "sentence": 3, "start": 15.799, "end": 17.657},
+  {"kind": "en", "sentence": 3, "start": 18.448, "end": 19.654},
+  {"kind": "target", "sentence": 4, "start": 20.619, "end": 23.164},
+  {"kind": "en", "sentence": 4, "start": 23.82, "end": 25.201},
+  {"kind": "target", "sentence": 5, "start": 26.318, "end": 28.064},
+  {"kind": "en", "sentence": 5, "start": 28.696, "end": 29.763},
+  {"kind": "target", "sentence": 6, "start": 30.821, "end": 32.48},
+  {"kind": "en", "sentence": 6, "start": 33.302, "end": 34.754},
+  {"kind": "target", "sentence": 7, "start": 35.68, "end": 37.614},
+  {"kind": "en", "sentence": 7, "start": 38.317, "end": 39.437},
+  {"kind": "target", "sentence": 8, "start": 40.382, "end": 41.516},
+  {"kind": "en", "sentence": 8, "start": 42.342, "end": 43.416},
+  {"kind": "target", "sentence": 9, "start": 44.424, "end": 46.739},
+  {"kind": "en", "sentence": 9, "start": 47.367, "end": 48.947}
+ ]
+}

@@ -37,6 +37,7 @@ Every word has a five-digit learning-order number and keeps it everywhere:
 first 1000 german words.pdf   the book
 audio/00001 ich.mp3           word 1, audio
 json/entries/00001 ich.json   word 1, text: meanings, sentences, translations, notes
+json/timings/00001 ich.json   word 1, when each line of its mp3 starts and ends (for apps)
 audio/00002 bin.mp3
 json/entries/00002 bin.json
 ...

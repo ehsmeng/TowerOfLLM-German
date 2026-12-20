@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "de",
+ "order": 879,
+ "audio": "00879 Dank.mp3",
+ "audio_sha256": "3369cb6453418a821a594e64c4bff3a231d87662162cc079f8d693ccad300237",
+ "duration": 44.49,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.036, "end": 0.348},
+  {"kind": "target", "sentence": 0, "start": 1.951, "end": 2.698},
+  {"kind": "en", "sentence": 0, "start": 3.271, "end": 4.393},
+  {"kind": "target", "sentence": 1, "start": 5.344, "end": 6.719},
+  {"kind": "en", "sentence": 1, "start": 7.383, "end": 8.161},
+  {"kind": "target", "sentence": 2, "start": 9.182, "end": 10.822},
+  {"kind": "en", "sentence": 2, "start": 11.426, "end": 12.688},
+  {"kind": "target", "sentence": 3, "start": 13.76, "end": 15.664},
+  {"kind": "en", "sentence": 3, "start": 16.278, "end": 17.393},
+  {"kind": "target", "sentence": 4, "start": 18.379, "end": 20.441},
+  {"kind": "en", "sentence": 4, "start": 21.136, "end": 22.34},
+  {"kind": "target", "sentence": 5, "start": 23.371, "end": 24.84},
+  {"kind": "en", "sentence": 5, "start": 25.43, "end": 26.136},
+  {"kind": "target", "sentence": 6, "start": 27.271, "end": 28.088},
+  {"kind": "en", "sentence": 6, "start": 28.764, "end": 29.483},
+  {"kind": "target", "sentence": 7, "start": 30.43, "end": 32.175},
+  {"kind": "en", "sentence": 7, "start": 32.822, "end": 33.784},
+  {"kind": "target", "sentence": 8, "start": 34.769, "end": 37.0},
+  {"kind": "en", "sentence": 8, "start": 37.722, "end": 38.955},
+  {"kind": "target", "sentence": 9, "start": 39.924, "end": 41.769},
+  {"kind": "en", "sentence": 9, "start": 42.352, "end": 43.452}
+ ]
+}
