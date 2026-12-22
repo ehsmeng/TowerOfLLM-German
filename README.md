@@ -88,7 +88,10 @@ for how to send it. Readers who sent sentences are listed in
 - **Word frequencies** are derived from German sentences in the
   [Tatoeba](https://tatoeba.org) collection, licensed under
   [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Only word
-  counts were used; every course sentence is newly written.
+  counts were used.
+  The course sentences were written by an LLM (Claude). Some, especially short
+  ones, may coincide with sentences that already exist, in Tatoeba or
+  elsewhere.
 - **Audio voice:** synthetic speech made with
   [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox); the
   German voice is based on a clip made with the
