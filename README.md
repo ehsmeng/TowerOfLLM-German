@@ -5,8 +5,11 @@ order, each with short example sentences, English translations, grammar notes
 and an audio file. Every sentence uses only words you have already met (an
 "n+1" course), so you can read and listen from the first page.
 
-- **Book:** [`first 1000 german words.pdf`](first%201000%20german%20words.pdf)
-  — the whole course as one printable PDF, with a verb appendix.
+- **Books:** the course as four printable PDFs of 250 words each, all with a
+  verb appendix: [words 1–250](first%20250%20german%20words.pdf),
+  [words 251–500](german%20words%20251-500.pdf),
+  [words 501–750](german%20words%20501-750.pdf),
+  [words 751–1,000](german%20words%20751-1000.pdf).
 - **Audio:** [`audio/`](audio) — one mp3 per word: the word, then each example
   sentence in German followed by its English translation.
 - **Data:** [`json/`](json) — the same content as structured JSON, for apps,
@@ -34,7 +37,10 @@ hub repo, [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
 Every word has a five-digit learning-order number and keeps it everywhere:
 
 ```
-first 1000 german words.pdf   the book
+first 250 german words.pdf    book 1, words 1–250
+german words 251-500.pdf      book 2, words 251–500
+german words 501-750.pdf      book 3, words 501–750
+german words 751-1000.pdf     book 4, words 751–1,000
 audio/00001 ich.mp3           word 1, audio
 json/entries/00001 ich.json   word 1, text: meanings, sentences, translations, notes
 json/timings/00001 ich.json   word 1, when each line of its mp3 starts and ends (for apps)
@@ -70,7 +76,7 @@ for how to send it. Readers who sent sentences are listed in
 
 ## Licence and credits
 
-- **Course content** (the PDF, audio and JSON in this repo) is licensed under
+- **Course content** (the PDFs, audio and JSON in this repo) is licensed under
   [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/);
   full text in [LICENSE](LICENSE).
   You may share and adapt it, also commercially, as long as you give credit,
