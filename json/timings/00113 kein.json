@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 113,
  "audio": "00113 kein.mp3",
@@ -7,10 +7,10 @@
  "duration": 11.06,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.48},
-  {"kind": "target", "sentence": 0, "start": 2.182, "end": 3.775},
-  {"kind": "en", "sentence": 0, "start": 4.384, "end": 5.373},
-  {"kind": "target", "sentence": 1, "start": 6.348, "end": 8.202},
-  {"kind": "en", "sentence": 1, "start": 8.801, "end": 10.067}
+  {"kind": "head", "start": 0.0, "end": 0.48, "text": "kein"},
+  {"kind": "target", "sentence": 0, "start": 2.182, "end": 3.775, "text": "München ist kein Berlin."},
+  {"kind": "en", "sentence": 0, "start": 4.384, "end": 5.373, "text": "Munich is no Berlin."},
+  {"kind": "target", "sentence": 1, "start": 6.348, "end": 8.202, "text": "Das hier ist ja kein Paris."},
+  {"kind": "en", "sentence": 1, "start": 8.801, "end": 10.067, "text": "This isn't Paris, you know."}
  ]
 }

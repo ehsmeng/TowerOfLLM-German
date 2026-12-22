@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 647,
  "audio": "00647 trägt.mp3",
@@ -7,20 +7,20 @@
  "duration": 34.35,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.486},
-  {"kind": "target", "sentence": 0, "start": 2.176, "end": 3.985},
-  {"kind": "en", "sentence": 0, "start": 4.595, "end": 5.605},
-  {"kind": "target", "sentence": 1, "start": 6.612, "end": 7.929},
-  {"kind": "en", "sentence": 1, "start": 8.658, "end": 9.894},
-  {"kind": "target", "sentence": 2, "start": 10.835, "end": 12.559},
-  {"kind": "en", "sentence": 2, "start": 13.132, "end": 14.189},
-  {"kind": "target", "sentence": 3, "start": 15.289, "end": 16.474},
-  {"kind": "en", "sentence": 3, "start": 17.117, "end": 18.327},
-  {"kind": "target", "sentence": 4, "start": 19.313, "end": 20.811},
-  {"kind": "en", "sentence": 4, "start": 21.525, "end": 22.562},
-  {"kind": "target", "sentence": 5, "start": 23.502, "end": 25.629},
-  {"kind": "en", "sentence": 5, "start": 26.212, "end": 28.297},
-  {"kind": "target", "sentence": 6, "start": 29.3, "end": 31.493},
-  {"kind": "en", "sentence": 6, "start": 32.072, "end": 33.263}
+  {"kind": "head", "start": 0.0, "end": 0.486, "text": "trägt"},
+  {"kind": "target", "sentence": 0, "start": 2.176, "end": 3.985, "text": "Sie trägt schöne Schuhe."},
+  {"kind": "en", "sentence": 0, "start": 4.595, "end": 5.605, "text": "She's wearing nice shoes."},
+  {"kind": "target", "sentence": 1, "start": 6.612, "end": 7.929, "text": "Er trägt nie Schuhe."},
+  {"kind": "en", "sentence": 1, "start": 8.658, "end": 9.894, "text": "He never wears shoes."},
+  {"kind": "target", "sentence": 2, "start": 10.835, "end": 12.559, "text": "Was trägt sie heute Abend?"},
+  {"kind": "en", "sentence": 2, "start": 13.132, "end": 14.189, "text": "What is she wearing tonight?"},
+  {"kind": "target", "sentence": 3, "start": 15.289, "end": 16.474, "text": "Er trägt das Kind."},
+  {"kind": "en", "sentence": 3, "start": 17.117, "end": 18.327, "text": "He's carrying the child."},
+  {"kind": "target", "sentence": 4, "start": 19.313, "end": 20.811, "text": "Wer trägt die Bücher?"},
+  {"kind": "en", "sentence": 4, "start": 21.525, "end": 22.562, "text": "Who's carrying the books?"},
+  {"kind": "target", "sentence": 5, "start": 23.502, "end": 25.629, "text": "Hans trägt den Tisch ins Haus."},
+  {"kind": "en", "sentence": 5, "start": 26.212, "end": 28.297, "text": "Hans carries the table into the house."},
+  {"kind": "target", "sentence": 6, "start": 29.3, "end": 31.493, "text": "Sie trägt ihre Tochter nach Hause."},
+  {"kind": "en", "sentence": 6, "start": 32.072, "end": 33.263, "text": "She carries her daughter home."}
  ]
 }

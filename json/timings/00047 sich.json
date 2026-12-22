@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 47,
  "audio": "00047 sich.mp3",
@@ -7,14 +7,14 @@
  "duration": 21.53,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.376},
-  {"kind": "target", "sentence": 0, "start": 1.959, "end": 3.213},
-  {"kind": "en", "sentence": 0, "start": 3.806, "end": 4.956},
-  {"kind": "target", "sentence": 1, "start": 5.897, "end": 7.157},
-  {"kind": "en", "sentence": 1, "start": 7.785, "end": 8.764},
-  {"kind": "target", "sentence": 2, "start": 9.889, "end": 12.161},
-  {"kind": "en", "sentence": 2, "start": 12.809, "end": 14.774},
-  {"kind": "target", "sentence": 3, "start": 15.815, "end": 18.23},
-  {"kind": "en", "sentence": 3, "start": 18.909, "end": 20.48}
+  {"kind": "head", "start": 0.0, "end": 0.376, "text": "sich"},
+  {"kind": "target", "sentence": 0, "start": 1.959, "end": 3.213, "text": "Das hat es in sich!"},
+  {"kind": "en", "sentence": 0, "start": 3.806, "end": 4.956, "text": "That's tougher than it looks!"},
+  {"kind": "target", "sentence": 1, "start": 5.897, "end": 7.157, "text": "Der hat es in sich!"},
+  {"kind": "en", "sentence": 1, "start": 7.785, "end": 8.764, "text": "That one's a tough one!"},
+  {"kind": "target", "sentence": 2, "start": 9.889, "end": 12.161, "text": "Elsa und Nico kennen sich gut."},
+  {"kind": "en", "sentence": 2, "start": 12.809, "end": 14.774, "text": "Elsa and Nico know each other well."},
+  {"kind": "target", "sentence": 3, "start": 15.815, "end": 18.23, "text": "Tom und Erik sehen sich heute nicht."},
+  {"kind": "en", "sentence": 3, "start": 18.909, "end": 20.48, "text": "Tom and Erik aren't seeing each other today."}
  ]
 }

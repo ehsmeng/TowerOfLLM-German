@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 86,
  "audio": "00086 zum.mp3",
@@ -7,18 +7,18 @@
  "duration": 27.78,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.376},
-  {"kind": "target", "sentence": 0, "start": 1.978, "end": 3.277},
-  {"kind": "en", "sentence": 0, "start": 4.085, "end": 5.181},
-  {"kind": "target", "sentence": 1, "start": 6.224, "end": 7.611},
-  {"kind": "en", "sentence": 1, "start": 8.248, "end": 9.242},
-  {"kind": "target", "sentence": 2, "start": 10.281, "end": 11.696},
-  {"kind": "en", "sentence": 2, "start": 12.364, "end": 13.239},
-  {"kind": "target", "sentence": 3, "start": 14.187, "end": 16.109},
-  {"kind": "en", "sentence": 3, "start": 16.768, "end": 17.843},
-  {"kind": "target", "sentence": 4, "start": 18.829, "end": 20.213},
-  {"kind": "en", "sentence": 4, "start": 20.928, "end": 21.845},
-  {"kind": "target", "sentence": 5, "start": 22.86, "end": 24.923},
-  {"kind": "en", "sentence": 5, "start": 25.485, "end": 26.716}
+  {"kind": "head", "start": 0.0, "end": 0.376, "text": "zum"},
+  {"kind": "target", "sentence": 0, "start": 1.978, "end": 3.277, "text": "Er muss zum Arzt."},
+  {"kind": "en", "sentence": 0, "start": 4.085, "end": 5.181, "text": "He has to go to the doctor."},
+  {"kind": "target", "sentence": 1, "start": 6.224, "end": 7.611, "text": "Wir gehen zum Auto."},
+  {"kind": "en", "sentence": 1, "start": 8.248, "end": 9.242, "text": "We're going to the car."},
+  {"kind": "target", "sentence": 2, "start": 10.281, "end": 11.696, "text": "Das ist nicht zum Essen."},
+  {"kind": "en", "sentence": 2, "start": 12.364, "end": 13.239, "text": "That's not for eating."},
+  {"kind": "target", "sentence": 3, "start": 14.187, "end": 16.109, "text": "Ich habe keine Zeit zum Essen."},
+  {"kind": "en", "sentence": 3, "start": 16.768, "end": 17.843, "text": "I have no time to eat."},
+  {"kind": "target", "sentence": 4, "start": 18.829, "end": 20.213, "text": "Zum Glück ist er hier."},
+  {"kind": "en", "sentence": 4, "start": 20.928, "end": 21.845, "text": "Luckily, he's here."},
+  {"kind": "target", "sentence": 5, "start": 22.86, "end": 24.923, "text": "Ich bin zum ersten Mal in Berlin."},
+  {"kind": "en", "sentence": 5, "start": 25.485, "end": 26.716, "text": "I'm in Berlin for the first time."}
  ]
 }

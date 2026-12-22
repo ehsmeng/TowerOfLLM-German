@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 327,
  "audio": "00327 zwischen.mp3",
@@ -7,20 +7,20 @@
  "duration": 41.2,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.575},
-  {"kind": "target", "sentence": 0, "start": 2.171, "end": 4.074},
-  {"kind": "en", "sentence": 0, "start": 4.72, "end": 5.88},
-  {"kind": "target", "sentence": 1, "start": 6.981, "end": 8.886},
-  {"kind": "en", "sentence": 1, "start": 9.563, "end": 10.874},
-  {"kind": "target", "sentence": 2, "start": 11.879, "end": 14.846},
-  {"kind": "en", "sentence": 2, "start": 15.56, "end": 17.18},
-  {"kind": "target", "sentence": 3, "start": 18.157, "end": 20.409},
-  {"kind": "en", "sentence": 3, "start": 21.022, "end": 22.334},
-  {"kind": "target", "sentence": 4, "start": 23.407, "end": 26.292},
-  {"kind": "en", "sentence": 4, "start": 26.844, "end": 28.55},
-  {"kind": "target", "sentence": 5, "start": 29.541, "end": 31.88},
-  {"kind": "en", "sentence": 5, "start": 32.547, "end": 34.238},
-  {"kind": "target", "sentence": 6, "start": 35.176, "end": 37.939},
-  {"kind": "en", "sentence": 6, "start": 38.51, "end": 40.202}
+  {"kind": "head", "start": 0.0, "end": 0.575, "text": "zwischen"},
+  {"kind": "target", "sentence": 0, "start": 2.171, "end": 4.074, "text": "Zwischen uns ist alles gut."},
+  {"kind": "en", "sentence": 0, "start": 4.72, "end": 5.88, "text": "Everything is fine between us."},
+  {"kind": "target", "sentence": 1, "start": 6.981, "end": 8.886, "text": "Was ist zwischen euch passiert?"},
+  {"kind": "en", "sentence": 1, "start": 9.563, "end": 10.874, "text": "What happened between you two?"},
+  {"kind": "target", "sentence": 2, "start": 11.879, "end": 14.846, "text": "Das ist etwas zwischen mir und meinem Bruder."},
+  {"kind": "en", "sentence": 2, "start": 15.56, "end": 17.18, "text": "That's something between me and my brother."},
+  {"kind": "target", "sentence": 3, "start": 18.157, "end": 20.409, "text": "Zwischen ihm und mir ist nichts."},
+  {"kind": "en", "sentence": 3, "start": 21.022, "end": 22.334, "text": "There's nothing between him and me."},
+  {"kind": "target", "sentence": 4, "start": 23.407, "end": 26.292, "text": "Zwischen Lisa und Peter gibt es ein Problem."},
+  {"kind": "en", "sentence": 4, "start": 26.844, "end": 28.55, "text": "There's a problem between Lisa and Peter."},
+  {"kind": "target", "sentence": 5, "start": 29.541, "end": 31.88, "text": "Er steht zwischen mir und der Tür."},
+  {"kind": "en", "sentence": 5, "start": 32.547, "end": 34.238, "text": "He's standing between me and the door."},
+  {"kind": "target", "sentence": 6, "start": 35.176, "end": 37.939, "text": "Ich bin zwischen zwei und drei Uhr zu Hause."},
+  {"kind": "en", "sentence": 6, "start": 38.51, "end": 40.202, "text": "I'm at home between two and three o'clock."}
  ]
 }

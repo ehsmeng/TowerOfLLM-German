@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 949,
  "audio": "00949 Körper.mp3",
@@ -7,20 +7,20 @@
  "duration": 37.84,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.473},
-  {"kind": "target", "sentence": 0, "start": 2.0, "end": 3.42},
-  {"kind": "en", "sentence": 0, "start": 4.093, "end": 5.101},
-  {"kind": "target", "sentence": 1, "start": 6.127, "end": 8.13},
-  {"kind": "en", "sentence": 1, "start": 8.761, "end": 10.215},
-  {"kind": "target", "sentence": 2, "start": 11.199, "end": 13.571},
-  {"kind": "en", "sentence": 2, "start": 14.322, "end": 15.845},
-  {"kind": "target", "sentence": 3, "start": 16.88, "end": 18.495},
-  {"kind": "en", "sentence": 3, "start": 19.24, "end": 20.194},
-  {"kind": "target", "sentence": 4, "start": 21.266, "end": 22.843},
-  {"kind": "en", "sentence": 4, "start": 23.468, "end": 24.573},
-  {"kind": "target", "sentence": 5, "start": 25.542, "end": 29.273},
-  {"kind": "en", "sentence": 5, "start": 29.958, "end": 31.916},
-  {"kind": "target", "sentence": 6, "start": 32.941, "end": 35.194},
-  {"kind": "en", "sentence": 6, "start": 35.752, "end": 36.787}
+  {"kind": "head", "start": 0.0, "end": 0.473, "text": "Körper"},
+  {"kind": "target", "sentence": 0, "start": 2.0, "end": 3.42, "text": "Der Körper braucht Wasser."},
+  {"kind": "en", "sentence": 0, "start": 4.093, "end": 5.101, "text": "The body needs water."},
+  {"kind": "target", "sentence": 1, "start": 6.127, "end": 8.13, "text": "Du musst auf deinen Körper hören."},
+  {"kind": "en", "sentence": 1, "start": 8.761, "end": 10.215, "text": "You have to listen to your body."},
+  {"kind": "target", "sentence": 2, "start": 11.199, "end": 13.571, "text": "Musik ist gut für Körper und Seele."},
+  {"kind": "en", "sentence": 2, "start": 14.322, "end": 15.845, "text": "Music is good for body and soul."},
+  {"kind": "target", "sentence": 3, "start": 16.88, "end": 18.495, "text": "Mein Körper braucht Ruhe."},
+  {"kind": "en", "sentence": 3, "start": 19.24, "end": 20.194, "text": "My body needs rest."},
+  {"kind": "target", "sentence": 4, "start": 21.266, "end": 22.843, "text": "Sein Körper ist stark."},
+  {"kind": "en", "sentence": 4, "start": 23.468, "end": 24.573, "text": "His body is strong."},
+  {"kind": "target", "sentence": 5, "start": 25.542, "end": 29.273, "text": "Der Körper des Menschen besteht zum großen Teil aus Wasser."},
+  {"kind": "en", "sentence": 5, "start": 29.958, "end": 31.916, "text": "The human body consists largely of water."},
+  {"kind": "target", "sentence": 6, "start": 32.941, "end": 35.194, "text": "Ich fühle mich wohl in meinem Körper."},
+  {"kind": "en", "sentence": 6, "start": 35.752, "end": 36.787, "text": "I feel good in my body."}
  ]
 }

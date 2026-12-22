@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 7,
  "audio": "00007 es.mp3",
@@ -7,18 +7,18 @@
  "duration": 20.46,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.263},
-  {"kind": "target", "sentence": 0, "start": 1.902, "end": 2.642},
-  {"kind": "en", "sentence": 0, "start": 3.34, "end": 3.906},
-  {"kind": "target", "sentence": 1, "start": 4.942, "end": 6.005},
-  {"kind": "en", "sentence": 1, "start": 6.663, "end": 7.201},
-  {"kind": "target", "sentence": 2, "start": 8.213, "end": 9.169},
-  {"kind": "en", "sentence": 2, "start": 9.739, "end": 10.322},
-  {"kind": "target", "sentence": 3, "start": 11.298, "end": 12.098},
-  {"kind": "en", "sentence": 3, "start": 12.696, "end": 13.16},
-  {"kind": "target", "sentence": 4, "start": 14.233, "end": 15.273},
-  {"kind": "en", "sentence": 4, "start": 15.816, "end": 16.472},
-  {"kind": "target", "sentence": 5, "start": 17.44, "end": 18.22},
-  {"kind": "en", "sentence": 5, "start": 18.956, "end": 19.476}
+  {"kind": "head", "start": 0.0, "end": 0.263, "text": "es"},
+  {"kind": "target", "sentence": 0, "start": 1.902, "end": 2.642, "text": "Ich bin es."},
+  {"kind": "en", "sentence": 0, "start": 3.34, "end": 3.906, "text": "It's me."},
+  {"kind": "target", "sentence": 1, "start": 4.942, "end": 6.005, "text": "Es ist Anna."},
+  {"kind": "en", "sentence": 1, "start": 6.663, "end": 7.201, "text": "It's Anna."},
+  {"kind": "target", "sentence": 2, "start": 8.213, "end": 9.169, "text": "Ist es Robert?"},
+  {"kind": "en", "sentence": 2, "start": 9.739, "end": 10.322, "text": "Is it Robert?"},
+  {"kind": "target", "sentence": 3, "start": 11.298, "end": 12.098, "text": "Er ist es."},
+  {"kind": "en", "sentence": 3, "start": 12.696, "end": 13.16, "text": "It's him."},
+  {"kind": "target", "sentence": 4, "start": 14.233, "end": 15.273, "text": "Sie ist es!"},
+  {"kind": "en", "sentence": 4, "start": 15.816, "end": 16.472, "text": "It's her!"},
+  {"kind": "target", "sentence": 5, "start": 17.44, "end": 18.22, "text": "Ist er es?"},
+  {"kind": "en", "sentence": 5, "start": 18.956, "end": 19.476, "text": "Is it him?"}
  ]
 }

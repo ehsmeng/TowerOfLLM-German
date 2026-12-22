@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 656,
  "audio": "00656 Lebens.mp3",
@@ -7,18 +7,18 @@
  "duration": 34.99,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.63},
-  {"kind": "target", "sentence": 0, "start": 2.235, "end": 4.488},
-  {"kind": "en", "sentence": 0, "start": 5.027, "end": 6.404},
-  {"kind": "target", "sentence": 1, "start": 7.417, "end": 9.496},
-  {"kind": "en", "sentence": 1, "start": 10.031, "end": 11.269},
-  {"kind": "target", "sentence": 2, "start": 12.298, "end": 14.397},
-  {"kind": "en", "sentence": 2, "start": 14.928, "end": 15.772},
-  {"kind": "target", "sentence": 3, "start": 16.892, "end": 19.082},
-  {"kind": "en", "sentence": 3, "start": 19.672, "end": 21.077},
-  {"kind": "target", "sentence": 4, "start": 22.052, "end": 25.276},
-  {"kind": "en", "sentence": 4, "start": 25.945, "end": 27.774},
-  {"kind": "target", "sentence": 5, "start": 28.762, "end": 31.97},
-  {"kind": "en", "sentence": 5, "start": 32.602, "end": 33.968}
+  {"kind": "head", "start": 0.0, "end": 0.63, "text": "Lebens"},
+  {"kind": "target", "sentence": 0, "start": 2.235, "end": 4.488, "text": "Das war der beste Tag meines Lebens."},
+  {"kind": "en", "sentence": 0, "start": 5.027, "end": 6.404, "text": "That was the best day of my life."},
+  {"kind": "target", "sentence": 1, "start": 7.417, "end": 9.496, "text": "Sie ist die Liebe meines Lebens."},
+  {"kind": "en", "sentence": 1, "start": 10.031, "end": 11.269, "text": "She's the love of my life."},
+  {"kind": "target", "sentence": 2, "start": 12.298, "end": 14.397, "text": "Sie ist die Frau meines Lebens."},
+  {"kind": "en", "sentence": 2, "start": 14.928, "end": 15.772, "text": "She's the one for me."},
+  {"kind": "target", "sentence": 3, "start": 16.892, "end": 19.082, "text": "Das ist die Geschichte meines Lebens."},
+  {"kind": "en", "sentence": 3, "start": 19.672, "end": 21.077, "text": "That's the story of my life."},
+  {"kind": "target", "sentence": 4, "start": 22.052, "end": 25.276, "text": "Am Ende seines Lebens war er sehr glücklich."},
+  {"kind": "en", "sentence": 4, "start": 25.945, "end": 27.774, "text": "At the end of his life he was very happy."},
+  {"kind": "target", "sentence": 5, "start": 28.762, "end": 31.97, "text": "Zeit seines Lebens war er ein guter Mensch."},
+  {"kind": "en", "sentence": 5, "start": 32.602, "end": 33.968, "text": "All his life he was a good person."}
  ]
 }

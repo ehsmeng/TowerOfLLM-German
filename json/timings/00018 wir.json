@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 18,
  "audio": "00018 wir.mp3",
@@ -7,14 +7,14 @@
  "duration": 13.92,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.421},
-  {"kind": "target", "sentence": 0, "start": 2.008, "end": 2.348},
-  {"kind": "en", "sentence": 0, "start": 2.994, "end": 3.386},
-  {"kind": "target", "sentence": 1, "start": 4.411, "end": 5.03},
-  {"kind": "en", "sentence": 1, "start": 5.668, "end": 6.21},
-  {"kind": "target", "sentence": 2, "start": 7.221, "end": 7.935},
-  {"kind": "en", "sentence": 2, "start": 8.568, "end": 9.377},
-  {"kind": "target", "sentence": 3, "start": 10.311, "end": 11.446},
-  {"kind": "en", "sentence": 3, "start": 12.02, "end": 13.0}
+  {"kind": "head", "start": 0.0, "end": 0.421, "text": "wir"},
+  {"kind": "target", "sentence": 0, "start": 2.008, "end": 2.348, "text": "Wir!"},
+  {"kind": "en", "sentence": 0, "start": 2.994, "end": 3.386, "text": "Us!"},
+  {"kind": "target", "sentence": 1, "start": 4.411, "end": 5.03, "text": "Wir nicht."},
+  {"kind": "en", "sentence": 1, "start": 5.668, "end": 6.21, "text": "Not us."},
+  {"kind": "target", "sentence": 2, "start": 7.221, "end": 7.935, "text": "Ja, wir!"},
+  {"kind": "en", "sentence": 2, "start": 8.568, "end": 9.377, "text": "Yes, us!"},
+  {"kind": "target", "sentence": 3, "start": 10.311, "end": 11.446, "text": "Wir? Nein!"},
+  {"kind": "en", "sentence": 3, "start": 12.02, "end": 13.0, "text": "Us? No!"}
  ]
 }

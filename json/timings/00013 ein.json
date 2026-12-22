@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 13,
  "audio": "00013 ein.mp3",
@@ -7,10 +7,10 @@
  "duration": 9.45,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.398},
-  {"kind": "target", "sentence": 0, "start": 2.011, "end": 3.395},
-  {"kind": "en", "sentence": 0, "start": 3.962, "end": 4.98},
-  {"kind": "target", "sentence": 1, "start": 5.951, "end": 7.096},
-  {"kind": "en", "sentence": 1, "start": 7.777, "end": 8.489}
+  {"kind": "head", "start": 0.0, "end": 0.398, "text": "ein"},
+  {"kind": "target", "sentence": 0, "start": 2.011, "end": 3.395, "text": "Das ist ein Haus."},
+  {"kind": "en", "sentence": 0, "start": 3.962, "end": 4.98, "text": "That is a house."},
+  {"kind": "target", "sentence": 1, "start": 5.951, "end": 7.096, "text": "Er ist ein Mann."},
+  {"kind": "en", "sentence": 1, "start": 7.777, "end": 8.489, "text": "He is a man."}
  ]
 }

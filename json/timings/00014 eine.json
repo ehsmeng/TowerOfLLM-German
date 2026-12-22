@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 14,
  "audio": "00014 eine.mp3",
@@ -7,10 +7,10 @@
  "duration": 9.4,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.396},
-  {"kind": "target", "sentence": 0, "start": 2.023, "end": 3.277},
-  {"kind": "en", "sentence": 0, "start": 3.86, "end": 4.856},
-  {"kind": "target", "sentence": 1, "start": 5.823, "end": 6.896},
-  {"kind": "en", "sentence": 1, "start": 7.464, "end": 8.439}
+  {"kind": "head", "start": 0.0, "end": 0.396, "text": "eine"},
+  {"kind": "target", "sentence": 0, "start": 2.023, "end": 3.277, "text": "Das ist eine Frau."},
+  {"kind": "en", "sentence": 0, "start": 3.86, "end": 4.856, "text": "That is a woman."},
+  {"kind": "target", "sentence": 1, "start": 5.823, "end": 6.896, "text": "Ich bin eine Frau."},
+  {"kind": "en", "sentence": 1, "start": 7.464, "end": 8.439, "text": "I am a woman."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 518,
  "audio": "00518 Himmel.mp3",
@@ -7,20 +7,20 @@
  "duration": 37.48,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.359},
-  {"kind": "target", "sentence": 0, "start": 2.157, "end": 4.104},
-  {"kind": "en", "sentence": 0, "start": 4.756, "end": 6.313},
-  {"kind": "target", "sentence": 1, "start": 7.327, "end": 9.541},
-  {"kind": "en", "sentence": 1, "start": 10.244, "end": 11.807},
-  {"kind": "target", "sentence": 2, "start": 12.883, "end": 14.697},
-  {"kind": "en", "sentence": 2, "start": 15.479, "end": 17.535},
-  {"kind": "target", "sentence": 3, "start": 18.586, "end": 20.706},
-  {"kind": "en", "sentence": 3, "start": 21.463, "end": 22.585},
-  {"kind": "target", "sentence": 4, "start": 23.731, "end": 25.254},
-  {"kind": "en", "sentence": 4, "start": 25.96, "end": 26.861},
-  {"kind": "target", "sentence": 5, "start": 27.839, "end": 30.949},
-  {"kind": "en", "sentence": 5, "start": 31.539, "end": 33.115},
-  {"kind": "target", "sentence": 6, "start": 34.139, "end": 35.107},
-  {"kind": "en", "sentence": 6, "start": 35.858, "end": 36.577}
+  {"kind": "head", "start": 0.0, "end": 0.359, "text": "Himmel"},
+  {"kind": "target", "sentence": 0, "start": 2.157, "end": 4.104, "text": "Heute ist der Himmel sehr schön."},
+  {"kind": "en", "sentence": 0, "start": 4.756, "end": 6.313, "text": "The sky is very beautiful today."},
+  {"kind": "target", "sentence": 1, "start": 7.327, "end": 9.541, "text": "Wie schön der Himmel heute Abend ist!"},
+  {"kind": "en", "sentence": 1, "start": 10.244, "end": 11.807, "text": "How beautiful the sky is tonight!"},
+  {"kind": "target", "sentence": 2, "start": 12.883, "end": 14.697, "text": "Linda sieht lange in den Himmel."},
+  {"kind": "en", "sentence": 2, "start": 15.479, "end": 17.535, "text": "Linda looks up at the sky for a long time."},
+  {"kind": "target", "sentence": 3, "start": 18.586, "end": 20.706, "text": "Meine Mutter ist jetzt im Himmel."},
+  {"kind": "en", "sentence": 3, "start": 21.463, "end": 22.585, "text": "My mother is in heaven now."},
+  {"kind": "target", "sentence": 4, "start": 23.731, "end": 25.254, "text": "Glauben Sie an den Himmel?"},
+  {"kind": "en", "sentence": 4, "start": 25.96, "end": 26.861, "text": "Do you believe in heaven?"},
+  {"kind": "target", "sentence": 5, "start": 27.839, "end": 30.949, "text": "Er glaubt, dass gute Menschen in den Himmel kommen."},
+  {"kind": "en", "sentence": 5, "start": 31.539, "end": 33.115, "text": "He believes that good people go to heaven."},
+  {"kind": "target", "sentence": 6, "start": 34.139, "end": 35.107, "text": "Gott im Himmel!"},
+  {"kind": "en", "sentence": 6, "start": 35.858, "end": 36.577, "text": "Good heavens!"}
  ]
 }

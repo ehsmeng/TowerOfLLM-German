@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 128,
  "audio": "00128 zur.mp3",
@@ -7,10 +7,10 @@
  "duration": 11.85,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.457},
-  {"kind": "target", "sentence": 0, "start": 2.031, "end": 4.289},
-  {"kind": "en", "sentence": 0, "start": 4.882, "end": 6.096},
-  {"kind": "target", "sentence": 1, "start": 7.153, "end": 8.94},
-  {"kind": "en", "sentence": 1, "start": 9.616, "end": 10.857}
+  {"kind": "head", "start": 0.0, "end": 0.457, "text": "zur"},
+  {"kind": "target", "sentence": 0, "start": 2.031, "end": 4.289, "text": "Sami geht heute nicht zur Arbeit."},
+  {"kind": "en", "sentence": 0, "start": 4.882, "end": 6.096, "text": "Sami isn't going to work today."},
+  {"kind": "target", "sentence": 1, "start": 7.153, "end": 8.94, "text": "Layla geht jetzt zur Schule."},
+  {"kind": "en", "sentence": 1, "start": 9.616, "end": 10.857, "text": "Layla is going to school now."}
  ]
 }

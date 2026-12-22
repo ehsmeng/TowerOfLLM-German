@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 172,
  "audio": "00172 keinen.mp3",
@@ -7,18 +7,18 @@
  "duration": 31.31,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.538},
-  {"kind": "target", "sentence": 0, "start": 2.204, "end": 3.533},
-  {"kind": "en", "sentence": 0, "start": 4.148, "end": 5.088},
-  {"kind": "target", "sentence": 1, "start": 6.071, "end": 7.927},
-  {"kind": "en", "sentence": 1, "start": 8.496, "end": 9.41},
-  {"kind": "target", "sentence": 2, "start": 10.37, "end": 13.246},
-  {"kind": "en", "sentence": 2, "start": 13.796, "end": 15.018},
-  {"kind": "target", "sentence": 3, "start": 16.022, "end": 17.452},
-  {"kind": "en", "sentence": 3, "start": 18.186, "end": 19.372},
-  {"kind": "target", "sentence": 4, "start": 20.32, "end": 23.002},
-  {"kind": "en", "sentence": 4, "start": 23.595, "end": 25.884},
-  {"kind": "target", "sentence": 5, "start": 26.832, "end": 28.448},
-  {"kind": "en", "sentence": 5, "start": 29.041, "end": 30.358}
+  {"kind": "head", "start": 0.0, "end": 0.538, "text": "keinen"},
+  {"kind": "target", "sentence": 0, "start": 2.204, "end": 3.533, "text": "Sie hat keinen Mann."},
+  {"kind": "en", "sentence": 0, "start": 4.148, "end": 5.088, "text": "She doesn't have a husband."},
+  {"kind": "target", "sentence": 1, "start": 6.071, "end": 7.927, "text": "Ich habe keinen Menschen gesehen."},
+  {"kind": "en", "sentence": 1, "start": 8.496, "end": 9.41, "text": "I didn't see a soul."},
+  {"kind": "target", "sentence": 2, "start": 10.37, "end": 13.246, "text": "Es gibt keinen Menschen, der so viel weiß."},
+  {"kind": "en", "sentence": 2, "start": 13.796, "end": 15.018, "text": "There's nobody who knows that much."},
+  {"kind": "target", "sentence": 3, "start": 16.022, "end": 17.452, "text": "Sie will keinen Mann mehr."},
+  {"kind": "en", "sentence": 3, "start": 18.186, "end": 19.372, "text": "She doesn't want a husband anymore."},
+  {"kind": "target", "sentence": 4, "start": 20.32, "end": 23.002, "text": "Hat sie einen Mann? – Nein, sie hat keinen."},
+  {"kind": "en", "sentence": 4, "start": 23.595, "end": 25.884, "text": "Does she have a husband? – No, she doesn't."},
+  {"kind": "target", "sentence": 5, "start": 26.832, "end": 28.448, "text": "Ich will heute keinen sehen."},
+  {"kind": "en", "sentence": 5, "start": 29.041, "end": 30.358, "text": "I don't want to see anybody today."}
  ]
 }

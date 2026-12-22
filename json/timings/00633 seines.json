@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 633,
  "audio": "00633 seines.mp3",
@@ -7,20 +7,20 @@
  "duration": 42.58,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.608},
-  {"kind": "target", "sentence": 0, "start": 2.292, "end": 5.03},
-  {"kind": "en", "sentence": 0, "start": 5.74, "end": 7.231},
-  {"kind": "target", "sentence": 1, "start": 8.162, "end": 10.42},
-  {"kind": "en", "sentence": 1, "start": 11.1, "end": 12.209},
-  {"kind": "target", "sentence": 2, "start": 13.162, "end": 15.88},
-  {"kind": "en", "sentence": 2, "start": 16.604, "end": 17.894},
-  {"kind": "target", "sentence": 3, "start": 18.821, "end": 22.034},
-  {"kind": "en", "sentence": 3, "start": 22.627, "end": 24.216},
-  {"kind": "target", "sentence": 4, "start": 25.24, "end": 28.62},
-  {"kind": "en", "sentence": 4, "start": 29.266, "end": 30.879},
-  {"kind": "target", "sentence": 5, "start": 32.021, "end": 34.379},
-  {"kind": "en", "sentence": 5, "start": 34.926, "end": 36.289},
-  {"kind": "target", "sentence": 6, "start": 37.32, "end": 39.558},
-  {"kind": "en", "sentence": 6, "start": 40.187, "end": 41.62}
+  {"kind": "head", "start": 0.0, "end": 0.608, "text": "seines"},
+  {"kind": "target", "sentence": 0, "start": 2.292, "end": 5.03, "text": "Das ist nicht mein Auto, das ist seines."},
+  {"kind": "en", "sentence": 0, "start": 5.74, "end": 7.231, "text": "That's not my car, that's his."},
+  {"kind": "target", "sentence": 1, "start": 8.162, "end": 10.42, "text": "Ist das dein Fahrrad oder seines?"},
+  {"kind": "en", "sentence": 1, "start": 11.1, "end": 12.209, "text": "Is that your bike or his?"},
+  {"kind": "target", "sentence": 2, "start": 13.162, "end": 15.88, "text": "Das ist nicht mein Zimmer, sondern seines."},
+  {"kind": "en", "sentence": 2, "start": 16.604, "end": 17.894, "text": "That's not my room, it's his."},
+  {"kind": "target", "sentence": 3, "start": 18.821, "end": 22.034, "text": "Unser Haus ist schön, aber seines ist besser."},
+  {"kind": "en", "sentence": 3, "start": 22.627, "end": 24.216, "text": "Our house is nice, but his is better."},
+  {"kind": "target", "sentence": 4, "start": 25.24, "end": 28.62, "text": "Ich habe mein Buch schon gelesen, aber seines noch nicht."},
+  {"kind": "en", "sentence": 4, "start": 29.266, "end": 30.879, "text": "I've already read my book, but not his yet."},
+  {"kind": "target", "sentence": 5, "start": 32.021, "end": 34.379, "text": "Marie ist die Liebe seines Lebens."},
+  {"kind": "en", "sentence": 5, "start": 34.926, "end": 36.289, "text": "Marie is the love of his life."},
+  {"kind": "target", "sentence": 6, "start": 37.32, "end": 39.558, "text": "Das war der beste Tag seines Lebens."},
+  {"kind": "en", "sentence": 6, "start": 40.187, "end": 41.62, "text": "That was the best day of his life."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 255,
  "audio": "00255 Ihre.mp3",
@@ -7,18 +7,18 @@
  "duration": 28.29,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.413},
-  {"kind": "target", "sentence": 0, "start": 2.031, "end": 3.376},
-  {"kind": "en", "sentence": 0, "start": 3.927, "end": 4.699},
-  {"kind": "target", "sentence": 1, "start": 5.635, "end": 7.049},
-  {"kind": "en", "sentence": 1, "start": 7.622, "end": 8.695},
-  {"kind": "target", "sentence": 2, "start": 9.755, "end": 12.074},
-  {"kind": "en", "sentence": 2, "start": 12.75, "end": 14.03},
-  {"kind": "target", "sentence": 3, "start": 15.011, "end": 17.338},
-  {"kind": "en", "sentence": 3, "start": 17.974, "end": 19.139},
-  {"kind": "target", "sentence": 4, "start": 20.135, "end": 21.685},
-  {"kind": "en", "sentence": 4, "start": 22.307, "end": 23.493},
-  {"kind": "target", "sentence": 5, "start": 24.479, "end": 25.901},
-  {"kind": "en", "sentence": 5, "start": 26.473, "end": 27.369}
+  {"kind": "head", "start": 0.0, "end": 0.413, "text": "Ihre"},
+  {"kind": "target", "sentence": 0, "start": 2.031, "end": 3.376, "text": "Ist das Ihre Frau?"},
+  {"kind": "en", "sentence": 0, "start": 3.927, "end": 4.699, "text": "Is that your wife?"},
+  {"kind": "target", "sentence": 1, "start": 5.635, "end": 7.049, "text": "Sind das Ihre Kinder?"},
+  {"kind": "en", "sentence": 1, "start": 7.622, "end": 8.695, "text": "Are those your children?"},
+  {"kind": "target", "sentence": 2, "start": 9.755, "end": 12.074, "text": "Das ist Ihre Arbeit, nicht meine."},
+  {"kind": "en", "sentence": 2, "start": 12.75, "end": 14.03, "text": "That's your job, not mine."},
+  {"kind": "target", "sentence": 3, "start": 15.011, "end": 17.338, "text": "Ich habe Ihre Mutter gestern gesehen."},
+  {"kind": "en", "sentence": 3, "start": 17.974, "end": 19.139, "text": "I saw your mother yesterday."},
+  {"kind": "target", "sentence": 4, "start": 20.135, "end": 21.685, "text": "Was macht Ihre Frau?"},
+  {"kind": "en", "sentence": 4, "start": 22.307, "end": 23.493, "text": "What does your wife do?"},
+  {"kind": "target", "sentence": 5, "start": 24.479, "end": 25.901, "text": "Wo ist Ihre Schule?"},
+  {"kind": "en", "sentence": 5, "start": 26.473, "end": 27.369, "text": "Where is your school?"}
  ]
 }

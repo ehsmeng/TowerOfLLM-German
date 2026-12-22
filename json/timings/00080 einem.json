@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 80,
  "audio": "00080 einem.mp3",
@@ -7,16 +7,16 @@
  "duration": 27.31,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.497},
-  {"kind": "target", "sentence": 0, "start": 2.072, "end": 4.189},
-  {"kind": "en", "sentence": 0, "start": 4.742, "end": 5.855},
-  {"kind": "target", "sentence": 1, "start": 6.933, "end": 8.761},
-  {"kind": "en", "sentence": 1, "start": 9.409, "end": 10.409},
-  {"kind": "target", "sentence": 2, "start": 11.409, "end": 13.841},
-  {"kind": "en", "sentence": 2, "start": 14.554, "end": 15.772},
-  {"kind": "target", "sentence": 3, "start": 16.816, "end": 18.719},
-  {"kind": "en", "sentence": 3, "start": 19.471, "end": 20.666},
-  {"kind": "target", "sentence": 4, "start": 21.717, "end": 24.057},
-  {"kind": "en", "sentence": 4, "start": 24.734, "end": 26.28}
+  {"kind": "head", "start": 0.0, "end": 0.497, "text": "einem"},
+  {"kind": "target", "sentence": 0, "start": 2.072, "end": 4.189, "text": "Ich war vor einem Jahr in Berlin."},
+  {"kind": "en", "sentence": 0, "start": 4.742, "end": 5.855, "text": "I was in Berlin a year ago."},
+  {"kind": "target", "sentence": 1, "start": 6.933, "end": 8.761, "text": "Sie war mit einem Mann hier."},
+  {"kind": "en", "sentence": 1, "start": 9.409, "end": 10.409, "text": "She was here with a man."},
+  {"kind": "target", "sentence": 2, "start": 11.409, "end": 13.841, "text": "Er ist mit einem von uns in Wien."},
+  {"kind": "en", "sentence": 2, "start": 14.554, "end": 15.772, "text": "He's in Vienna with one of us."},
+  {"kind": "target", "sentence": 3, "start": 16.816, "end": 18.719, "text": "Das hat sie von einem von uns."},
+  {"kind": "en", "sentence": 3, "start": 19.471, "end": 20.666, "text": "She got that from one of us."},
+  {"kind": "target", "sentence": 4, "start": 21.717, "end": 24.057, "text": "Sie war mit einem aus München hier."},
+  {"kind": "en", "sentence": 4, "start": 24.734, "end": 26.28, "text": "She was here with a guy from Munich."}
  ]
 }

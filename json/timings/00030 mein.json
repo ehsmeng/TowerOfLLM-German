@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 30,
  "audio": "00030 mein.mp3",
@@ -7,10 +7,10 @@
  "duration": 9.91,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.466},
-  {"kind": "target", "sentence": 0, "start": 2.091, "end": 3.632},
-  {"kind": "en", "sentence": 0, "start": 4.221, "end": 4.985},
-  {"kind": "target", "sentence": 1, "start": 6.01, "end": 7.322},
-  {"kind": "en", "sentence": 1, "start": 8.018, "end": 8.93}
+  {"kind": "head", "start": 0.0, "end": 0.466, "text": "mein"},
+  {"kind": "target", "sentence": 0, "start": 2.091, "end": 3.632, "text": "Das ist mein Leben."},
+  {"kind": "en", "sentence": 0, "start": 4.221, "end": 4.985, "text": "This is my life."},
+  {"kind": "target", "sentence": 1, "start": 6.01, "end": 7.322, "text": "Mein Geld ist hier."},
+  {"kind": "en", "sentence": 1, "start": 8.018, "end": 8.93, "text": "My money is here."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 77,
  "audio": "00077 des.mp3",
@@ -7,10 +7,10 @@
  "duration": 12.08,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.352},
-  {"kind": "target", "sentence": 0, "start": 2.007, "end": 3.747},
-  {"kind": "en", "sentence": 0, "start": 4.376, "end": 5.439},
-  {"kind": "target", "sentence": 1, "start": 6.388, "end": 8.956},
-  {"kind": "en", "sentence": 1, "start": 9.513, "end": 11.167}
+  {"kind": "head", "start": 0.0, "end": 0.352, "text": "des"},
+  {"kind": "target", "sentence": 0, "start": 2.007, "end": 3.747, "text": "Was ist der Sinn des Lebens?"},
+  {"kind": "en", "sentence": 0, "start": 4.376, "end": 5.439, "text": "What is the meaning of life?"},
+  {"kind": "target", "sentence": 1, "start": 6.388, "end": 8.956, "text": "Ende des Jahres sind wir in Berlin."},
+  {"kind": "en", "sentence": 1, "start": 9.513, "end": 11.167, "text": "At the end of the year we'll be in Berlin."}
  ]
 }

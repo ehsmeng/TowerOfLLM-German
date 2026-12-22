@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 1000,
  "audio": "01000 Vereinigten.mp3",
@@ -7,20 +7,20 @@
  "duration": 44.43,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.821},
-  {"kind": "target", "sentence": 0, "start": 2.41, "end": 5.301},
-  {"kind": "en", "sentence": 0, "start": 5.967, "end": 7.702},
-  {"kind": "target", "sentence": 1, "start": 8.636, "end": 11.625},
-  {"kind": "en", "sentence": 1, "start": 12.31, "end": 13.902},
-  {"kind": "target", "sentence": 2, "start": 14.827, "end": 17.732},
-  {"kind": "en", "sentence": 2, "start": 18.389, "end": 20.027},
-  {"kind": "target", "sentence": 3, "start": 21.068, "end": 23.398},
-  {"kind": "en", "sentence": 3, "start": 24.13, "end": 25.479},
-  {"kind": "target", "sentence": 4, "start": 26.534, "end": 29.507},
-  {"kind": "en", "sentence": 4, "start": 30.192, "end": 31.805},
-  {"kind": "target", "sentence": 5, "start": 32.871, "end": 35.423},
-  {"kind": "en", "sentence": 5, "start": 36.085, "end": 37.766},
-  {"kind": "target", "sentence": 6, "start": 38.735, "end": 41.074},
-  {"kind": "en", "sentence": 6, "start": 41.792, "end": 43.526}
+  {"kind": "head", "start": 0.0, "end": 0.821, "text": "Vereinigten"},
+  {"kind": "target", "sentence": 0, "start": 2.41, "end": 5.301, "text": "Mein Bruder lebt in den Vereinigten Staaten."},
+  {"kind": "en", "sentence": 0, "start": 5.967, "end": 7.702, "text": "My brother lives in the United States."},
+  {"kind": "target", "sentence": 1, "start": 8.636, "end": 11.625, "text": "Warst du schon einmal in den Vereinigten Staaten?"},
+  {"kind": "en", "sentence": 1, "start": 12.31, "end": 13.902, "text": "Have you ever been to the United States?"},
+  {"kind": "target", "sentence": 2, "start": 14.827, "end": 17.732, "text": "Die Vereinigten Staaten sind ein großes Land."},
+  {"kind": "en", "sentence": 2, "start": 18.389, "end": 20.027, "text": "The United States is a big country."},
+  {"kind": "target", "sentence": 3, "start": 21.068, "end": 23.398, "text": "Er kommt aus den Vereinigten Staaten."},
+  {"kind": "en", "sentence": 3, "start": 24.13, "end": 25.479, "text": "He comes from the United States."},
+  {"kind": "target", "sentence": 4, "start": 26.534, "end": 29.507, "text": "Wir fahren im Sommer in die Vereinigten Staaten."},
+  {"kind": "en", "sentence": 4, "start": 30.192, "end": 31.805, "text": "We're going to the United States in the summer."},
+  {"kind": "target", "sentence": 5, "start": 32.871, "end": 35.423, "text": "Dan ist in den Vereinigten Staaten geboren."},
+  {"kind": "en", "sentence": 5, "start": 36.085, "end": 37.766, "text": "Dan was born in the United States."},
+  {"kind": "target", "sentence": 6, "start": 38.735, "end": 41.074, "text": "Was weißt du über die Vereinigten Staaten?"},
+  {"kind": "en", "sentence": 6, "start": 41.792, "end": 43.526, "text": "What do you know about the United States?"}
  ]
 }

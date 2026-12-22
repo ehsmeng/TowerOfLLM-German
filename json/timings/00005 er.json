@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 5,
  "audio": "00005 er.mp3",
@@ -7,14 +7,14 @@
  "duration": 17.76,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.337},
-  {"kind": "target", "sentence": 0, "start": 1.906, "end": 3.115},
-  {"kind": "en", "sentence": 0, "start": 3.664, "end": 4.297},
-  {"kind": "target", "sentence": 1, "start": 5.34, "end": 6.319},
-  {"kind": "en", "sentence": 1, "start": 6.888, "end": 7.699},
-  {"kind": "target", "sentence": 2, "start": 8.627, "end": 10.288},
-  {"kind": "en", "sentence": 2, "start": 10.823, "end": 11.912},
-  {"kind": "target", "sentence": 3, "start": 12.885, "end": 15.046},
-  {"kind": "en", "sentence": 3, "start": 15.607, "end": 16.852}
+  {"kind": "head", "start": 0.0, "end": 0.337, "text": "er"},
+  {"kind": "target", "sentence": 0, "start": 1.906, "end": 3.115, "text": "Er ist Stefan."},
+  {"kind": "en", "sentence": 0, "start": 3.664, "end": 4.297, "text": "He's Stefan."},
+  {"kind": "target", "sentence": 1, "start": 5.34, "end": 6.319, "text": "Ist er Robert?"},
+  {"kind": "en", "sentence": 1, "start": 6.888, "end": 7.699, "text": "Is he Robert?"},
+  {"kind": "target", "sentence": 2, "start": 8.627, "end": 10.288, "text": "Er? Er ist Robert."},
+  {"kind": "en", "sentence": 2, "start": 10.823, "end": 11.912, "text": "Him? He's Robert."},
+  {"kind": "target", "sentence": 3, "start": 12.885, "end": 15.046, "text": "Ich bin Anna, er ist Stefan."},
+  {"kind": "en", "sentence": 3, "start": 15.607, "end": 16.852, "text": "I'm Anna, he's Stefan."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 280,
  "audio": "00280 Nacht.mp3",
@@ -7,20 +7,20 @@
  "duration": 36.93,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.396},
-  {"kind": "target", "sentence": 0, "start": 2.02, "end": 2.79},
-  {"kind": "en", "sentence": 0, "start": 3.363, "end": 3.855},
-  {"kind": "target", "sentence": 1, "start": 4.872, "end": 6.69},
-  {"kind": "en", "sentence": 1, "start": 7.379, "end": 8.607},
-  {"kind": "target", "sentence": 2, "start": 9.666, "end": 11.364},
-  {"kind": "en", "sentence": 2, "start": 12.069, "end": 13.057},
-  {"kind": "target", "sentence": 3, "start": 14.16, "end": 16.81},
-  {"kind": "en", "sentence": 3, "start": 17.439, "end": 18.542},
-  {"kind": "target", "sentence": 4, "start": 19.615, "end": 22.038},
-  {"kind": "en", "sentence": 4, "start": 22.617, "end": 24.584},
-  {"kind": "target", "sentence": 5, "start": 25.592, "end": 28.059},
-  {"kind": "en", "sentence": 5, "start": 28.664, "end": 30.344},
-  {"kind": "target", "sentence": 6, "start": 31.392, "end": 33.749},
-  {"kind": "en", "sentence": 6, "start": 34.332, "end": 35.892}
+  {"kind": "head", "start": 0.0, "end": 0.396, "text": "Nacht"},
+  {"kind": "target", "sentence": 0, "start": 2.02, "end": 2.79, "text": "Gute Nacht!"},
+  {"kind": "en", "sentence": 0, "start": 3.363, "end": 3.855, "text": "Good night!"},
+  {"kind": "target", "sentence": 1, "start": 4.872, "end": 6.69, "text": "Er kam in der Nacht nach Hause."},
+  {"kind": "en", "sentence": 1, "start": 7.379, "end": 8.607, "text": "He came home during the night."},
+  {"kind": "target", "sentence": 2, "start": 9.666, "end": 11.364, "text": "Heute Nacht bleiben wir hier."},
+  {"kind": "en", "sentence": 2, "start": 12.069, "end": 13.057, "text": "Tonight we're staying here."},
+  {"kind": "target", "sentence": 3, "start": 14.16, "end": 16.81, "text": "Gestern Nacht war Michael nicht zu Hause."},
+  {"kind": "en", "sentence": 3, "start": 17.439, "end": 18.542, "text": "Last night Michael wasn't home."},
+  {"kind": "target", "sentence": 4, "start": 19.615, "end": 22.038, "text": "In der Nacht hat das Kind oft Angst."},
+  {"kind": "en", "sentence": 4, "start": 22.617, "end": 24.584, "text": "At night the child is often scared."},
+  {"kind": "target", "sentence": 5, "start": 25.592, "end": 28.059, "text": "Die Stadt ist in der Nacht sehr schön."},
+  {"kind": "en", "sentence": 5, "start": 28.664, "end": 30.344, "text": "The city is very beautiful at night."},
+  {"kind": "target", "sentence": 6, "start": 31.392, "end": 33.749, "text": "Wir sprechen morgen. Gute Nacht!"},
+  {"kind": "en", "sentence": 6, "start": 34.332, "end": 35.892, "text": "We'll talk tomorrow. Good night!"}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 4,
  "audio": "00004 ist.mp3",
@@ -7,10 +7,10 @@
  "duration": 8.99,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.36},
-  {"kind": "target", "sentence": 0, "start": 1.974, "end": 3.145},
-  {"kind": "en", "sentence": 0, "start": 3.812, "end": 4.481},
-  {"kind": "target", "sentence": 1, "start": 5.556, "end": 6.544},
-  {"kind": "en", "sentence": 1, "start": 7.252, "end": 7.978}
+  {"kind": "head", "start": 0.0, "end": 0.36, "text": "ist"},
+  {"kind": "target", "sentence": 0, "start": 1.974, "end": 3.145, "text": "Das ist Rima."},
+  {"kind": "en", "sentence": 0, "start": 3.812, "end": 4.481, "text": "This is Rima."},
+  {"kind": "target", "sentence": 1, "start": 5.556, "end": 6.544, "text": "David ist hier."},
+  {"kind": "en", "sentence": 1, "start": 7.252, "end": 7.978, "text": "David is here."}
  ]
 }

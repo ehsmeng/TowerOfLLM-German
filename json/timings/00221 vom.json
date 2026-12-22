@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 221,
  "audio": "00221 vom.mp3",
@@ -7,20 +7,20 @@
  "duration": 36.87,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.332},
-  {"kind": "target", "sentence": 0, "start": 1.956, "end": 3.85},
-  {"kind": "en", "sentence": 0, "start": 4.503, "end": 5.688},
-  {"kind": "target", "sentence": 1, "start": 6.71, "end": 8.275},
-  {"kind": "en", "sentence": 1, "start": 8.8, "end": 9.709},
-  {"kind": "target", "sentence": 2, "start": 10.752, "end": 13.536},
-  {"kind": "en", "sentence": 2, "start": 14.256, "end": 16.178},
-  {"kind": "target", "sentence": 3, "start": 17.175, "end": 18.897},
-  {"kind": "en", "sentence": 3, "start": 19.587, "end": 20.657},
-  {"kind": "target", "sentence": 4, "start": 21.614, "end": 23.263},
-  {"kind": "en", "sentence": 4, "start": 23.832, "end": 25.018},
-  {"kind": "target", "sentence": 5, "start": 26.108, "end": 27.936},
-  {"kind": "en", "sentence": 5, "start": 28.538, "end": 30.079},
-  {"kind": "target", "sentence": 6, "start": 31.162, "end": 33.812},
-  {"kind": "en", "sentence": 6, "start": 34.413, "end": 35.898}
+  {"kind": "head", "start": 0.0, "end": 0.332, "text": "vom"},
+  {"kind": "target", "sentence": 0, "start": 1.956, "end": 3.85, "text": "Das Geld kommt vom Vater."},
+  {"kind": "en", "sentence": 0, "start": 4.503, "end": 5.688, "text": "The money comes from Dad."},
+  {"kind": "target", "sentence": 1, "start": 6.71, "end": 8.275, "text": "Ich weiß das vom Vater."},
+  {"kind": "en", "sentence": 1, "start": 8.8, "end": 9.709, "text": "I know that from Dad."},
+  {"kind": "target", "sentence": 2, "start": 10.752, "end": 13.536, "text": "Das Buch ist vom Vater, nicht von der Mutter."},
+  {"kind": "en", "sentence": 2, "start": 14.256, "end": 16.178, "text": "The book is from Dad, not from Mom."},
+  {"kind": "target", "sentence": 3, "start": 17.175, "end": 18.897, "text": "Wir kommen gerade vom Vater."},
+  {"kind": "en", "sentence": 3, "start": 19.587, "end": 20.657, "text": "We're just coming from Dad's."},
+  {"kind": "target", "sentence": 4, "start": 21.614, "end": 23.263, "text": "Was weiß er schon vom Leben?"},
+  {"kind": "en", "sentence": 4, "start": 23.832, "end": 25.018, "text": "What does he know about life?"},
+  {"kind": "target", "sentence": 5, "start": 26.108, "end": 27.936, "text": "Er hat nichts vom Geld gesagt."},
+  {"kind": "en", "sentence": 5, "start": 28.538, "end": 30.079, "text": "He didn't say anything about the money."},
+  {"kind": "target", "sentence": 6, "start": 31.162, "end": 33.812, "text": "Hast du etwas vom Geld gesehen, Erik?"},
+  {"kind": "en", "sentence": 6, "start": 34.413, "end": 35.898, "text": "Have you seen any of the money, Erik?"}
  ]
 }

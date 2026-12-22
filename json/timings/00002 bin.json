@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "de",
  "order": 2,
  "audio": "00002 bin.mp3",
@@ -7,10 +7,10 @@
  "duration": 8.03,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.281},
-  {"kind": "target", "sentence": 0, "start": 1.935, "end": 2.797},
-  {"kind": "en", "sentence": 0, "start": 3.375, "end": 3.914},
-  {"kind": "target", "sentence": 1, "start": 4.953, "end": 5.93},
-  {"kind": "en", "sentence": 1, "start": 6.473, "end": 7.096}
+  {"kind": "head", "start": 0.0, "end": 0.281, "text": "bin"},
+  {"kind": "target", "sentence": 0, "start": 1.935, "end": 2.797, "text": "Ich bin Robert."},
+  {"kind": "en", "sentence": 0, "start": 3.375, "end": 3.914, "text": "I'm Robert."},
+  {"kind": "target", "sentence": 1, "start": 4.953, "end": 5.93, "text": "Ich bin Emily."},
+  {"kind": "en", "sentence": 1, "start": 6.473, "end": 7.096, "text": "I'm Emily."}
  ]
 }
