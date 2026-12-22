@@ -1,5 +1,8 @@
 # TowerOfLLM — German
 
+This is an experiment by Marcus Engene to solve his own problem: learning
+languages efficiently.
+
 The 1,000 most common German word forms, taught one at a time in frequency
 order, each with short example sentences, English translations, grammar notes
 and an audio file. Every sentence uses only words you have already met (an
@@ -86,5 +89,12 @@ for how to send it. Readers who sent sentences are listed in
   [Tatoeba](https://tatoeba.org) collection, licensed under
   [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Only word
   counts were used; every course sentence is newly written.
+- **Audio voice:** synthetic speech made with
+  [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox); the
+  German voice is based on a clip made with the
+  [Piper](https://github.com/rhasspy/piper) voice `de_DE-thorsten-high`, from the
+  [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice) recordings
+  by Thorsten Müller, released under
+  [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
