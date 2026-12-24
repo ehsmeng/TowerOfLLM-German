@@ -3,16 +3,16 @@
  "language": "de",
  "order": 146,
  "audio": "00146 seinen.mp3",
- "audio_sha256": "e4d90ae490dba57aae79cdc46bc6e67d5a70e763b3c11cc53027c04fa7d2f673",
- "duration": 16.59,
- "method": "silence",
+ "audio_sha256": "28eb3a368b5681cdb671315a257205a7e01dc60e9544ff545fcde06a821a057d",
+ "duration": 17.09,
+ "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.57, "text": "seinen"},
-  {"kind": "target", "sentence": 0, "start": 2.181, "end": 3.95, "text": "Heute hatte er seinen Tag."},
-  {"kind": "en", "sentence": 0, "start": 4.611, "end": 5.416, "text": "Today was his day."},
-  {"kind": "target", "sentence": 1, "start": 6.5, "end": 8.495, "text": "Karl ist heute bei seinen Eltern."},
-  {"kind": "en", "sentence": 1, "start": 9.049, "end": 10.571, "text": "Karl is at his parents' place today."},
-  {"kind": "target", "sentence": 2, "start": 11.625, "end": 13.756, "text": "Paul ist mit seinen Eltern hier."},
-  {"kind": "en", "sentence": 2, "start": 14.428, "end": 15.688, "text": "Paul is here with his parents."}
+  {"kind": "head", "start": 0.04, "end": 0.521, "text": "seinen"},
+  {"kind": "target", "sentence": 0, "start": 2.264, "end": 4.15, "text": "Heute hatte er seinen Tag."},
+  {"kind": "en", "sentence": 0, "start": 4.807, "end": 5.63, "text": "Today was his day."},
+  {"kind": "target", "sentence": 1, "start": 6.695, "end": 8.899, "text": "Karl ist heute bei seinen Eltern."},
+  {"kind": "en", "sentence": 1, "start": 9.447, "end": 11.203, "text": "Karl is at his parents' place today."},
+  {"kind": "target", "sentence": 2, "start": 12.241, "end": 14.243, "text": "Paul ist mit seinen Eltern hier."},
+  {"kind": "en", "sentence": 2, "start": 14.915, "end": 16.174, "text": "Paul is here with his parents."}
  ]
 }

@@ -3,14 +3,14 @@
  "language": "de",
  "order": 30,
  "audio": "00030 mein.mp3",
- "audio_sha256": "299d96699bdd31fa2d97a4606203153a57e4d06eda7e143873d3f6c31634b8ce",
- "duration": 9.91,
- "method": "silence",
+ "audio_sha256": "6e5fb1379aa090ca3ab39232f0cbcf45ad2a0e9907880a020dd107dbeb29edab",
+ "duration": 10.23,
+ "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.466, "text": "mein"},
-  {"kind": "target", "sentence": 0, "start": 2.091, "end": 3.632, "text": "Das ist mein Leben."},
-  {"kind": "en", "sentence": 0, "start": 4.221, "end": 4.985, "text": "This is my life."},
-  {"kind": "target", "sentence": 1, "start": 6.01, "end": 7.322, "text": "Mein Geld ist hier."},
-  {"kind": "en", "sentence": 1, "start": 8.018, "end": 8.93, "text": "My money is here."}
+  {"kind": "head", "start": 0.035, "end": 0.428, "text": "mein"},
+  {"kind": "target", "sentence": 0, "start": 2.05, "end": 3.563, "text": "Das ist mein Leben."},
+  {"kind": "en", "sentence": 0, "start": 4.231, "end": 5.336, "text": "This is my life."},
+  {"kind": "target", "sentence": 1, "start": 6.391, "end": 7.628, "text": "Mein Geld ist hier."},
+  {"kind": "en", "sentence": 1, "start": 8.316, "end": 9.176, "text": "My money is here."}
  ]
 }

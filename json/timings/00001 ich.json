@@ -3,16 +3,16 @@
  "language": "de",
  "order": 1,
  "audio": "00001 ich.mp3",
- "audio_sha256": "d346cfc5ff70efa877c71aeed5b2dbc908e18fed31bf73bfdc35673d3ef8f2b2",
- "duration": 10.24,
- "method": "silence",
+ "audio_sha256": "eb47a3afde9a9ccfdcf4d457cbe37a34d37f2f9d5ed5614dc2eb0893b8d707df",
+ "duration": 10.0,
+ "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.422, "text": "ich"},
-  {"kind": "target", "sentence": 0, "start": 1.975, "end": 2.277, "text": "Ich!"},
-  {"kind": "en", "sentence": 0, "start": 3.098, "end": 3.518, "text": "Me!"},
-  {"kind": "target", "sentence": 1, "start": 4.458, "end": 4.713, "text": "Ich?"},
-  {"kind": "en", "sentence": 1, "start": 5.49, "end": 5.88, "text": "Me?"},
-  {"kind": "target", "sentence": 2, "start": 6.807, "end": 7.987, "text": "Ich, ich, ich!"},
-  {"kind": "en", "sentence": 2, "start": 8.517, "end": 9.3, "text": "Me, me, me!"}
+  {"kind": "head", "start": 0.027, "end": 0.31, "text": "ich"},
+  {"kind": "target", "sentence": 0, "start": 1.932, "end": 2.189, "text": "Ich!"},
+  {"kind": "en", "sentence": 0, "start": 2.936, "end": 3.358, "text": "Me!"},
+  {"kind": "target", "sentence": 1, "start": 4.296, "end": 4.588, "text": "Ich?"},
+  {"kind": "en", "sentence": 1, "start": 5.351, "end": 5.74, "text": "Me?"},
+  {"kind": "target", "sentence": 2, "start": 6.668, "end": 7.735, "text": "Ich, ich, ich!"},
+  {"kind": "en", "sentence": 2, "start": 8.271, "end": 9.066, "text": "Me, me, me!"}
  ]
 }

@@ -3,14 +3,14 @@
  "language": "de",
  "order": 13,
  "audio": "00013 ein.mp3",
- "audio_sha256": "505b38fbf28a88ddc607ae4b5bb59d00ac402d47559938770acc0e3b914cede5",
- "duration": 9.45,
- "method": "silence",
+ "audio_sha256": "34adc4ddb99b23a9c93c53bfb9b55aeb66553d035b2d2825558d666e14e5baa2",
+ "duration": 9.08,
+ "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.398, "text": "ein"},
-  {"kind": "target", "sentence": 0, "start": 2.011, "end": 3.395, "text": "Das ist ein Haus."},
-  {"kind": "en", "sentence": 0, "start": 3.962, "end": 4.98, "text": "That is a house."},
-  {"kind": "target", "sentence": 1, "start": 5.951, "end": 7.096, "text": "Er ist ein Mann."},
-  {"kind": "en", "sentence": 1, "start": 7.777, "end": 8.489, "text": "He is a man."}
+  {"kind": "head", "start": 0.027, "end": 0.377, "text": "ein"},
+  {"kind": "target", "sentence": 0, "start": 1.976, "end": 3.112, "text": "Das ist ein Haus."},
+  {"kind": "en", "sentence": 0, "start": 3.662, "end": 4.539, "text": "That is a house."},
+  {"kind": "target", "sentence": 1, "start": 5.537, "end": 6.639, "text": "Er ist ein Mann."},
+  {"kind": "en", "sentence": 1, "start": 7.247, "end": 8.135, "text": "He is a man."}
  ]
 }

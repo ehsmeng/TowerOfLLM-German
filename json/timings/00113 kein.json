@@ -3,14 +3,14 @@
  "language": "de",
  "order": 113,
  "audio": "00113 kein.mp3",
- "audio_sha256": "ccbe8f05a343bb3015189ce5b2a431f450dea4d8c7c614be73477d1027f99ac7",
- "duration": 11.06,
- "method": "silence",
+ "audio_sha256": "6774239a0738c38a87b852b8edfe0bde1b38c665d34d280c8d8e9189ed48e782",
+ "duration": 11.25,
+ "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.48, "text": "kein"},
-  {"kind": "target", "sentence": 0, "start": 2.182, "end": 3.775, "text": "München ist kein Berlin."},
-  {"kind": "en", "sentence": 0, "start": 4.384, "end": 5.373, "text": "Munich is no Berlin."},
-  {"kind": "target", "sentence": 1, "start": 6.348, "end": 8.202, "text": "Das hier ist ja kein Paris."},
-  {"kind": "en", "sentence": 1, "start": 8.801, "end": 10.067, "text": "This isn't Paris, you know."}
+  {"kind": "head", "start": 0.026, "end": 0.464, "text": "kein"},
+  {"kind": "target", "sentence": 0, "start": 2.032, "end": 3.631, "text": "München ist kein Berlin."},
+  {"kind": "en", "sentence": 0, "start": 4.195, "end": 5.341, "text": "Munich is no Berlin."},
+  {"kind": "target", "sentence": 1, "start": 6.411, "end": 8.261, "text": "Das hier ist ja kein Paris."},
+  {"kind": "en", "sentence": 1, "start": 8.951, "end": 10.33, "text": "This isn't Paris, you know."}
  ]
 }

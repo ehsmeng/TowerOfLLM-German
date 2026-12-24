@@ -3,14 +3,14 @@
  "language": "de",
  "order": 14,
  "audio": "00014 eine.mp3",
- "audio_sha256": "24140d5f1f5815ce7fc9d708213b2f136c04257a0ab60766fb20abf2aed93d93",
- "duration": 9.4,
- "method": "silence",
+ "audio_sha256": "fee7955be476f2949fc7c19c0111d993725f168b089d4da002900c05dd036e7e",
+ "duration": 9.45,
+ "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.396, "text": "eine"},
-  {"kind": "target", "sentence": 0, "start": 2.023, "end": 3.277, "text": "Das ist eine Frau."},
-  {"kind": "en", "sentence": 0, "start": 3.86, "end": 4.856, "text": "That is a woman."},
-  {"kind": "target", "sentence": 1, "start": 5.823, "end": 6.896, "text": "Ich bin eine Frau."},
-  {"kind": "en", "sentence": 1, "start": 7.464, "end": 8.439, "text": "I am a woman."}
+  {"kind": "head", "start": 0.043, "end": 0.45, "text": "eine"},
+  {"kind": "target", "sentence": 0, "start": 2.048, "end": 3.289, "text": "Das ist eine Frau."},
+  {"kind": "en", "sentence": 0, "start": 3.925, "end": 4.808, "text": "That is a woman."},
+  {"kind": "target", "sentence": 1, "start": 5.749, "end": 6.852, "text": "Ich bin eine Frau."},
+  {"kind": "en", "sentence": 1, "start": 7.437, "end": 8.406, "text": "I am a woman."}
  ]
 }

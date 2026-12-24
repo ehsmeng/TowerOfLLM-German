@@ -3,18 +3,18 @@
  "language": "de",
  "order": 5,
  "audio": "00005 er.mp3",
- "audio_sha256": "dba120ee43a1fd18817f1d972afe4721aaeca951be67154404c10de1583ea7d3",
- "duration": 17.76,
- "method": "silence",
+ "audio_sha256": "9a99d666cfe3715560d5959644d381ad6281e0928ee9935e8f0e073a5fffe200",
+ "duration": 18.73,
+ "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.337, "text": "er"},
-  {"kind": "target", "sentence": 0, "start": 1.906, "end": 3.115, "text": "Er ist Stefan."},
-  {"kind": "en", "sentence": 0, "start": 3.664, "end": 4.297, "text": "He's Stefan."},
-  {"kind": "target", "sentence": 1, "start": 5.34, "end": 6.319, "text": "Ist er Robert?"},
-  {"kind": "en", "sentence": 1, "start": 6.888, "end": 7.699, "text": "Is he Robert?"},
-  {"kind": "target", "sentence": 2, "start": 8.627, "end": 10.288, "text": "Er? Er ist Robert."},
-  {"kind": "en", "sentence": 2, "start": 10.823, "end": 11.912, "text": "Him? He's Robert."},
-  {"kind": "target", "sentence": 3, "start": 12.885, "end": 15.046, "text": "Ich bin Anna, er ist Stefan."},
-  {"kind": "en", "sentence": 3, "start": 15.607, "end": 16.852, "text": "I'm Anna, he's Stefan."}
+  {"kind": "head", "start": 0.038, "end": 0.333, "text": "er"},
+  {"kind": "target", "sentence": 0, "start": 1.858, "end": 2.973, "text": "Er ist Stefan."},
+  {"kind": "en", "sentence": 0, "start": 3.568, "end": 4.272, "text": "He's Stefan."},
+  {"kind": "target", "sentence": 1, "start": 5.26, "end": 6.299, "text": "Ist er Robert?"},
+  {"kind": "en", "sentence": 1, "start": 6.912, "end": 7.731, "text": "Is he Robert?"},
+  {"kind": "target", "sentence": 2, "start": 8.868, "end": 10.706, "text": "Er? Er ist Robert."},
+  {"kind": "en", "sentence": 2, "start": 11.275, "end": 12.397, "text": "Him? He's Robert."},
+  {"kind": "target", "sentence": 3, "start": 13.373, "end": 15.69, "text": "Ich bin Anna, er ist Stefan."},
+  {"kind": "en", "sentence": 3, "start": 16.393, "end": 17.811, "text": "I'm Anna, he's Stefan."}
  ]
 }

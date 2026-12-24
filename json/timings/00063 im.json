@@ -3,18 +3,18 @@
  "language": "de",
  "order": 63,
  "audio": "00063 im.mp3",
- "audio_sha256": "56e16d073cb38105a7458fe1b40231aa909a1dc8c8b3f15b996dd358f7583ec6",
- "duration": 18.45,
- "method": "silence",
+ "audio_sha256": "7cab2e6b888739abf0a8fd4a66d1ce7f053a349b7418afc5f5d5ce3e5ab148db",
+ "duration": 18.53,
+ "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.292, "text": "im"},
-  {"kind": "target", "sentence": 0, "start": 1.94, "end": 3.278, "text": "Kate ist im Haus."},
-  {"kind": "en", "sentence": 0, "start": 3.849, "end": 4.74, "text": "Kate is in the house."},
-  {"kind": "target", "sentence": 1, "start": 5.736, "end": 6.928, "text": "Was ist im Haus?"},
-  {"kind": "en", "sentence": 1, "start": 7.49, "end": 8.241, "text": "What's in the house?"},
-  {"kind": "target", "sentence": 2, "start": 9.229, "end": 10.99, "text": "Im Sommer bin ich in Berlin."},
-  {"kind": "en", "sentence": 2, "start": 11.564, "end": 12.963, "text": "In the summer I'm in Berlin."},
-  {"kind": "target", "sentence": 3, "start": 13.889, "end": 15.696, "text": "Im Winter sind wir in Rom."},
-  {"kind": "en", "sentence": 3, "start": 16.39, "end": 17.449, "text": "In winter we're in Rome."}
+  {"kind": "head", "start": 0.036, "end": 0.26, "text": "im"},
+  {"kind": "target", "sentence": 0, "start": 1.957, "end": 3.308, "text": "Kate ist im Haus."},
+  {"kind": "en", "sentence": 0, "start": 3.851, "end": 4.798, "text": "Kate is in the house."},
+  {"kind": "target", "sentence": 1, "start": 5.773, "end": 6.989, "text": "Was ist im Haus?"},
+  {"kind": "en", "sentence": 1, "start": 7.552, "end": 8.353, "text": "What's in the house?"},
+  {"kind": "target", "sentence": 2, "start": 9.292, "end": 11.127, "text": "Im Sommer bin ich in Berlin."},
+  {"kind": "en", "sentence": 2, "start": 11.692, "end": 13.073, "text": "In the summer I'm in Berlin."},
+  {"kind": "target", "sentence": 3, "start": 14.047, "end": 15.803, "text": "Im Winter sind wir in Rom."},
+  {"kind": "en", "sentence": 3, "start": 16.469, "end": 17.565, "text": "In winter we're in Rome."}
  ]
 }

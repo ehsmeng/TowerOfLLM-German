@@ -91,15 +91,13 @@ for how to send it. Readers who sent sentences are listed in
   elsewhere.
 - **Audio voice:** synthetic speech made with
   [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox); the
-  German voice is based on a clip made with the
-  [Piper](https://github.com/rhasspy/piper) voice `de_DE-thorsten-high`, from the
-  [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice) recordings
-  by Thorsten Müller, released under
+  German voice is based on two recordings by Thorsten Müller from the
+  [Thorsten-Voice dataset](https://huggingface.co/datasets/Thorsten-Voice/TV-44kHz-Full),
+  released under
   [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - **The audio is synthetic.** No person recorded this course: the German voice
-  was made by imitating a short reference clip, itself made with a synthetic
-  voice trained on recordings of a real speaker (credited above), and the
-  English lines use Chatterbox's built-in voice. No speaker endorses this
+  was made by imitating a short reference recording of a real speaker
+  (credited above), and the English lines use Chatterbox's built-in voice. No speaker endorses this
   project or is affiliated with it.
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
