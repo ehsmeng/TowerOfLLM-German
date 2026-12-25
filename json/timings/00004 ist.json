@@ -3,14 +3,14 @@
  "language": "de",
  "order": 4,
  "audio": "00004 ist.mp3",
- "audio_sha256": "0470cc87bcc5dc620bfbb58cce66298212af9c089a6d3c849fd75309c884b202",
- "duration": 8.58,
+ "audio_sha256": "46f286037f9cd0d736e4b0597e9c98d69dda30e2822bebf1b3c5de1e21fe1061",
+ "duration": 8.96,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.071, "text": "ist"},
-  {"kind": "target", "sentence": 0, "start": 1.593, "end": 2.711, "text": "Das ist Rima."},
-  {"kind": "en", "sentence": 0, "start": 3.36, "end": 3.987, "text": "This is Rima."},
-  {"kind": "target", "sentence": 1, "start": 5.074, "end": 6.101, "text": "David ist hier."},
-  {"kind": "en", "sentence": 1, "start": 6.757, "end": 7.514, "text": "David is here."}
+  {"kind": "head", "start": 0.034, "end": 0.344, "text": "ist"},
+  {"kind": "target", "sentence": 0, "start": 1.973, "end": 3.091, "text": "Das ist Rima."},
+  {"kind": "en", "sentence": 0, "start": 3.74, "end": 4.367, "text": "This is Rima."},
+  {"kind": "target", "sentence": 1, "start": 5.454, "end": 6.481, "text": "David ist hier."},
+  {"kind": "en", "sentence": 1, "start": 7.137, "end": 7.894, "text": "David is here."}
  ]
 }
