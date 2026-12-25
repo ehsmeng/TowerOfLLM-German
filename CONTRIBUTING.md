@@ -5,7 +5,7 @@ and we may add it, with your name if you want.
 
 ## How
 
-Mail **tower.of.llm.german@engene.se** with a few lines of text like these. Copy
+Mail **german@wordificent.com** with a few lines of text like these. Copy
 them into the mail and fill them in:
 
 ```toml
